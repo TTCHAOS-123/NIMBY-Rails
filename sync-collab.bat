@@ -24,8 +24,7 @@ if not exist ".git" (
     )
     git reset --mixed origin/main
     git branch --set-upstream-to=origin/main main
-    git checkout origin/main -- .gitignore
-    echo 已关联远程仓库，并载入仓库的 .gitignore 排除规则。
+    echo 已关联远程仓库。
     echo 注意：接下来会提交当前目录里所有未被 .gitignore 排除的文件，
     echo       请先确认目录中没有不想上传的私人文件。
     echo.
