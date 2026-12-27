@@ -1,0 +1,264 @@
+[ModMeta]
+schema=2
+name=MTR Phase II LRV
+author=NemolaLau
+desc=MTR Phase II Light Rail vehicle is one of the rolling stocks operate in MTR Light Rail, which was built by Japan Kawasaki Heavy Industries for KCR.
+version=1.0.7
+
+
+
+[TrainUnit]
+schema=2
+id=MTR_Phase_II_LRV_loco
+name_loc=MTR_Phase_II_LRV_loco_name
+name_en=MTR Phase II LRV
+category=MTR LRV Phase II
+tags=coach,control,standard,sitting,standing
+length=19.4
+width=2.65
+max_speed=80
+power=268
+empty_mass=32000
+max_acceleration=1.3
+max_regular_braking=1.3
+max_emergency_braking=2.7
+price=800000
+max_pax=200
+standing_pax=174
+pax_doors_per_side=6
+allow_player_composition=true
+cost_per_km=0.5
+cost_per_km_per_pax=0.04
+cost_per_day=50
+front_coupler=mtr_lrv_coupler_back
+front_coupler_mandatory=false
+back_coupler=mtr_lrv_coupler_front
+back_coupler_mandatory=false
+tex_base=MTR_LRV_Phase_II/loco_0.png
+tex_top=MTR_LRV_Phase_II/loco_2.png
+tex_decors=MTR_LRV_Phase_II/loco_1_0.png
+tex_m_width=30
+tex_m_height=3.75
+
+[TrainUnit]
+schema=2
+id=MTR_Phase_II_LRV_car
+name_loc=MTR_Phase_II_LRV_car_name
+name_en=MTR Phase II LRV (Without Cab)
+category=MTR LRV Phase II
+tags=coach,control,standard,sitting,standing
+length=19.4
+width=2.65
+max_speed=80
+power=268
+empty_mass=30500
+max_acceleration=1.3
+max_regular_braking=1.3
+max_emergency_braking=2.7
+price=800000
+max_pax=205
+standing_pax=179
+pax_doors_per_side=6
+allow_player_composition=true
+cost_per_km=0.5
+cost_per_km_per_pax=0.04
+cost_per_day=50
+front_coupler=mtr_lrv_coupler_back
+front_coupler_mandatory=false
+back_coupler=mtr_lrv_coupler_front
+back_coupler_mandatory=false
+tex_base=MTR_LRV_Phase_II/loco_0.png
+tex_top=MTR_LRV_Phase_II/car_2.png
+tex_decors=MTR_LRV_Phase_II/loco_1_0.png
+tex_m_width=30
+tex_m_height=3.75
+
+[TrainUnit]
+schema=2
+id=MTR_Phase_II_LRV_con
+name_loc=MTR_Phase_II_LRV_con_name
+name_en=MTR Phase II LRV Coupler
+category=MTR LRV Phase II
+length=1.4
+width=0.53
+max_speed=100
+power=0
+empty_mass=0
+max_acceleration=1.3
+max_regular_braking=1.3
+max_emergency_braking=2.7
+price=0
+max_pax=0
+allow_player_composition=true
+cost_per_km=0.5
+cost_per_km_per_pax=0
+cost_per_day=0
+front_coupler=mtr_lrv_coupler_front
+front_coupler_mandatory=true
+back_coupler=mtr_lrv_coupler_back
+back_coupler_mandatory=true
+tex_base=MTR_LRV_Phase_II/car_plain.png
+tex_top=MTR_LRV_Phase_II/car_C.png
+tex_decors=MTR_LRV_Phase_II/car_plain.png
+tex_m_width=30
+tex_m_height=3.75
+
+[TrainMultipleUnit]
+schema=2
+id=MTR_Phase_II_LRV_mu
+name_loc=MTR_Phase_II_LRV_name
+name_en=MTR Phase II LRV
+tags=standard,electric,mu
+default_code=LRV ####
+default_name=LRV ####
+composition=Phase_II_LRV_c_1,1 Car,MTR_Phase_II_LRV_loco
+composition=Phase_II_LRV_c_2,2 Cars,MTR_Phase_II_LRV_loco,MTR_Phase_II_LRV_con,MTR_Phase_II_LRV_car 0 1 1,MTR_Phase_II_LRV_loco 0 0 1
+composition=Phase_II_LRV_c_3,3 Cars,MTR_Phase_II_LRV_loco,MTR_Phase_II_LRV_con,MTR_Phase_II_LRV_car 0 1 1,MTR_Phase_II_LRV_loco 0 0 1,MTR_Phase_II_LRV_con,MTR_Phase_II_LRV_car 0 0 1,MTR_Phase_II_LRV_loco 0 1 1
+composition=Phase_II_LRV_c_4,4 Cars,MTR_Phase_II_LRV_loco,MTR_Phase_II_LRV_con,MTR_Phase_II_LRV_car 0 1 1,MTR_Phase_II_LRV_loco 0 0 1,MTR_Phase_II_LRV_con,MTR_Phase_II_LRV_car 0 0 1,MTR_Phase_II_LRV_loco 0 1 1,MTR_Phase_II_LRV_con,MTR_Phase_II_LRV_car 0 1 1,MTR_Phase_II_LRV_loco 0 0 1
+
+
+
+
+
+
+[TrainUnit]
+schema=2
+id=MTR_Phase_II_LRV_loco_conf
+name_loc=MTR_Phase_II_LRV_loco_name
+name_en=MTR Phase II LRV
+category=MTR LRV Phase II (UNIV. Coupler)
+tags=coach,control,standard,sitting,standing
+length=20.1
+width=2.65
+max_speed=80
+power=268
+empty_mass=32000
+max_acceleration=1.3
+max_regular_braking=1.3
+max_emergency_braking=2.7
+price=800000
+max_pax=200
+standing_pax=174
+pax_doors_per_side=6
+allow_player_composition=true
+cost_per_km=0.5
+cost_per_km_per_pax=0.04
+cost_per_day=50
+tex_base=MTR_LRV_Phase_II_coupler/loco_0_f.png
+tex_top=MTR_LRV_Phase_II_coupler/loco_2_f.png
+tex_decors=MTR_LRV_Phase_II_coupler/loco_1_0_f.png
+tex_m_width=30
+tex_m_height=3.75
+
+[TrainUnit]
+schema=2
+id=MTR_Phase_II_LRV_car_conf
+name_loc=MTR_Phase_II_LRV_car_name
+name_en=MTR Phase II LRV (Without Cab)
+category=MTR LRV Phase II (UNIV. Coupler)
+tags=coach,control,standard,sitting,standing
+length=20.1
+width=2.65
+max_speed=80
+power=268
+empty_mass=30500
+max_acceleration=1.3
+max_regular_braking=1.3
+max_emergency_braking=2.7
+price=800000
+max_pax=205
+standing_pax=179
+pax_doors_per_side=6
+allow_player_composition=true
+cost_per_km=0.5
+cost_per_km_per_pax=0.04
+cost_per_day=50
+tex_base=MTR_LRV_Phase_II_coupler/loco_0_f.png
+tex_top=MTR_LRV_Phase_II_coupler/car_2_f.png
+tex_decors=MTR_LRV_Phase_II_coupler/loco_1_0_f.png
+tex_m_width=30
+tex_m_height=3.75
+
+[TrainUnit]
+schema=2
+id=MTR_Phase_II_LRV_loco_conb
+name_loc=MTR_Phase_II_LRV_loco_name
+name_en=MTR Phase II LRV
+category=MTR LRV Phase II (UNIV. Coupler)
+tags=coach,control,standard,sitting,standing
+length=20.1
+width=2.65
+max_speed=80
+power=268
+empty_mass=32000
+max_acceleration=1.3
+max_regular_braking=1.3
+max_emergency_braking=2.7
+price=800000
+max_pax=200
+standing_pax=174
+pax_doors_per_side=6
+allow_player_composition=true
+cost_per_km=0.5
+cost_per_km_per_pax=0.04
+cost_per_day=50
+tex_base=MTR_LRV_Phase_II/loco_0.png
+tex_top=MTR_LRV_Phase_II_coupler/loco_2_b.png
+tex_decors=MTR_LRV_Phase_II/loco_1_0.png
+tex_m_width=30
+tex_m_height=3.75
+
+[TrainUnit]
+schema=2
+id=MTR_Phase_II_LRV_car_conb
+name_loc=MTR_Phase_II_LRV_car_name
+name_en=MTR Phase II LRV (Without Cab)
+category=MTR LRV Phase II (UNIV. Coupler)
+tags=coach,control,standard,sitting,standing
+length=20.1
+width=2.65
+max_speed=80
+power=268
+empty_mass=30500
+max_acceleration=1.3
+max_regular_braking=1.3
+max_emergency_braking=2.7
+price=800000
+max_pax=205
+standing_pax=179
+pax_doors_per_side=6
+allow_player_composition=true
+cost_per_km=0.5
+cost_per_km_per_pax=0.04
+cost_per_day=50
+tex_base=MTR_LRV_Phase_II/loco_0.png
+tex_top=MTR_LRV_Phase_II_coupler/car_2_b.png
+tex_decors=MTR_LRV_Phase_II/loco_1_0.png
+tex_m_width=30
+tex_m_height=3.75
+
+[TrainUnit]
+schema=2
+id=MTR_Phase_II_LRV_con_u
+name_loc=MTR_Phase_II_LRV_con_name
+name_en=MTR Phase II LRV Coupler
+category=MTR LRV Phase II (UNIV. Coupler)
+length=1.4
+width=0.53
+max_speed=100
+power=0
+empty_mass=0
+max_acceleration=1.3
+max_regular_braking=1.3
+max_emergency_braking=2.7
+price=0
+max_pax=0
+allow_player_composition=true
+cost_per_km=0.5
+cost_per_km_per_pax=0
+cost_per_day=0
+tex_base=MTR_LRV_Phase_II/car_plain.png
+tex_top=MTR_LRV_Phase_II/car_C.png
+tex_decors=MTR_LRV_Phase_II/car_plain.png
+tex_m_width=30
+tex_m_height=3.75

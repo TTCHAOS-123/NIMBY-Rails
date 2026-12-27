@@ -1,0 +1,78 @@
+[ModMeta]
+schema=1
+name=Tianjin Rail Transit Line 2 Train（天津轨道交通2号线列车）
+author=————  [   :-)   ]
+desc=线路简介：天津轨道交通2号线线路全长27千米，设站20座。线路西起西青区曹庄，东至东丽区天津滨海国际机场，串接南开区、和平区、河北区、河东区、东丽区、西青区6个行政区。其标志色为黄色。
+车辆简介：天津轨道交通2号线列车为不锈钢材质B型车，3动3拖6节编组，最多可以承载1832人，最高时速为80千米，同时还具有ATO和ATP。
+Line Introduction: Tianjin Rail Transit Line 2 is 27 kilometers long, with 20 stations. The line starts from Caozhuang, Xiqing District in the west, ends at Tianjin Binhai International Airport, Dongli District in the east, and connects six district, namely Nankai District, Heping District, Hebei District, Hedong District, Dongli District, and Xiqing District. Its color is yellow.
+Train Introduction: China B-type metro train, 3M3T. Capacity : 1832 people. Maximum speed : 80 km/h(KPH). With ATO and ATP.
+version=2.1
+
+
+[TrainUnit]
+schema=2
+id=Tianjin_Rail_Transit_Line_2_Train_Tc
+name_loc=Tianjin_Rail_Transit_Line_2_Train_Tc
+name_en=Tianjin Rail Transit Line 2 Train Tc head
+length=19.50
+width=2.80
+max_speed=100
+power=0
+empty_mass=31000
+price=350000
+max_pax=292
+cost_per_km_per_pax=0.05
+cost_per_day=150
+tex_base=Tianjin Rail Transit Line 2 Train/car_0.png
+tex_top=Tianjin Rail Transit Line 2 Train/Tc_2.png
+tex_decors=Tianjin Rail Transit Line 2 Train/car_1.png
+tex_m_width=30
+tex_m_height=3.75
+
+[TrainUnit]
+schema=2
+id=Tianjin_Rail_Transit_Line_2_Train_M
+name_loc=Tianjin_Rail_Transit_Line_2_Train_M
+name_en=Tianjin Rail Transit Line 2 Train Mcar
+length=19.00
+width=2.80
+max_speed=100
+power=800
+empty_mass=34000
+price=400000
+max_pax=323
+cost_per_km_per_pax=0.05
+cost_per_day=200
+tex_base=Tianjin Rail Transit Line 2 Train/car_0.png
+tex_top=Tianjin Rail Transit Line 2 Train/M_2.png
+tex_decors=Tianjin Rail Transit Line 2 Train/car_1.png
+tex_m_width=30
+tex_m_height=3.75
+
+[TrainUnit]
+schema=2
+id=Tianjin_Rail_Transit_Line_2_Train_T
+name_loc=Tianjin_Rail_Transit_Line_2_Train_T
+name_en=Tianjin Rail Transit Line 2 Train Tcar
+length=19.00
+width=2.80
+max_speed=100
+power=0
+empty_mass=29000
+price=300000
+max_pax=323
+cost_per_km_per_pax=0.05
+cost_per_day=100
+tex_base=Tianjin Rail Transit Line 2 Train/car_0.png
+tex_top=Tianjin Rail Transit Line 2 Train/T_2.png
+tex_decors=Tianjin Rail Transit Line 2 Train/car_1.png
+tex_m_width=30
+tex_m_height=3.75
+
+
+[TrainMultipleUnit]
+schema=2
+id=Tianjin_Rail_Transit_Line_2_Train_mu
+name_loc=Tianjin_Rail_Transit_Line_2_Train_name
+name_en=Tianjin Rail Transit Line 2 Train
+composition=Tianjin_Rail_Transit_Line_2 Train_1,Tianjin Rail Transit Line 2 Train,Tianjin_Rail_Transit_Line_2_Train_Tc,Tianjin_Rail_Transit_Line_2_Train_M,Tianjin_Rail_Transit_Line_2_Train_M,Tianjin_Rail_Transit_Line_2_Train_T,Tianjin_Rail_Transit_Line_2_Train_M,Tianjin_Rail_Transit_Line_2_Train_Tc flip

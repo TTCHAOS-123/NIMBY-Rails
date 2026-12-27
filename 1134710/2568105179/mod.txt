@@ -1,0 +1,1846 @@
+[ModMeta]
+schema=1
+name=CRTS Tracks Collection
+author=MoYuan_MBS
+desc=China Railway CRTS Tracks Collection
+version=1.0.0
+
+=============================================
+;CRTSII
+
+[TrackKind]
+schema=1
+id=CRTS II_slab_420
+name_loc=CRTS II_slab_420_name
+name_en=CRTS II_slab_420
+
+;ground 
+[TrackLayer]
+schema=1
+track_kind_id=CRTS II_slab_420
+layer=ground
+max_speed=420
+price=900000
+angle_speed_factor=4.71
+station_price_mul=200
+depot_price_mul=200
+crossing_price=900000
+collides_ways=false
+conflicts_tracks=false
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS II_slab_420
+layer=ground
+mode=blueprint
+sleepers=CRTSII/CRTS2_bl.png
+rails=@stock/common/rails.png
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS II_slab_420
+layer=ground
+mode=built
+base=base/cement_base.png
+sleepers=CRTSII/CRTS2.png
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS II_slab_420
+layer=ground
+mode=built_branch
+base=base/cement_base.png
+sleepers=CRTSII/CRTS2_B.png
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS II_slab_420
+layer=ground
+mode=built_diamond
+base=base/cement_base.png
+sleepers=CRTSII/CRTS2_B.png
+
+;viaduct 
+[TrackLayer]
+schema=1
+track_kind_id=CRTS II_slab_420
+layer=viaduct
+max_speed=420
+price=4000000
+angle_speed_factor=4.71
+station_price_mul=400
+depot_price_mul=400
+crossing_price=4000000
+collides_ways=false
+conflicts_tracks=false
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS II_slab_420
+layer=viaduct
+mode=blueprint
+sleepers=CRTSII/CRTS2_bl.png
+rails=@stock/common/rails.png
+border=base/border_BP.png
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS II_slab_420
+layer=viaduct
+mode=built
+base=base/cement_base.png
+sleepers=CRTSII/CRTS2.png
+border=base/border.png
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS II_slab_420
+layer=viaduct
+mode=built_branch
+base=base/cement_base.png
+sleepers=CRTSII/CRTS2_B.png
+border=base/border.png
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS II_slab_420
+layer=viaduct
+mode=built_diamond
+base=base/cement_base.png
+sleepers=CRTSII/CRTS2_B.png
+border=base/border.png
+
+;tunnel 
+[TrackLayer]
+schema=1
+track_kind_id=CRTS II_slab_420
+layer=tunnel
+max_speed=420
+price=6000000
+angle_speed_factor=4.71
+station_price_mul=600
+depot_price_mul=600
+crossing_price=6000000
+collides_ways=false
+conflicts_tracks=false
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS II_slab_420
+layer=tunnel
+mode=blueprint
+sleepers=CRTSII/CRTS2_bl.png
+rails=@stock/common/rails.png
+border=base/tunnel_BP.png
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS II_slab_420
+layer=tunnel
+mode=built
+base=base/cement_T.png
+sleepers=CRTSII/CRTS2_T.png
+border=base/tunnel.png
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS II_slab_420
+layer=tunnel
+mode=built_branch
+base=base/cement_T.png
+sleepers=CRTSII/CRTS2_BT.png
+border=base/tunnel.png
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS II_slab_420
+layer=tunnel
+mode=built_diamond
+base=base/cement_T.png
+sleepers=CRTSII/CRTS2_BT.png
+border=base/tunnel.png
+======================================================================
+[TrackKind]
+schema=1
+id=CRTS II_slab_380
+name_loc=CRTS II_slab_380_name
+name_en=CRTS II_slab_380
+
+;ground 
+[TrackLayer]
+schema=1
+track_kind_id=CRTS II_slab_380
+layer=ground
+max_speed=380
+price=900000
+angle_speed_factor=4.71
+station_price_mul=200
+depot_price_mul=200
+crossing_price=900000
+collides_ways=false
+conflicts_tracks=false
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS II_slab_380
+layer=ground
+mode=blueprint
+sleepers=CRTSII/CRTS2_bl.png
+rails=@stock/common/rails.png
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS II_slab_380
+layer=ground
+mode=built
+base=base/cement_base.png
+sleepers=CRTSII/CRTS2.png
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS II_slab_380
+layer=ground
+mode=built_branch
+base=base/cement_base.png
+sleepers=CRTSII/CRTS2_B.png
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS II_slab_380
+layer=ground
+mode=built_diamond
+base=base/cement_base.png
+sleepers=CRTSII/CRTS2_B.png
+
+;viaduct 
+[TrackLayer]
+schema=1
+track_kind_id=CRTS II_slab_380
+layer=viaduct
+max_speed=380
+price=4000000
+angle_speed_factor=4.71
+station_price_mul=400
+depot_price_mul=400
+crossing_price=4000000
+collides_ways=false
+conflicts_tracks=false
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS II_slab_380
+layer=viaduct
+mode=blueprint
+sleepers=CRTSII/CRTS2_bl.png
+rails=@stock/common/rails.png
+border=base/border_BP.png
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS II_slab_380
+layer=viaduct
+mode=built
+base=base/cement_base.png
+sleepers=CRTSII/CRTS2.png
+border=base/border.png
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS II_slab_380
+layer=viaduct
+mode=built_branch
+base=base/cement_base.png
+sleepers=CRTSII/CRTS2_B.png
+border=base/border.png
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS II_slab_380
+layer=viaduct
+mode=built_diamond
+base=base/cement_base.png
+sleepers=CRTSII/CRTS2_B.png
+border=base/border.png
+
+;tunnel 
+[TrackLayer]
+schema=1
+track_kind_id=CRTS II_slab_380
+layer=tunnel
+max_speed=380
+price=6000000
+angle_speed_factor=4.71
+station_price_mul=600
+depot_price_mul=600
+crossing_price=6000000
+collides_ways=false
+conflicts_tracks=false
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS II_slab_380
+layer=tunnel
+mode=blueprint
+sleepers=CRTSII/CRTS2_bl.png
+rails=@stock/common/rails.png
+border=base/tunnel_BP.png
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS II_slab_380
+layer=tunnel
+mode=built
+base=base/cement_T.png
+sleepers=CRTSII/CRTS2_T.png
+border=base/tunnel.png
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS II_slab_380
+layer=tunnel
+mode=built_branch
+base=base/cement_T.png
+sleepers=CRTSII/CRTS2_BT.png
+border=base/tunnel.png
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS II_slab_380
+layer=tunnel
+mode=built_diamond
+base=base/cement_T.png
+sleepers=CRTSII/CRTS2_BT.png
+border=base/tunnel.png
+============================================================
+[TrackKind]
+schema=1
+id=CRTS II_slab_350
+name_loc=CRTS II_slab_350_name
+name_en=CRTS II_slab_350
+
+;ground 
+[TrackLayer]
+schema=1
+track_kind_id=CRTS II_slab_350
+layer=ground
+max_speed=350
+price=900000
+angle_speed_factor=4.71
+station_price_mul=200
+depot_price_mul=200
+crossing_price=900000
+collides_ways=false
+conflicts_tracks=false
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS II_slab_350
+layer=ground
+mode=blueprint
+sleepers=CRTSII/CRTS2_bl.png
+rails=@stock/common/rails.png
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS II_slab_350
+layer=ground
+mode=built
+base=base/cement_base.png
+sleepers=CRTSII/CRTS2.png
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS II_slab_350
+layer=ground
+mode=built_branch
+base=base/cement_base.png
+sleepers=CRTSII/CRTS2_B.png
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS II_slab_350
+layer=ground
+mode=built_diamond
+base=base/cement_base.png
+sleepers=CRTSII/CRTS2_B.png
+
+;viaduct 
+[TrackLayer]
+schema=1
+track_kind_id=CRTS II_slab_350
+layer=viaduct
+max_speed=350
+price=4000000
+angle_speed_factor=4.71
+station_price_mul=400
+depot_price_mul=400
+crossing_price=4000000
+collides_ways=false
+conflicts_tracks=false
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS II_slab_350
+layer=viaduct
+mode=blueprint
+sleepers=CRTSII/CRTS2_bl.png
+rails=@stock/common/rails.png
+border=base/border_BP.png
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS II_slab_350
+layer=viaduct
+mode=built
+base=base/cement_base.png
+sleepers=CRTSII/CRTS2.png
+border=base/border.png
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS II_slab_350
+layer=viaduct
+mode=built_branch
+base=base/cement_base.png
+sleepers=CRTSII/CRTS2_B.png
+border=base/border.png
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS II_slab_350
+layer=viaduct
+mode=built_diamond
+base=base/cement_base.png
+sleepers=CRTSII/CRTS2_B.png
+border=base/border.png
+
+;tunnel 
+[TrackLayer]
+schema=1
+track_kind_id=CRTS II_slab_350
+layer=tunnel
+max_speed=350
+price=6000000
+angle_speed_factor=4.71
+station_price_mul=600
+depot_price_mul=600
+crossing_price=6000000
+collides_ways=false
+conflicts_tracks=false
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS II_slab_350
+layer=tunnel
+mode=blueprint
+sleepers=CRTSII/CRTS2_bl.png
+rails=@stock/common/rails.png
+border=base/tunnel_BP.png
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS II_slab_350
+layer=tunnel
+mode=built
+base=base/cement_T.png
+sleepers=CRTSII/CRTS2_T.png
+border=base/tunnel.png
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS II_slab_350
+layer=tunnel
+mode=built_branch
+base=base/cement_T.png
+sleepers=CRTSII/CRTS2_BT.png
+border=base/tunnel.png
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS II_slab_350
+layer=tunnel
+mode=built_diamond
+base=base/cement_T.png
+sleepers=CRTSII/CRTS2_BT.png
+border=base/tunnel.png
+=============================================
+[TrackKind]
+schema=1
+id=CRTS II_slab_310
+name_loc=CRTS II_slab_310_name
+name_en=CRTS II_slab_310
+
+;ground 
+[TrackLayer]
+schema=1
+track_kind_id=CRTS II_slab_310
+layer=ground
+max_speed=310
+price=900000
+angle_speed_factor=4.71
+station_price_mul=200
+depot_price_mul=200
+crossing_price=900000
+collides_ways=false
+conflicts_tracks=false
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS II_slab_310
+layer=ground
+mode=blueprint
+sleepers=CRTSII/CRTS2_bl.png
+rails=@stock/common/rails.png
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS II_slab_310
+layer=ground
+mode=built
+base=base/cement_base.png
+sleepers=CRTSII/CRTS2.png
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS II_slab_310
+layer=ground
+mode=built_branch
+base=base/cement_base.png
+sleepers=CRTSII/CRTS2_B.png
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS II_slab_310
+layer=ground
+mode=built_diamond
+base=base/cement_base.png
+sleepers=CRTSII/CRTS2_B.png
+
+;viaduct 
+[TrackLayer]
+schema=1
+track_kind_id=CRTS II_slab_310
+layer=viaduct
+max_speed=310
+price=4000000
+angle_speed_factor=4.71
+station_price_mul=400
+depot_price_mul=400
+crossing_price=4000000
+collides_ways=false
+conflicts_tracks=false
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS II_slab_310
+layer=viaduct
+mode=blueprint
+sleepers=CRTSII/CRTS2_bl.png
+rails=@stock/common/rails.png
+border=base/border_BP.png
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS II_slab_310
+layer=viaduct
+mode=built
+base=base/cement_base.png
+sleepers=CRTSII/CRTS2.png
+border=base/border.png
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS II_slab_310
+layer=viaduct
+mode=built_branch
+base=base/cement_base.png
+sleepers=CRTSII/CRTS2_B.png
+border=base/border.png
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS II_slab_310
+layer=viaduct
+mode=built_diamond
+base=base/cement_base.png
+sleepers=CRTSII/CRTS2_B.png
+border=base/border.png
+
+;tunnel 
+[TrackLayer]
+schema=1
+track_kind_id=CRTS II_slab_310
+layer=tunnel
+max_speed=310
+price=6000000
+angle_speed_factor=4.71
+station_price_mul=600
+depot_price_mul=600
+crossing_price=6000000
+collides_ways=false
+conflicts_tracks=false
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS II_slab_310
+layer=tunnel
+mode=blueprint
+sleepers=CRTSII/CRTS2_bl.png
+rails=@stock/common/rails.png
+border=base/tunnel_BP.png
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS II_slab_310
+layer=tunnel
+mode=built
+base=base/cement_T.png
+sleepers=CRTSII/CRTS2_T.png
+border=base/tunnel.png
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS II_slab_310
+layer=tunnel
+mode=built_branch
+base=base/cement_T.png
+sleepers=CRTSII/CRTS2_BT.png
+border=base/tunnel.png
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS II_slab_310
+layer=tunnel
+mode=built_diamond
+base=base/cement_T.png
+sleepers=CRTSII/CRTS2_BT.png
+border=base/tunnel.png
+
+===========================================================
+;CRTS III
+
+[TrackKind]
+schema=1
+id=CRTS III_350
+name_loc=CRTS III_350_name
+name_en=CRTS III_350
+
+;ground 
+[TrackLayer]
+schema=1
+track_kind_id=CRTS III_350
+layer=ground
+max_speed=350
+price=900000
+angle_speed_factor=4.71
+station_price_mul=200
+depot_price_mul=200
+crossing_price=900000
+collides_ways=false
+conflicts_tracks=false
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS III_350
+layer=ground
+mode=blueprint
+sleepers=CRTSIII/CRTS3_bl.png
+rails=@stock/common/rails.png
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS III_350
+layer=ground
+mode=built
+base=base/cement_base.png
+sleepers=CRTSIII/CRTS3.png
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS III_350
+layer=ground
+mode=built_branch
+base=base/cement_base.png
+sleepers=CRTSIII/CRTS3_B.png
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS III_350
+layer=ground
+mode=built_diamond
+base=base/cement_base.png
+sleepers=CRTSIII/CRTS3_B.png
+
+;viaduct 
+[TrackLayer]
+schema=1
+track_kind_id=CRTS III_350
+layer=viaduct
+max_speed=350
+price=4000000
+angle_speed_factor=4.71
+station_price_mul=400
+depot_price_mul=400
+crossing_price=4000000
+collides_ways=false
+conflicts_tracks=false
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS III_350
+layer=viaduct
+mode=blueprint
+sleepers=CRTSIII/CRTS3_bl.png
+rails=@stock/common/rails.png
+border=base/border_BP.png
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS III_350
+layer=viaduct
+mode=built
+base=base/cement_base.png
+sleepers=CRTSIII/CRTS3.png
+border=base/border.png
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS III_350
+layer=viaduct
+mode=built_branch
+base=base/cement_base.png
+sleepers=CRTSIII/CRTS3_B.png
+border=base/border.png
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS III_350
+layer=viaduct
+mode=built_diamond
+base=base/cement_base.png
+sleepers=CRTSIII/CRTS3_B.png
+border=base/border.png
+
+;tunnel 
+[TrackLayer]
+schema=1
+track_kind_id=CRTS III_350
+layer=tunnel
+max_speed=350
+price=6000000
+angle_speed_factor=4.71
+station_price_mul=600
+depot_price_mul=600
+crossing_price=6000000
+collides_ways=false
+conflicts_tracks=false
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS III_350
+layer=tunnel
+mode=blueprint
+sleepers=CRTSIII/CRTS3_bl.png
+rails=@stock/common/rails.png
+border=base/tunnel_BP.png
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS III_350
+layer=tunnel
+mode=built
+base=base/cement_T.png
+sleepers=CRTSIII/CRTS3_T.png
+border=base/tunnel.png
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS III_350
+layer=tunnel
+mode=built_branch
+base=base/cement_T.png
+sleepers=CRTSIII/CRTS3_BT.png
+border=base/tunnel.png
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS III_350
+layer=tunnel
+mode=built_diamond
+base=base/cement_T.png
+sleepers=CRTSIII/CRTS3_BT.png
+border=base/tunnel.png
+===============================================
+[TrackKind]
+schema=1
+id=CRTS III_310
+name_loc=CRTS III_310_name
+name_en=CRTS III_310
+
+;ground 
+[TrackLayer]
+schema=1
+track_kind_id=CRTS III_310
+layer=ground
+max_speed=310
+price=900000
+angle_speed_factor=4.71
+station_price_mul=200
+depot_price_mul=200
+crossing_price=900000
+collides_ways=false
+conflicts_tracks=false
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS III_310
+layer=ground
+mode=blueprint
+sleepers=CRTSIII/CRTS3_bl.png
+rails=@stock/common/rails.png
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS III_310
+layer=ground
+mode=built
+base=base/cement_base.png
+sleepers=CRTSIII/CRTS3.png
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS III_310
+layer=ground
+mode=built_branch
+base=base/cement_base.png
+sleepers=CRTSIII/CRTS3_B.png
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS III_310
+layer=ground
+mode=built_diamond
+base=base/cement_base.png
+sleepers=CRTSIII/CRTS3_B.png
+
+;viaduct 
+[TrackLayer]
+schema=1
+track_kind_id=CRTS III_310
+layer=viaduct
+max_speed=310
+price=4000000
+angle_speed_factor=4.71
+station_price_mul=400
+depot_price_mul=400
+crossing_price=4000000
+collides_ways=false
+conflicts_tracks=false
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS III_310
+layer=viaduct
+mode=blueprint
+sleepers=CRTSIII/CRTS3_bl.png
+rails=@stock/common/rails.png
+border=base/border_BP.png
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS III_310
+layer=viaduct
+mode=built
+base=base/cement_base.png
+sleepers=CRTSIII/CRTS3.png
+border=base/border.png
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS III_310
+layer=viaduct
+mode=built_branch
+base=base/cement_base.png
+sleepers=CRTSIII/CRTS3_B.png
+border=base/border.png
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS III_310
+layer=viaduct
+mode=built_diamond
+base=base/cement_base.png
+sleepers=CRTSIII/CRTS3_B.png
+border=base/border.png
+
+;tunnel 
+[TrackLayer]
+schema=1
+track_kind_id=CRTS III_310
+layer=tunnel
+max_speed=310
+price=6000000
+angle_speed_factor=4.71
+station_price_mul=600
+depot_price_mul=600
+crossing_price=6000000
+collides_ways=false
+conflicts_tracks=false
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS III_310
+layer=tunnel
+mode=blueprint
+sleepers=CRTSIII/CRTS3_bl.png
+rails=@stock/common/rails.png
+border=base/tunnel_BP.png
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS III_310
+layer=tunnel
+mode=built
+base=base/cement_T.png
+sleepers=CRTSIII/CRTS3_T.png
+border=base/tunnel.png
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS III_310
+layer=tunnel
+mode=built_branch
+base=base/cement_T.png
+sleepers=CRTSIII/CRTS3_BT.png
+border=base/tunnel.png
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS III_310
+layer=tunnel
+mode=built_diamond
+base=base/cement_T.png
+sleepers=CRTSIII/CRTS3_BT.png
+border=base/tunnel.png
+==================================================
+[TrackKind]
+schema=1
+id=CRTS III_250
+name_loc=CRTS III_250_name
+name_en=CRTS III_250
+
+;ground 
+[TrackLayer]
+schema=1
+track_kind_id=CRTS III_250
+layer=ground
+max_speed=250
+price=900000
+angle_speed_factor=4.71
+station_price_mul=200
+depot_price_mul=200
+crossing_price=900000
+collides_ways=false
+conflicts_tracks=false
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS III_250
+layer=ground
+mode=blueprint
+sleepers=CRTSIII/CRTS3_bl.png
+rails=@stock/common/rails.png
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS III_250
+layer=ground
+mode=built
+base=base/cement_base.png
+sleepers=CRTSIII/CRTS3.png
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS III_250
+layer=ground
+mode=built_branch
+base=base/cement_base.png
+sleepers=CRTSIII/CRTS3_B.png
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS III_250
+layer=ground
+mode=built_diamond
+base=base/cement_base.png
+sleepers=CRTSIII/CRTS3_B.png
+
+;viaduct 
+[TrackLayer]
+schema=1
+track_kind_id=CRTS III_250
+layer=viaduct
+max_speed=250
+price=4000000
+angle_speed_factor=4.71
+station_price_mul=400
+depot_price_mul=400
+crossing_price=4000000
+collides_ways=false
+conflicts_tracks=false
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS III_250
+layer=viaduct
+mode=blueprint
+sleepers=CRTSIII/CRTS3_bl.png
+rails=@stock/common/rails.png
+border=base/border_BP.png
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS III_250
+layer=viaduct
+mode=built
+base=base/cement_base.png
+sleepers=CRTSIII/CRTS3.png
+border=base/border.png
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS III_250
+layer=viaduct
+mode=built_branch
+base=base/cement_base.png
+sleepers=CRTSIII/CRTS3_B.png
+border=base/border.png
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS III_250
+layer=viaduct
+mode=built_diamond
+base=base/cement_base.png
+sleepers=CRTSIII/CRTS3_B.png
+border=base/border.png
+
+;tunnel 
+[TrackLayer]
+schema=1
+track_kind_id=CRTS III_250
+layer=tunnel
+max_speed=250
+price=6000000
+angle_speed_factor=4.71
+station_price_mul=600
+depot_price_mul=600
+crossing_price=6000000
+collides_ways=false
+conflicts_tracks=false
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS III_250
+layer=tunnel
+mode=blueprint
+sleepers=CRTSIII/CRTS3_bl.png
+rails=@stock/common/rails.png
+border=base/tunnel_BP.png
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS III_250
+layer=tunnel
+mode=built
+base=base/cement_T.png
+sleepers=CRTSIII/CRTS3_T.png
+border=base/tunnel.png
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS III_250
+layer=tunnel
+mode=built_branch
+base=base/cement_T.png
+sleepers=CRTSIII/CRTS3_BT.png
+border=base/tunnel.png
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS III_250
+layer=tunnel
+mode=built_diamond
+base=base/cement_T.png
+sleepers=CRTSIII/CRTS3_BT.png
+border=base/tunnel.png
+
+===================================================================
+;CRTS II double block
+
+[TrackKind]
+schema=1
+id=CRTS II_double block_350
+name_loc=CRTS II_double block_350_name
+name_en=CRTS II_DBL_350
+
+;ground 
+[TrackLayer]
+schema=1
+track_kind_id=CRTS II_double block_350
+layer=ground
+max_speed=350
+price=900000
+angle_speed_factor=4.71
+station_price_mul=200
+depot_price_mul=200
+crossing_price=900000
+collides_ways=false
+conflicts_tracks=false
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS II_double block_350
+layer=ground
+mode=blueprint
+sleepers=CRTSII2/BL.png
+rails=@stock/common/rails.png
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS II_double block_350
+layer=ground
+mode=built
+base=base/cement_base.png
+sleepers=CRTSII2/S.png
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS II_double block_350
+layer=ground
+mode=built_branch
+base=base/cement_base.png
+sleepers=CRTSII2/S.png
+[TrackMode]
+schema=1
+track_kind_id=CRTS II_double block_350
+layer=ground
+mode=built_diamond
+base=base/cement_base.png
+sleepers=CRTSII2/SB.png
+
+;viaduct 
+[TrackLayer]
+schema=1
+track_kind_id=CRTS II_double block_350
+layer=viaduct
+max_speed=350
+price=4000000
+angle_speed_factor=4.71
+station_price_mul=400
+depot_price_mul=400
+crossing_price=4000000
+collides_ways=false
+conflicts_tracks=false
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS II_double block_350
+layer=viaduct
+mode=blueprint
+sleepers=CRTSII2/BL.png
+rails=@stock/common/rails.png
+border=base/border_BP.png
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS II_double block_350
+layer=viaduct
+mode=built
+base=base/cement_base.png
+sleepers=CRTSII2/S.png
+border=base/border.png
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS II_double block_350
+layer=viaduct
+mode=built_branch
+base=base/cement_base.png
+sleepers=CRTSII2/SB.png
+border=base/border.png
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS II_double block_350
+layer=viaduct
+mode=built_diamond
+base=base/cement_base.png
+sleepers=CRTSII2/SB.pngborder
+
+;tunnel 
+[TrackLayer]
+schema=1
+track_kind_id=CRTS II_double block_350
+layer=tunnel
+max_speed=350
+price=6000000
+angle_speed_factor=4.71
+station_price_mul=600
+depot_price_mul=600
+crossing_price=6000000
+collides_ways=false
+conflicts_tracks=false
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS II_double block_350
+layer=tunnel
+mode=blueprint
+sleepers=CRTSII2/BL.png
+rails=@stock/common/rails.png
+border=base/tunnel_BP.png
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS II_double block_350
+layer=tunnel
+mode=built
+base=base/cement_T.png
+sleepers=CRTSII2/ST.png
+border=base/tunnel.png
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS II_double block_350
+layer=tunnel
+mode=built_branch
+base=base/cement_T.png
+sleepers=CRTSII2/SBT.png
+border=base/tunnel.png
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS II_double block_350
+layer=tunnel
+mode=built_diamond
+base=base/cement_T.png
+sleepers=CRTSII2/SBT.png
+border=base/tunnel.png
+
+=============================================
+;CRTS I Slab 1
+
+[TrackKind]
+schema=1
+id=CRTS I Slab1_320
+name_loc=CRTS I Slab1_320_name
+name_en=CRTS I Slab1_320
+
+;ground 
+[TrackLayer]
+schema=1
+track_kind_id=CRTS I Slab1_320
+layer=ground
+max_speed=320
+price=900000
+angle_speed_factor=4.71
+station_price_mul=200
+depot_price_mul=200
+crossing_price=900000
+collides_ways=false
+conflicts_tracks=false
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS I Slab1_320
+layer=ground
+mode=blueprint
+sleepers=slab/bl.png
+rails=@stock/common/rails.png
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS I Slab1_320
+layer=ground
+mode=built
+base=base/cement_base.png
+sleepers=slab/1.png
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS I Slab1_320
+layer=ground
+mode=built_branch
+base=base/cement_base.png
+sleepers=slab/branch.png
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS I Slab1_320
+layer=ground
+mode=built_diamond
+base=base/cement_base.png
+sleepers=slab/branch.png
+
+;viaduct  
+[TrackLayer]
+schema=1
+track_kind_id=CRTS I Slab1_320
+layer=viaduct 
+max_speed=320
+price=900000
+angle_speed_factor=4.71
+station_price_mul=200
+depot_price_mul=200
+crossing_price=900000
+collides_ways=false
+conflicts_tracks=false
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS I Slab1_320
+layer=viaduct 
+mode=blueprint
+sleepers=slab/bl.png
+rails=@stock/common/rails.png
+border=base/border_BP.png
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS I Slab1_320
+layer=viaduct 
+mode=built
+base=base/cement_base.png
+sleepers=slab/1.png
+border=base/border.png
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS I Slab1_320
+layer=viaduct 
+mode=built_branch
+base=base/cement_base.png
+sleepers=slab/branch.png
+border=base/border.png
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS I Slab1_320
+layer=viaduct 
+mode=built_diamond
+base=base/cement_base.png
+sleepers=slab/branch.png
+border=base/border.png
+
+;tunnel 
+[TrackLayer]
+schema=1
+track_kind_id=CRTS I Slab1_320
+layer=tunnel
+max_speed=320
+price=900000
+angle_speed_factor=4.71
+station_price_mul=200
+depot_price_mul=200
+crossing_price=900000
+collides_ways=false
+conflicts_tracks=false
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS I Slab1_320
+layer=tunnel
+mode=blueprint
+sleepers=slab/bl.png
+rails=@stock/common/rails.png
+border=base/tunnel_BP.png
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS I Slab1_320
+layer=tunnel
+mode=built
+base=base/cement_T.png
+sleepers=slab/1T.png
+border=base/tunnel.png
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS I Slab1_320
+layer=tunnel
+mode=built_branch
+base=base/cement_T.png
+sleepers=slab/branchT.png
+border=base/tunnel.png
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS I Slab1_320
+layer=tunnel
+mode=built_diamond
+base=base/cement_T.png
+sleepers=slab/branchT.png
+border=base/tunnel.png
+
+=============================================
+;CRTS I Slab 2
+
+[TrackKind]
+schema=1
+id=CRTS I Slab2_320
+name_loc=CRTS I Slab2_320_name
+name_en=CRTS I Slab2_320
+
+;ground 
+[TrackLayer]
+schema=1
+track_kind_id=CRTS I Slab2_320
+layer=ground
+max_speed=320
+price=900000
+angle_speed_factor=4.71
+station_price_mul=200
+depot_price_mul=200
+crossing_price=900000
+collides_ways=false
+conflicts_tracks=false
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS I Slab2_320
+layer=ground
+mode=blueprint
+sleepers=slab/bl2.png
+rails=@stock/common/rails.png
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS I Slab2_320
+layer=ground
+mode=built
+base=base/cement_base.png
+sleepers=slab/2.png
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS I Slab2_320
+layer=ground
+mode=built_branch
+base=base/cement_base.png
+sleepers=slab/branch.png
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS I Slab2_320
+layer=ground
+mode=built_diamond
+base=base/cement_base.png
+sleepers=slab/branch.png
+
+;viaduct  
+[TrackLayer]
+schema=1
+track_kind_id=CRTS I Slab2_320
+layer=viaduct 
+max_speed=320
+price=900000
+angle_speed_factor=4.71
+station_price_mul=200
+depot_price_mul=200
+crossing_price=900000
+collides_ways=false
+conflicts_tracks=false
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS I Slab2_320
+layer=viaduct 
+mode=blueprint
+sleepers=slab/bl2.png
+rails=@stock/common/rails.png
+border=base/border_BP.png
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS I Slab2_320
+layer=viaduct 
+mode=built
+base=base/cement_base.png
+sleepers=slab/2.png
+border=base/border.png
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS I Slab2_320
+layer=viaduct 
+mode=built_branch
+base=base/cement_base.png
+sleepers=slab/branch.png
+border=base/border.png
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS I Slab2_320
+layer=viaduct 
+mode=built_diamond
+base=base/cement_base.png
+sleepers=slab/branch.png
+border=base/border.png
+
+;tunnel 
+[TrackLayer]
+schema=1
+track_kind_id=CRTS I Slab2_320
+layer=tunnel
+max_speed=320
+price=900000
+angle_speed_factor=4.71
+station_price_mul=200
+depot_price_mul=200
+crossing_price=900000
+collides_ways=false
+conflicts_tracks=false
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS I Slab2_320
+layer=tunnel
+mode=blueprint
+sleepers=slab/bl2.png
+rails=@stock/common/rails.png
+border=base/tunnel_BP.png
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS I Slab2_320
+layer=tunnel
+mode=built
+base=base/cement_T.png
+sleepers=slab/2T.png
+border=base/tunnel.png
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS I Slab2_320
+layer=tunnel
+mode=built_branch
+base=base/cement_T.png
+sleepers=slab/branchT.png
+border=base/tunnel.png
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS I Slab2_320
+layer=tunnel
+mode=built_diamond
+base=base/cement_T.png
+sleepers=slab/branchT.png
+border=base/tunnel.png
+
+================================================================================================================================
+;CRTS I double block
+
+[TrackKind]
+schema=1
+id=CRTS I_double block_350
+name_loc=CRTS I_double block_350_name
+name_en=CRTS I_DBL_350
+
+;ground 
+[TrackLayer]
+schema=1
+track_kind_id=CRTS I_double block_350
+layer=ground
+max_speed=350
+price=900000
+angle_speed_factor=4.71
+station_price_mul=200
+depot_price_mul=200
+crossing_price=900000
+collides_ways=false
+conflicts_tracks=false
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS I_double block_350
+layer=ground
+mode=blueprint
+sleepers=CRTSI/BL.png
+rails=@stock/common/rails.png
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS I_double block_350
+layer=ground
+mode=built
+base=base/cement_base.png
+sleepers=CRTSI/S.png
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS I_double block_350
+layer=ground
+mode=built_branch
+base=base/cement_base.png
+sleepers=CRTSI/S.png
+[TrackMode]
+schema=1
+track_kind_id=CRTS I_double block_350
+layer=ground
+mode=built_diamond
+base=base/cement_base.png
+sleepers=CRTSI/SB.png
+
+;viaduct 
+[TrackLayer]
+schema=1
+track_kind_id=CRTS I_double block_350
+layer=viaduct
+max_speed=350
+price=4000000
+angle_speed_factor=4.71
+station_price_mul=400
+depot_price_mul=400
+crossing_price=4000000
+collides_ways=false
+conflicts_tracks=false
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS I_double block_350
+layer=viaduct
+mode=blueprint
+sleepers=CRTSI/BL.png
+rails=@stock/common/rails.png
+border=base/border_BP.png
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS I_double block_350
+layer=viaduct
+mode=built
+base=base/cement_base.png
+sleepers=CRTSI/S.png
+border=base/border.png
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS I_double block_350
+layer=viaduct
+mode=built_branch
+base=base/cement_base.png
+sleepers=CRTSI/SB.png
+border=base/border.png
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS I_double block_350
+layer=viaduct
+mode=built_diamond
+base=base/cement_base.png
+sleepers=CRTSI/SB.pngborder
+
+;tunnel 
+[TrackLayer]
+schema=1
+track_kind_id=CRTS I_double block_350
+layer=tunnel
+max_speed=350
+price=6000000
+angle_speed_factor=4.71
+station_price_mul=600
+depot_price_mul=600
+crossing_price=6000000
+collides_ways=false
+conflicts_tracks=false
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS I_double block_350
+layer=tunnel
+mode=blueprint
+sleepers=CRTSI/BL.png
+rails=@stock/common/rails.png
+border=base/tunnel_BP.png
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS I_double block_350
+layer=tunnel
+mode=built
+base=base/cement_T.png
+sleepers=CRTSI/ST.png
+border=base/tunnel.png
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS I_double block_350
+layer=tunnel
+mode=built_branch
+base=base/cement_T.png
+sleepers=CRTSI/SBT.png
+border=base/tunnel.png
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS I_double block_350
+layer=tunnel
+mode=built_diamond
+base=base/cement_T.png
+sleepers=CRTSI/SBT.png
+border=base/tunnel.png
+
+;310
+
+[TrackKind]
+schema=1
+id=CRTS I_double block_310
+name_loc=CRTS I_double block_310_name
+name_en=CRTS I_DBL_310
+
+;ground 
+[TrackLayer]
+schema=1
+track_kind_id=CRTS I_double block_310
+layer=ground
+max_speed=310
+price=900000
+angle_speed_factor=4.71
+station_price_mul=200
+depot_price_mul=200
+crossing_price=900000
+collides_ways=false
+conflicts_tracks=false
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS I_double block_310
+layer=ground
+mode=blueprint
+sleepers=CRTSI/BL.png
+rails=@stock/common/rails.png
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS I_double block_310
+layer=ground
+mode=built
+base=base/cement_base.png
+sleepers=CRTSI/S.png
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS I_double block_310
+layer=ground
+mode=built_branch
+base=base/cement_base.png
+sleepers=CRTSI/S.png
+[TrackMode]
+schema=1
+track_kind_id=CRTS I_double block_310
+layer=ground
+mode=built_diamond
+base=base/cement_base.png
+sleepers=CRTSI/SB.png
+
+;viaduct 
+[TrackLayer]
+schema=1
+track_kind_id=CRTS I_double block_310
+layer=viaduct
+max_speed=310
+price=4000000
+angle_speed_factor=4.71
+station_price_mul=400
+depot_price_mul=400
+crossing_price=4000000
+collides_ways=false
+conflicts_tracks=false
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS I_double block_310
+layer=viaduct
+mode=blueprint
+sleepers=CRTSI/BL.png
+rails=@stock/common/rails.png
+border=base/border_BP.png
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS I_double block_310
+layer=viaduct
+mode=built
+base=base/cement_base.png
+sleepers=CRTSI/S.png
+border=base/border.png
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS I_double block_310
+layer=viaduct
+mode=built_branch
+base=base/cement_base.png
+sleepers=CRTSI/SB.png
+border=base/border.png
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS I_double block_310
+layer=viaduct
+mode=built_diamond
+base=base/cement_base.png
+sleepers=CRTSI/SB.pngborder
+
+;tunnel 
+[TrackLayer]
+schema=1
+track_kind_id=CRTS I_double block_310
+layer=tunnel
+max_speed=310
+price=6000000
+angle_speed_factor=4.71
+station_price_mul=600
+depot_price_mul=600
+crossing_price=6000000
+collides_ways=false
+conflicts_tracks=false
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS I_double block_310
+layer=tunnel
+mode=blueprint
+sleepers=CRTSI/BL.png
+rails=@stock/common/rails.png
+border=base/tunnel_BP.png
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS I_double block_310
+layer=tunnel
+mode=built
+base=base/cement_T.png
+sleepers=CRTSI/ST.png
+border=base/tunnel.png
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS I_double block_310
+layer=tunnel
+mode=built_branch
+base=base/cement_T.png
+sleepers=CRTSI/SBT.png
+border=base/tunnel.png
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS I_double block_310
+layer=tunnel
+mode=built_diamond
+base=base/cement_T.png
+sleepers=CRTSI/SBT.png
+border=base/tunnel.png
+
+

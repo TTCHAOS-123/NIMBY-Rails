@@ -1,0 +1,1415 @@
+lon	lat	color	text	font_size	max_lod	transparent	demand	population
+116.5943	40.0792	00a1e4	Beijing Capital International Airport	1	3	0	default	333371
+121.8046	31.1413	00a1e4	Shanghai Pudong International Airport	1	3	0	default	253844
+103.9479	30.5548	00a1e4	Chengdu Shuangliu International Airport	1	3	0	default	186195
+102.9384	25.1071	00a1e4	Kunming Changshui International Airport	1	3	0	default	160254
+108.7581	34.4387	00a1e4	Xianyang International Airport	1	3	0	default	157401
+121.3345	31.1977	00a1e4	Shanghai Hongqiao International Airport	1	3	0	default	152126
+106.6566	-6.1239	00a1e4	Soekarno-Hatta International Airport	1	3	0	default	181655
+-99.0728	19.4353	00a1e4	Benito Juarez International Airport	1	3	0	default	167693
+28.8299	40.9912	00a1e4	Istanbul New Airport	1	3	0	default	173364
+-84.4293	33.6378	00a1e4	Hartsfield-Jackson Atlanta International Airport	1	3	0	default	368437
+-87.9092	41.978	00a1e4	O'Hare International Airport	1	3	0	default	282163
+-97.0465	32.8965	00a1e4	Dallas/Fort Worth International Airport	1	3	0	default	250223
+8.5249	50.0229	00a1e4	Frankfurt Airport	1	3	0	default	235186
+101.7066	2.7448	00a1e4	Kuala Lumpur International Airport	1	3	0	default	207788
+-118.4214	33.9422	00a1e4	Los Angeles International Airport	1	3	0	default	293560
+-0.4588	51.4677	00a1e4	London Heathrow Airport	1	3	0	default	269627
+77.0847	28.5552	00a1e4	Indira Gandhi International Airport	1	3	0	default	228302
+2.5711	49.0069	00a1e4	Charles de Gaulle Airport	1	3	0	default	253833
+4.7415	52.327	00a1e4	Amsterdam Airport Schiphol	1	3	0	default	239023
+-104.6854	39.8607	00a1e4	Denver International Airport	1	3	0	default	230052
+113.9173	22.3126	00a1e4	Hong Kong International Airport	1	3	0	default	238050
+-79.6115	43.6816	00a1e4	Pearson International Airport	1	3	0	default	168322
+103.9902	1.3612	00a1e4	Changi International Airport	1	3	0	default	227610
+37.4238	55.9761	00a1e4	Sheremetyevo International Airport	1	3	0	default	166442
+-80.9457	35.2107	00a1e4	Charlotte Douglas International Airport	1	3	0	default	167229
+55.3529	25.2487	00a1e4	Dubai Airport	1	3	0	default	287989
+11.7901	48.353	00a1e4	Franz Josef Strauss Airport	1	3	0	default	159804
+-112.0094	33.4329	00a1e4	Phoenix Sky Harbor International Airport	1	3	0	default	154292
+-95.333	29.9841	00a1e4	George Bush Intercontinental Airport	1	3	0	default	149967
+-74.1773	40.6891	00a1e4	Newark Liberty International Airport	1	3	0	default	154454
+100.7486	13.6819	00a1e4	Suvarnabhumi Airport	1	3	0	default	218072
+-122.308	47.4476	00a1e4	Seattle-Tacoma International Airport	1	3	0	default	172764
+151.182	-33.9499	00a1e4	Sydney (Kingsford Smith) Airport	1	3	0	default	148156
+-73.7794	40.6429	00a1e4	John F. Kennedy International Airport	1	3	0	default	208503
+-115.1611	36.0861	00a1e4	McCarran International Airport	1	3	0	default	172303
+-122.3841	37.6225	00a1e4	San Francisco International Airport	1	3	0	default	191395
+139.7806	35.5457	00a1e4	Haneda Airport	1	3	0	default	285016
+-71.0135	42.363	00a1e4	Logan International Airport	1	3	0	default	141960
+-73.8734	40.7757	00a1e4	LaGuardia Airport	1	3	0	default	138710
+72.8637	19.0901	00a1e4	Chhatrapati Shivaji International Airport	1	3	0	default	156852
+-93.2209	44.878	00a1e4	Minneapolis-St. Paul International Airport	1	3	0	default	134300
+-80.2867	25.795	00a1e4	Miami International Airport	1	3	0	default	153081
+144.8335	-37.6671	00a1e4	Tullamarine Airport	1	3	0	default	128720
+121.0219	14.5123	00a1e4	Ninoy Aquino International Airport	1	3	0	default	159660
+-75.2352	39.875	00a1e4	Philadelphia International Airport	1	3	0	default	125430
+126.4416	37.4634	00a1e4	Incheon International Airport	1	3	0	default	237347
+100.6035	13.9122	00a1e4	Don Mueang International Airport	1	3	0	default	122608
+77.7076	13.1967	00a1e4	Kempegowda International Airport	1	3	0	default	118608
+8.5532	47.4635	00a1e4	Zurich Airport	1	3	0	default	118288
+-77.0435	38.8534	00a1e4	Ronald Reagan National Airport	1	3	0	default	114990
+-80.151	26.072	00a1e4	Fort Lauderdale-Hollywood International Airport	1	3	0	default	105250
+113.8061	22.6376	00a1e4	Shenzhen Bao'an International Airport	1	3	0	default	176439
+11.0997	60.1979	00a1e4	Oslo Airport Gardermoen	1	3	0	default	104384
+11.0997	60.1979	00a1e4	Oslo Gardermoen Airport	1	3	0	default	104384
+2.3557	48.7485	00a1e4	Paris Orly Airport	1	3	0	default	95664
+16.5849	48.105	00a1e4	Vienna International Airport	1	3	0	default	94736
+12.2269	41.8144	00a1e4	Leonardo da Vinci-Fiumicino Airport	1	3	0	default	94576
+121.2346	25.0793	00a1e4	Taiwan Taoyuan International Airport	1	3	0	default	162297
+-3.5741	40.4948	00a1e4	Adolfo Suarez Madrid-Barajas Airport	1	3	0	default	205691
+-83.353	42.2057	00a1e4	Detroit Metropolitan Wayne County Airport	1	3	0	default	90320
+-74.1487	4.7029	00a1e4	El Dorado International Airport	1	3	0	default	86704
+-73.7426	45.4687	00a1e4	Montreal-Pierre Elliott Trudeau International Airport	1	3	0	default	86000
+12.651	55.6091	00a1e4	Copenhagen Airport	1	3	0	default	85360
+24.9472	60.3214	00a1e4	Helsinki-Vantaa Airport	1	3	0	default	84640
+153.1215	-27.3874	00a1e4	Brisbane Airport	1	3	0	default	83888
+-76.6689	39.1795	00a1e4	Baltimore/Wash International Thurgood Marshall Airport	1	3	0	default	83630
+17.937	59.6468	00a1e4	Stockholm Arlanda Airport	1	3	0	default	82464
+-123.1799	49.193	00a1e4	Vancouver International Airport	1	3	0	default	79760
+-117.1922	32.7334	00a1e4	San Diego International Airport	1	3	0	default	76740
+-46.4813	-23.4378	00a1e4	Sao Paulo-Guarulhos International Airport	1	3	0	default	76624
+80.1844	12.993	00a1e4	Chennai Airport	1	3	0	default	76608
+135.2225	34.4342	00a1e4	Kansai International Airport	1	3	0	default	75744
+6.7617	51.2869	00a1e4	Dusseldorf International Airport	1	3	0	default	70256
+-82.5349	27.9792	00a1e4	Tampa International Airport	1	3	0	default	70170
+-77.4535	38.9523	00a1e4	Washington Dulles International Airport	1	3	0	default	69130
+-122.5931	45.5875	00a1e4	Portland International Airport	1	3	0	default	68860
+51.5581	25.2676	00a1e4	Hamad International Airport	1	3	0	default	66704
+-86.6831	36.1196	00a1e4	Nashville International Airport	1	3	0	default	65550
+46.7029	24.9593	00a1e4	King Khaled International Airport	1	3	0	default	65408
+-90.3705	38.7496	00a1e4	Lambert-St. Louis International Airport	1	3	0	default	61330
+-114.0106	51.1208	00a1e4	Calgary International Airport	1	3	0	default	61296
+4.4786	50.901	00a1e4	Brussels Airport	1	3	0	default	60576
+13.3038	52.5568	00a1e4	Tegel Airport	1	3	0	default	60384
+-87.7508	41.7854	00a1e4	Chicago Midway International Airport	1	3	0	default	59090
+174.7912	-37.0089	00a1e4	Auckland Airport	1	3	0	default	58256
+-96.8498	32.845	00a1e4	Dallas Love Field	1	3	0	default	56930
+-85.7354	38.1717	00a1e4	Louisville International Airport	1	3	0	default	56600
+-121.9293	37.3633	00a1e4	Norman Y. Mineta San Jose International Airport	1	3	0	default	55430
+9.9946	53.6364	00a1e4	Hamburg Airport	1	3	0	default	54576
+-78.7872	35.8804	00a1e4	Raleigh-Durham International Airport	1	3	0	default	53710
+-122.2171	37.7222	00a1e4	Metropolitan Oakland International Airport	1	3	0	default	52120
+-84.6615	39.0555	00a1e4	Cincinnati/Northern Kentucky Airport	1	3	0	default	51760
+37.2736	55.5995	00a1e4	Vnukovo Airport	1	3	0	default	50672
+-0.1823	51.1541	00a1e4	London Gatwick Airport	1	3	0	default	155254
+34.8809	32.0027	00a1e4	Ben Gurion International Airport	1	3	0	default	49648
+-97.665	30.1935	00a1e4	Austin-Bergstrom International Airport	1	3	0	default	49020
+6.1081	46.2378	00a1e4	Geneve Airport	1	3	0	default	47072
+20.9733	52.1709	00a1e4	Frederic Chopin Airport	1	3	0	default	46816
+-121.5904	38.6872	00a1e4	Sacramento International Airport	1	3	0	default	46180
+8.7235	45.6296	00a1e4	Milano Malpensa Airport	1	3	0	default	45856
+-95.2769	29.6471	00a1e4	William P. Hobby Airport	1	3	0	default	45240
+9.2778	45.4442	00a1e4	Milano Linate Airport	1	3	0	default	44752
+-6.2476	53.4288	00a1e4	Dublin Airport	1	3	0	default	43824
+88.4393	22.6453	00a1e4	Netaji Subhas Chandra Bose Airport	1	3	0	default	42672
+-9.1319	38.781	00a1e4	Lisbon Portela Airport	1	3	0	default	41920
+115.9602	-31.9336	00a1e4	Perth Airport	1	3	0	default	41888
+-47.1418	-23.0061	00a1e4	Viracopos Airport	1	3	0	default	41168
+-94.7212	39.3023	00a1e4	Kansas City International Airport	1	3	0	default	40890
+-2.2734	53.3629	00a1e4	Manchester Airport	1	3	0	default	39968
+-81.8512	41.4066	00a1e4	Cleveland Hopkins International Airport	1	3	0	default	39470
+-46.6596	-23.6269	00a1e4	Sao Paulo/Congonhas Airport	1	3	0	default	38960
+116.0498	5.9336	00a1e4	Kota Kinabalu International Airport	1	3	0	default	38896
+37.9042	55.4091	00a1e4	Moscow Domodedovo Airport	1	3	0	default	37712
+-82.893	39.9971	00a1e4	John Glenn Columbus International Airport	1	3	0	default	37520
+55.5137	25.3401	00a1e4	Sharjah International Airport	1	3	0	default	36608
+-81.7588	26.5329	00a1e4	Southwest Florida International Airport	1	3	0	default	36470
+130.4474	33.5868	00a1e4	Fukuoka Airport	1	3	0	default	36224
+-117.868	33.6742	00a1e4	John Wayne Airport	1	3	0	default	35050
+-47.9117	-15.8717	00a1e4	Brasilia International Airport	1	3	0	default	34320
+30.2676	59.8017	00a1e4	Pulkovo Airport	1	3	0	default	34272
+-98.4692	29.5334	00a1e4	San Antonio International Airport	1	3	0	default	34020
+9.1936	48.6907	00a1e4	Stuttgart Airport	1	3	0	default	34016
+29.3076	40.8993	00a1e4	Sabiha Gokcen International Airport	1	3	0	default	32272
+0.0549	51.5043	00a1e4	London City Airport	1	3	0	default	32080
+23.9546	37.9373	00a1e4	Eleftherios Venizelos International Airport	1	3	0	default	32064
+-118.3592	34.2032	00a1e4	Bob Hope Airport	1	3	0	default	31120
+138.5331	-34.9472	00a1e4	Adelaide Airport	1	3	0	default	30096
+7.1389	50.8678	00a1e4	Cologne Bonn Airport	1	3	0	default	29968
+14.2706	50.102	00a1e4	Vaclav Havel Airport Prague	1	3	0	default	29744
+6.2094	49.6264	00a1e4	Luxembourg Airport	1	3	0	default	28608
+-87.8972	42.9465	00a1e4	General Mitchell International Airport	1	3	0	default	28080
+-117.5992	34.0541	00a1e4	Ontario International Airport	1	3	0	default	27870
+12.2878	57.6624	00a1e4	Goteborg Landvetter Airport	1	3	0	default	27808
+135.439	34.784	00a1e4	Itami Airport	1	3	0	default	27712
+2.079	41.2969	00a1e4	Barcelona-El Prat Airport	1	3	0	default	175545
+19.2535	47.4353	00a1e4	Budapest Ferenc Liszt International Airport	1	3	0	default	26912
+153.5081	-28.1649	00a1e4	Gold Coast Airport	1	3	0	default	25072
+5.0865	45.7245	00a1e4	Lyon Saint-Exupery International Airport	1	3	0	default	24848
+23.9726	56.9222	00a1e4	Riga International Airport	1	3	0	default	24560
+28.0351	53.89	00a1e4	Minsk National Airport	1	3	0	default	24368
+1.3581	43.6433	00a1e4	Toulouse-Blagnac Airport	1	3	0	default	23840
+-149.9979	61.181	00a1e4	Ted Stevens Anchorage International Airport	1	3	0	default	23760
+3.2109	36.7013	00a1e4	Houari Boumediene Airport	1	3	0	default	23344
+120.3519	22.575	00a1e4	Kaohsiung International Airport	1	3	0	default	23040
+-66.1028	18.4589	00a1e4	Isla Grande	1	3	0	default	22784
+-95.8899	41.3011	00a1e4	Eppley Airfield	1	3	0	default	22210
+-58.5474	-34.8168	00a1e4	Ministro Pistarini Airport	1	3	0	default	22192
+-43.1642	-22.9104	00a1e4	Santos Dumont Airport	1	3	0	default	21664
+-84.2115	9.9934	00a1e4	Juan Santamaria International Airport	1	3	0	default	21520
+172.5358	-43.4848	00a1e4	Christchurch International Airport	1	3	0	default	21312
+-78.7308	42.9402	00a1e4	Buffalo Niagara International Airport	1	3	0	default	21000
+-68.3666	18.5698	00a1e4	Punta Cana International Airport	1	3	0	default	20912
+5.6227	58.881	00a1e4	Stavanger Airport Sola	1	3	0	default	20896
+-116.2219	43.5693	00a1e4	Boise Air Terminal (Gowen Field)	1	3	0	default	20310
+-106.611	35.0377	00a1e4	Albuquerque International Sunport	1	3	0	default	19830
+77.0426	43.3557	00a1e4	Almaty Airport	1	3	0	default	19760
+12.3426	45.5035	00a1e4	Venice Marco Polo Airport	1	3	0	default	19024
+-79.3959	43.632	00a1e4	Toronto City Centre Airport	1	3	0	default	18704
+-75.6673	45.322	00a1e4	Ottawa/Macdonald-Cartier International Airport	1	3	0	default	18272
+30.8916	50.3402	00a1e4	Boryspil International Airport	1	3	0	default	18240
+-76.2023	36.8947	00a1e4	Norfolk International Airport	1	3	0	default	17510
+9.6872	52.4614	00a1e4	Hannover Airport	1	3	0	default	17392
+-85.5349	42.8766	00a1e4	Gerald R. Ford International Airport	1	3	0	default	17380
+-8.681	41.2488	00a1e4	Porto Airport	1	3	0	default	17312
+5.2221	43.4418	00a1e4	Marseille Provence Airport	1	3	0	default	17136
+17.9447	59.3546	00a1e4	Bromma Airport	1	3	0	default	16192
+2.729	39.5532	00a1e4	Palma de Mallorca Airport	1	3	0	default	16016
+-83.9988	35.8096	00a1e4	McGhee Tyson Airport	1	3	0	default	15880
+-3.3595	55.9501	00a1e4	Edinburgh Airport	1	3	0	default	15376
+-4.5	36.6788	00a1e4	Malaga Airport	1	3	0	default	15328
+9.1604	55.7407	00a1e4	Billund Airport	1	3	0	default	15248
+-58.4167	-34.5562	00a1e4	Jorge Newbery Airport	1	3	0	default	15040
+11.2933	44.5293	00a1e4	Guglielmo Marconi Airport	1	3	0	default	14944
+101.5503	3.1309	00a1e4	Sultan Abdul Aziz Shah Airport	1	3	0	default	14768
+-77.6652	43.1276	00a1e4	Greater Rochester International Airport	1	3	0	default	14750
+103.6483	1.6059	00a1e4	Senai Airport	1	3	0	default	14608
+-95.8868	36.1968	00a1e4	Tulsa International Airport	1	3	0	default	14590
+-77.1112	-12.0218	00a1e4	Jorge Chavez International Airport	1	3	0	default	14448
+-0.7022	44.831	00a1e4	Bordeaux Airport	1	3	0	default	14240
+-89.3377	43.1421	00a1e4	Dane County Regional Airport	1	3	0	default	14040
+73.9184	18.5803	00a1e4	Pune Airport	1	3	0	default	13712
+-116.5096	33.8303	00a1e4	Palm Springs International Airport	1	3	0	default	13630
+-118.1534	33.8156	00a1e4	Long Beach Airport	1	3	0	default	13590
+145.7515	-16.8778	00a1e4	Cairns Airport	1	3	0	default	13360
+35.4908	33.8181	00a1e4	Beirut-Rafic Hariri International Airport	1	3	0	default	13280
+16.0723	45.7403	00a1e4	Zagreb International Airport	1	3	0	default	13104
+-43.2586	-22.8112	00a1e4	Galeao Antonio Carlos Jobim International Airport	1	3	0	default	12752
+-73.7083	41.068	00a1e4	Westchester County Airport	1	3	0	default	12680
+-94.2971	36.2753	00a1e4	Northwest Arkansas Regional	1	3	0	default	12280
+-84.2202	39.9053	00a1e4	James M. Cox Dayton International Airport	1	3	0	default	12200
+10.9251	63.4548	00a1e4	Trondheim Airport Vaernes	1	3	0	default	12112
+132.9195	34.4375	00a1e4	Hiroshima Airport	1	3	0	default	11952
+19.7937	50.0755	00a1e4	J. Paul II International Airport Krakow-Balice	1	3	0	default	11488
+-1.7333	52.4525	00a1e4	Birmingham International Airport	1	3	0	default	11472
+120.5575	15.1872	00a1e4	Diosdado Macapagal International (Clark International)	1	3	0	default	11424
+113.5894	22.1499	00a1e4	Macau International Airport	1	3	0	default	11168
+149.1918	-35.3029	00a1e4	Canberra Airport	1	3	0	default	11040
+18.6021	-33.9718	00a1e4	Cape Town International Airport	1	3	0	default	11040
+50.6329	26.2697	00a1e4	Bahrain International Airport	1	3	0	default	10736
+-119.7197	36.776	00a1e4	Fresno Yosemite International Airport	1	3	0	default	10550
+0.2442	51.887	00a1e4	Stansted Airport	1	3	0	default	10480
+24.8368	59.4144	00a1e4	Tallinn Airport	1	3	0	default	10448
+-22.6266	63.9849	00a1e4	Keflavik International Airport	1	3	0	default	10320
+13.5368	52.3977	00a1e4	Berlin Brandenburg Airport	1	3	0	default	10288
+-76.7529	40.1932	00a1e4	Harrisburg International Airport	1	3	0	default	10200
+-82.5541	27.396	00a1e4	Sarasota Bradenton International Airport	1	3	0	default	10190
+-111.9799	40.7901	00a1e4	Salt Lake City International Airport	1	3	0	default	10070
+-9.0301	38.8833	00a1e4	Alverca	1	3	0	default	10064
+-81.3316	28.5462	00a1e4	Orlando Executive	1	3	0	default	10000
+-80.237	40.4918	00a1e4	Pittsburgh International Airport	1	3	0	default	9970
+11.0781	49.4983	00a1e4	Nuremberg Airport	1	3	0	default	9616
+12.2296	51.4212	00a1e4	Leipzig/Halle Airport	1	3	0	default	9552
+-71.4286	41.7224	00a1e4	Theodore Francis Green Memorial State Airport	1	3	0	default	9350
+44.4019	40.1494	00a1e4	Zvartnots International Airport	1	3	0	default	9280
+-90.3677	34.6677	00a1e4	Tunica Municipalcipal Airport	1	3	0	default	9140
+147.5052	-42.8373	00a1e4	Hobart International Airport	1	3	0	default	9136
+-7.5867	33.3667	00a1e4	Mohamed V International Airport	1	3	0	default	8848
+14.4923	35.8474	00a1e4	Malta International Airport	1	3	0	default	8672
+-104.7033	38.8004	00a1e4	Colorado Springs Airport	1	3	0	default	8450
+18.4687	54.381	00a1e4	Gdansk Lech Walesa Airport	1	3	0	default	8400
+-0.3665	51.8781	00a1e4	London Luton Airport	1	3	0	default	8368
+174.8077	-41.3269	00a1e4	Wellington International Airport	1	3	0	default	8336
+-97.2379	49.9105	00a1e4	Winnipeg James Armstrong Richardson International Airport	1	3	0	default	8288
+7.649	45.201	00a1e4	Turin Airport	1	3	0	default	8240
+13.7695	51.1343	00a1e4	Dresden International Airport	1	3	0	default	8208
+-86.7638	34.637	00a1e4	Huntsville International Airport	1	3	0	default	7890
+126.7942	37.559	00a1e4	Gimpo International Airport	1	3	0	default	7840
+55.8822	54.5544	00a1e4	Ufa International Airport	1	3	0	default	7728
+114.9291	4.9424	00a1e4	Brunei International Airport	1	3	0	default	7696
+54.642	24.4319	00a1e4	Abu Dhabi International Airport	1	3	0	default	7600
+-93.3966	37.2394	00a1e4	Springfield-Branson National Airport	1	3	0	default	7500
+-89.2221	42.3036	00a1e4	Chicago Rockford International Airport	1	3	0	default	7450
+8.7896	53.0453	00a1e4	Bremen Airport	1	3	0	default	7216
+-86.2951	39.7163	00a1e4	Indianapolis International Airport	1	3	0	default	6920
+20.3024	44.8183	00a1e4	Belgrad Nikola Tesla Airport	1	3	0	default	6800
+85.3582	27.6939	00a1e4	Tribhuvan International Airport	1	3	0	default	6784
+-75.4423	40.6512	00a1e4	Lehigh Valley International Airport	1	3	0	default	6780
+-4.4318	55.8642	00a1e4	Glasgow International Airport	1	3	0	default	6768
+-122.2794	47.9088	00a1e4	Snohomish County - Paine Field	1	3	0	default	6600
+30.4508	50.4019	00a1e4	Kyiv International Airport	1	3	0	default	6480
+9.6988	45.671	00a1e4	Orio al Serio International Airport	1	3	0	default	6416
+-79.9263	43.1614	00a1e4	Hamilton Airport	1	3	0	default	6416
+12.9973	47.7912	00a1e4	W. A. Mozart Salzburg Airport	1	3	0	default	6368
+-1.6085	47.1518	00a1e4	Nantes Atlantique Airport	1	3	0	default	6320
+32.9987	40.1231	00a1e4	Esenboga International Airport	1	3	0	default	6240
+50.1748	26.3929	00a1e4	King Abdulaziz AB	1	3	0	default	5984
+5.2199	60.2962	00a1e4	Bergen Airport	1	3	0	default	5936
+9.8681	57.0864	00a1e4	Aalborg Airport	1	3	0	default	5920
+-63.1385	-17.6595	00a1e4	Viru Viru International Airport	1	3	0	default	5920
+-85.1879	40.9798	00a1e4	Fort Wayne International Airport	1	3	0	default	5890
+10.8859	45.3972	00a1e4	Verona Villafranca Airport	1	3	0	default	5872
+-87.1881	30.4726	00a1e4	Pensacola International Airport	1	3	0	default	5760
+-82.6877	27.9099	00a1e4	St. Petersburg-Clearwater International Airport	1	3	0	default	5710
+-65.9974	18.4432	00a1e4	Luis Munoz Marin International Airport	1	3	0	default	5648
+13.3697	55.5362	00a1e4	Malmo Airport	1	3	0	default	5536
+-59.4879	13.0773	00a1e4	Grantley Adams International Airport	1	3	0	default	5536
+16.7656	41.1534	00a1e4	Palese Airport	1	3	0	default	5520
+-117.4	47.6667	00a1e4	Fairchild AFB	1	3	0	default	5500
+-79.9704	37.3205	00a1e4	Roanoke-Blacksburg Regional Airport	1	3	0	default	5490
+28.245	-26.136	00a1e4	O.R. Tambo International Airport	1	3	0	default	5488
+26.0771	44.5712	00a1e4	Bucharest Henri Coanda International Airport	1	3	0	default	5472
+-111.6526	33.3059	00a1e4	Phoenix-Mesa Gateway Airport	1	3	0	default	5380
+121.5549	25.0665	00a1e4	Taipei Songshan Airport	1	3	0	default	5360
+-88.5217	44.2566	00a1e4	Outagamie County Regional Airport	1	3	0	default	5330
+-40.2814	-20.2561	00a1e4	Eurico de Aguiar Salles Airport	1	3	0	default	5232
+49.7989	26.4674	00a1e4	King Fahd International Airport	1	3	0	default	5136
+-88.1436	44.4785	00a1e4	Austin Straubel International Airport	1	3	0	default	5080
+151.8401	-32.7946	00a1e4	Newcastle Airport	1	3	0	default	4976
+-123.4217	48.6463	00a1e4	Victoria International Airport	1	3	0	default	4960
+-117.5424	47.62	00a1e4	Spokane International Airport	1	3	0	default	4920
+14.9333	37.4	00a1e4	NAS Sigonella	1	3	0	default	4896
+-73.0992	40.7958	00a1e4	Long Island MacArthur Airport	1	3	0	default	4860
+-75.6333	45.4833	00a1e4	Gatineau Airport	1	3	0	default	4832
+-106.6916	52.1724	00a1e4	Saskatoon International Airport	1	3	0	default	4832
+14.3477	67.2644	00a1e4	Bodo Airport	1	3	0	default	4768
+-85.7989	30.3578	00a1e4	NW Florida Beaches Int	1	3	0	default	4600
+-120.6433	35.2375	00a1e4	San Luis County Regional Airport	1	3	0	default	4550
+55.1753	24.9181	00a1e4	Dubai World Central - Al Maktoum International Airport	1	3	0	default	4528
+-76.1115	43.1138	00a1e4	Hancock International Airport	1	3	0	default	4520
+-1.6964	55.0384	00a1e4	Newcastle International Airport	1	3	0	default	4496
+-17.0734	14.6655	00a1e4	Blaise Diagne International Airport	1	3	0	default	4432
+15.44	46.9887	00a1e4	Graz Airport	1	3	0	default	4368
+-0.5543	38.2888	00a1e4	Alicante-Elche Airport	1	3	0	default	4272
+-81.114	33.9389	00a1e4	Columbia Metropolitan Airport	1	3	0	default	4260
+32.7621	68.7792	00a1e4	Murmansk Airport	1	3	0	default	4224
+-5.9001	37.4235	00a1e4	Seville Airport	1	3	0	default	4160
+-81.9914	26.9192	00a1e4	Charlotte County Airport	1	3	0	default	4150
+38.1487	55.5527	00a1e4	Zhukovsky International Airport	1	3	0	default	4128
+-86.5495	30.4954	00a1e4	Destin Fort Walton Beach Airport	1	3	0	default	4060
+-116.9702	32.5424	00a1e4	Tijuana Airport	1	3	0	default	4000
+144.4723	-38.0416	00a1e4	Avalon Airport	1	3	0	default	3952
+-64.6658	32.3616	00a1e4	L.F. Wade International Airport	1	3	0	default	3936
+-74.0635	40.8495	00a1e4	Teterboro Airport	1	3	0	default	3910
+22.2633	60.5134	00a1e4	Turku Airport	1	3	0	default	3872
+-2.8496	53.3357	00a1e4	Liverpool John Lennon Airport	1	3	0	default	3840
+-122.36	49.0253	00a1e4	Abbotsford Airport	1	3	0	default	3840
+134.0194	34.2152	00a1e4	Takamatsu Airport	1	3	0	default	3824
+10.5833	43.8333	00a1e4	Lucca	1	3	0	default	3776
+-25.7012	37.7431	00a1e4	Joao Paulo II Airport	1	3	0	default	3760
+8.8435	44.4127	00a1e4	Genoa Cristoforo Colombo Airport	1	3	0	default	3712
+-110.9369	32.1202	00a1e4	Tucson International Airport	1	3	0	default	3530
+-72.0667	42.8333	00a1e4	Municipal	1	3	0	default	3520
+-97.3184	32.993	00a1e4	Fort Worth Alliance Airport	1	3	0	default	3480
+25.3754	64.9301	00a1e4	Oulu Airport	1	3	0	default	3472
+28.15	-26.2333	00a1e4	Grand Central	1	3	0	default	3376
+107.576	-6.8995	00a1e4	Husein Sastranegara Airport	1	3	0	default	3296
+-96.7547	40.8462	00a1e4	Lincoln Airport	1	3	0	default	3260
+-2.7186	51.383	00a1e4	Bristol Airport	1	3	0	default	3248
+-97.5066	27.7702	00a1e4	Corpus Christi International Airport	1	3	0	default	3240
+-1.341	52.8328	00a1e4	East Midlands Airport	1	3	0	default	3200
+-122.3037	47.5371	00a1e4	Boeing Field International Airport	1	3	0	default	3170
+-8.4938	51.8417	00a1e4	Cork Airport	1	3	0	default	3136
+-81.0543	29.1816	00a1e4	Daytona Beach International Airport	1	3	0	default	3040
+-86.248	33.5586	00a1e4	St Clair County	1	3	0	default	3030
+14.4638	46.2225	00a1e4	Ljubljana Joze Pucnik Airport	1	3	0	default	3024
+-110.8699	32.1708	00a1e4	Davis Monthan AFB	1	3	0	default	2960
+-90.5115	41.4477	00a1e4	Quad City International Airport	1	3	0	default	2930
+-7.9739	37.0175	00a1e4	Faro Airport	1	3	0	default	2880
+5.2152	59.3429	00a1e4	Haugesund Airport	1	3	0	default	2864
+-2.202	57.202	00a1e4	Aberdeen International Airport	1	3	0	default	2832
+-0.4812	39.4879	00a1e4	Valencia Airport	1	3	0	default	2800
+7.683	52.1342	00a1e4	Munster Osnabruck International Airport	1	3	0	default	2768
+-74.5703	39.4571	00a1e4	Atlantic City International Airport	1	3	0	default	2700
+-5.8698	54.6203	00a1e4	George Best Belfast City Airport	1	3	0	default	2688
+3.1053	50.5681	00a1e4	Lille Airport	1	3	0	default	2672
+-74.8132	40.2764	00a1e4	Trenton-Mercer Airport	1	3	0	default	2670
+-6.2162	54.6616	00a1e4	Belfast International Airport	1	3	0	default	2640
+-74.1212	41.5021	00a1e4	Stewart International Airport	1	3	0	default	2600
+-97.6053	35.3848	00a1e4	Will Rogers World Airport	1	3	0	default	2590
+-89.6672	44.7727	00a1e4	Central Wisconsin Airport	1	3	0	default	2570
+115.2506	5.3024	00a1e4	Labuan Airport	1	3	0	default	2480
+5.4409	50.6385	00a1e4	Liege Airport	1	3	0	default	2416
+-87.9167	43.0333	00a1e4	Lawrence J Timmerman	1	3	0	default	2410
+-76.494	37.1323	00a1e4	Newport News/Williamsburg International Airport	1	3	0	default	2380
+-75.8833	41.2333	00a1e4	Wilkes-Barre/Wyoming Valley	1	3	0	default	2380
+9.0573	39.2506	00a1e4	Cagliari Elmas Airport	1	3	0	default	2352
+50.157	53.5058	00a1e4	Kurumoch International Airport	1	3	0	default	2352
+12.8528	56.2972	00a1e4	Angelholm Helsingborg Airport	1	3	0	default	2336
+-86.9294	20.523	00a1e4	Cozumel Airport	1	3	0	default	2336
+105.6333	18.7	00a1e4	Vinh Airport	1	3	0	default	2336
+-111.6702	35.1404	00a1e4	Flagstaff Pulliam Airport	1	3	0	default	2330
+151.55	-32.7333	00a1e4	Maitland	1	3	0	default	2320
+-122.536	48.7937	00a1e4	Bellingham International Airport	1	3	0	default	2320
+19.0745	50.4691	00a1e4	Katowice International Airport	1	3	0	default	2304
+22.1167	65.5478	00a1e4	Lulea Airport	1	3	0	default	2304
+-78.8842	34.9921	00a1e4	Fayetteville Regional Airport	1	3	0	default	2290
+-88.2716	40.0383	00a1e4	Willard University Airport	1	3	0	default	2260
+16.8318	52.4206	00a1e4	Poznan Airport	1	3	0	default	2256
+32.9877	34.5904	00a1e4	Raf Akrotiri	1	3	0	default	2224
+-122.7842	38.51	00a1e4	Sonoma County Airport	1	3	0	default	2210
+-86.8818	21.0407	00a1e4	Cancun International Airport	1	3	0	default	2192
+23.6081	61.4148	00a1e4	Tampere-Pirkkala Airport	1	3	0	default	2192
+135.2279	34.6343	00a1e4	Kobe Airport	1	3	0	default	2160
+-93.05	41.7	00a1e4	Newton Municipal Airport	1	3	0	default	2150
+-82.9342	39.8132	00a1e4	Rickenbacker International Airport	1	3	0	default	2140
+-119.8431	34.4274	00a1e4	Santa Barbara Municipal Airport	1	3	0	default	2130
+4.4397	51.9563	00a1e4	Rotterdam The Hague Airport	1	3	0	default	2128
+-8.9207	52.6996	00a1e4	Shannon Airport	1	3	0	default	2112
+7.6097	51.5169	00a1e4	Dortmund Airport	1	3	0	default	2096
+-106.0883	35.6175	00a1e4	Santa Fe	1	3	0	default	2090
+-121.2392	37.8944	00a1e4	Stockton Airport	1	3	0	default	2090
+-73.8092	42.7458	00a1e4	Albany International Airport	1	3	0	default	2080
+76.9191	8.482	00a1e4	Trivandrum International Airport	1	3	0	default	2064
+13.4734	45.8262	00a1e4	Trieste - Friuli Venezia Giulia Airport	1	3	0	default	2032
+-78.4525	38.141	00a1e4	Charlottesville Albemarle Airport	1	3	0	default	1990
+-75.7	45.45	00a1e4	Rockcliffe St	1	3	0	default	1984
+-83.7408	39.4931	00a1e4	Clinton Field	1	3	0	default	1980
+10.6128	56.3045	00a1e4	Aarhus Airport	1	3	0	default	1968
+-81.3333	28.45	00a1e4	Kissimmee Gateway	1	3	0	default	1960
+-121.8419	36.5871	00a1e4	Monterey Regional Airport	1	3	0	default	1940
+69.6	42.3	00a1e4	Shymkent Airport	1	3	0	default	1936
+48.2249	54.2692	00a1e4	Baratayevka	1	3	0	default	1920
+-83.7456	42.9608	00a1e4	Bishop International Airport	1	3	0	default	1890
+20.5877	54.8897	00a1e4	Khrabrovo Airport	1	3	0	default	1888
+-114.2557	48.3108	00a1e4	Glacier Park International Airport	1	3	0	default	1880
+-76.4587	42.491	00a1e4	Ithaca Tompkins Regional Airport	1	3	0	default	1860
+-80.1744	42.0847	00a1e4	Erie International Airport	1	3	0	default	1830
+55.3737	25.0238	00a1e4	Minhad AB	1	3	0	default	1824
+4.4662	50.4636	00a1e4	Charleroi Brussels South Airport	1	3	0	default	1824
+14.4205	50.0878	00a1e4	Vodochody	1	3	0	default	1760
+-21.9325	64.1311	00a1e4	Reykjavik International Airport	1	3	0	default	1728
+27.7989	63.0051	00a1e4	Kuopio Airport	1	3	0	default	1728
+-89.699	40.6772	00a1e4	Peoria International Airport	1	3	0	default	1700
+16.8757	51.1076	00a1e4	Wroclaw Airport	1	3	0	default	1696
+-74.0275	45.6825	00a1e4	Mirabel International Airport	1	3	0	default	1680
+-88.862	39.8335	00a1e4	Decatur Airport	1	3	0	default	1650
+-58.6098	-34.615	00a1e4	El Palomar	1	3	0	default	1648
+134.6054	34.133	00a1e4	Tokushima Awaodori Airport	1	3	0	default	1632
+-104.9833	39.7333	00a1e4	Centennial Airport	1	3	0	default	1620
+100.6995	4.2223	00a1e4	Sitiawan	1	3	0	default	1616
+13.1048	38.1865	00a1e4	Falcone-Borsellino Airport	1	3	0	default	1616
+-6.7486	34.0361	00a1e4	Sale Airport	1	3	0	default	1600
+-82.9639	42.2742	00a1e4	Windsor International Airport	1	3	0	default	1600
+7.1124	49.2166	00a1e4	Ensheim Airport	1	3	0	default	1552
+7.625	48.5387	00a1e4	Strasbourg Airport	1	3	0	default	1552
+15.2727	56.2686	00a1e4	Kallinge Airport	1	3	0	default	1520
+-84.0828	43.5358	00a1e4	MBS International Airport	1	3	0	default	1500
+-151.2473	60.5706	00a1e4	Kenai Municipal Airport	1	3	0	default	1490
+-118.4901	34.2071	00a1e4	Van Nuys Airport	1	3	0	default	1480
+147.463	-35.1657	00a1e4	Wagga Wagga Airport	1	3	0	default	1472
+9.5244	47.6731	00a1e4	Friedrichshafen Airport	1	3	0	default	1456
+0.6966	51.5702	00a1e4	London Southend Airport	1	3	0	default	1440
+-117.6854	34.1124	00a1e4	Cable Airport	1	3	0	default	1430
+19.8969	60.1215	00a1e4	Mariehamn Airport	1	3	0	default	1408
+78.0333	30.3167	00a1e4	Dehra Dun Airport	1	3	0	default	1392
+-121.9333	38.05	00a1e4	Mather Airport	1	3	0	default	1370
+146.9519	-36.0689	00a1e4	Albury Airport	1	3	0	default	1360
+28.8109	40.9818	00a1e4	Istanbul Ataturk Airport	1	3	0	default	1360
+-8.6262	42.2329	00a1e4	Vigo Airport	1	3	0	default	1344
+-83.5261	42.2349	00a1e4	Willow Run Airport	1	3	0	default	1340
+-0.3535	53.5714	00a1e4	Humberside Airport	1	3	0	default	1328
+24.5819	65.7821	00a1e4	Kemi/Tornio Airport	1	3	0	default	1328
+-89.6789	39.8442	00a1e4	Capital Airport	1	3	0	default	1320
+-149.6103	-17.5542	00a1e4	Tahiti Faa'a Airport	1	3	0	default	1312
+1.2807	52.6683	00a1e4	Norwich International Airport	1	3	0	default	1312
+27.6784	64.2834	00a1e4	Kajaani Airport	1	3	0	default	1312
+-71.2844	42.468	00a1e4	Hanscom Field	1	3	0	default	1290
+-114.5985	32.6685	00a1e4	Yuma International Airport	1	3	0	default	1290
+25.1742	35.3363	00a1e4	Heraklion Airport	1	3	0	default	1280
+-95.4021	32.3519	00a1e4	Tyler Pounds Regional Airport	1	3	0	default	1270
+22.0184	50.1115	00a1e4	Rzeszow International Airport	1	3	0	default	1264
+-111.9126	33.6221	00a1e4	Scottsdale Airport	1	3	0	default	1250
+-1.4248	54.5094	00a1e4	Durham Tees Valley Airport	1	3	0	default	1248
+8.6191	51.6146	00a1e4	Paderborn Lippstadt Airport	1	3	0	default	1248
+86.1118	55.2738	00a1e4	Kemerovo Airport	1	3	0	default	1248
+-75.7226	41.3371	00a1e4	Wilkes-Barre/Scranton International Airport	1	3	0	default	1240
+8.2884	40.6309	00a1e4	Alghero-Fertilia Airport	1	3	0	default	1232
+102.2512	2.2649	00a1e4	Malacca International Airport	1	3	0	default	1232
+16.9105	58.7872	00a1e4	Stockholm Skavsta Airport	1	3	0	default	1232
+17.2135	48.1723	00a1e4	Bratislava Airport	1	3	0	default	1232
+-66.1789	-17.414	00a1e4	J Wilsterman Airport	1	3	0	default	1216
+-84.9667	34.7667	00a1e4	Municipal	1	3	0	default	1210
+-16.6495	13.3363	00a1e4	Yundum International Airport	1	3	0	default	1200
+1.3704	38.8729	00a1e4	Ibiza Airport	1	3	0	default	1200
+-71.8731	42.2686	00a1e4	Worcester Regional Airport	1	3	0	default	1190
+-123.7	48.7833	00a1e4	Duncan/Quam	1	3	0	default	1184
+14.1877	48.2364	00a1e4	Linz Airport	1	3	0	default	1184
+-120.5368	46.5668	00a1e4	Yakima Air Terminal	1	3	0	default	1170
+-3.3392	51.3985	00a1e4	Cardiff Airport	1	3	0	default	1168
+-1.0437	41.6677	00a1e4	Zaragoza Airport	1	3	0	default	1168
+106.6498	29.7261	00a1e4	Chongqing Jiangbei International Airport	1	3	0	default	149289
+28.2428	-26.1403	00a1e4	Rand/Germiston	1	3	0	default	1120
+174.9862	-40.9046	00a1e4	Paraparaumu Airport	1	3	0	default	1104
+-120.5128	37.2847	00a1e4	Merced Municipal Airport	1	3	0	default	1100
+-117.2346	34.096	00a1e4	Norton AFB	1	3	0	default	1090
+-60.9539	13.7343	00a1e4	Hewanorra Airport	1	3	0	default	1088
+119.5	23.4167	00a1e4	Wonan	1	3	0	default	1072
+-88.9148	40.4734	00a1e4	Central Illinois Regional Airport	1	3	0	default	1060
+-70.6116	41.3896	00a1e4	Martha's Vineyard Airport	1	3	0	default	1060
+6.9598	43.548	00a1e4	Mandelieu	1	3	0	default	1056
+-77.38	35.638	00a1e4	Pitt-Greenville Airport	1	3	0	default	1050
+-71	41	00a1e4	NAS	1	3	0	default	1040
+8.794	41.9199	00a1e4	Ajaccio Napoleon Bonaparte Airport	1	3	0	default	1024
+8.9667	39.35	00a1e4	Rafsu Decimomannu	1	3	0	default	1024
+10.2354	47.9892	00a1e4	Memmingen Allgau Airport	1	3	0	default	1024
+28.0874	36.405	00a1e4	Rhodes Airport	1	3	0	default	1008
+-97.3908	35.4118	00a1e4	Tinker AFB	1	3	0	default	1000
+-60.05	46.1667	00a1e4	Sydney Airport	1	3	0	default	992
+-70.2844	41.6708	00a1e4	Barnstable Municipal Airport	1	3	0	default	990
+-61.1798	12.8877	00a1e4	Mustique	1	3	0	default	976
+-60.7833	-32.9333	00a1e4	Fisherton Airport	1	3	0	default	976
+-73.9284	42.8554	00a1e4	Schenectady County	1	3	0	default	970
+-15.3892	27.9288	00a1e4	Gran Canaria Airport	1	3	0	default	944
+12.8207	56.6927	00a1e4	Halmstad Airport	1	3	0	default	944
+-81.7739	26.1523	00a1e4	Naples Municipal Airport	1	3	0	default	930
+-97.5333	35.4667	00a1e4	Wiley Post	1	3	0	default	930
+7.2137	43.6598	00a1e4	Cote D'Azur Airport	1	3	0	default	928
+7.2612	49.9446	00a1e4	Frankfurt - Hahn Airport	1	3	0	default	928
+-81.1488	43.0324	00a1e4	London International Airport	1	3	0	default	928
+-119.2667	35.5	00a1e4	Kern County	1	3	0	default	920
+-84.25	33.8833	00a1e4	DeKalb Peachtree Airport	1	3	0	default	920
+-66.5633	18.0089	00a1e4	Mercedita Airport	1	3	0	default	912
+-78.8335	40.3146	00a1e4	Cambria County Airport	1	3	0	default	910
+-72.31	43.6294	00a1e4	Lebanon Regional Airport	1	3	0	default	890
+26.0902	44.5003	00a1e4	Baneasa	1	3	0	default	880
+71.42	30.2071	00a1e4	Multan Airport	1	3	0	default	864
+5.3927	51.4571	00a1e4	Eindhoven Airport	1	3	0	default	864
+11.1991	43.8093	00a1e4	Firenze-Peretola Airport	1	3	0	default	864
+20.649	52.4509	00a1e4	Warsaw-Modlin Airport	1	3	0	default	864
+-83.8131	41.5864	00a1e4	Toledo Express Airport	1	3	0	default	860
+23.9167	54.9	00a1e4	Kaunas Airport	1	3	0	default	832
+-117.3667	33.9833	00a1e4	March ARB	1	3	0	default	830
+-97.6535	26.2311	00a1e4	Valley International Airport	1	3	0	default	820
+-90.7108	42.41	00a1e4	Dubuque Municipal Airport	1	3	0	default	820
+148.5781	-32.215	00a1e4	Dubbo City Regional Airport	1	3	0	default	816
+-78.4905	-0.1455	00a1e4	Mariscal Sucre International Airport	1	3	0	default	816
+-87.9014	42.1175	00a1e4	Chicago Executive Airport	1	3	0	default	810
+-79.4064	40.2729	00a1e4	Westmoreland County Airport	1	3	0	default	800
+76.95	43.5	00a1e4	Burundai	1	3	0	default	800
+-2.1949	49.2056	00a1e4	Jersey Airport	1	3	0	default	800
+-1.66	53.8693	00a1e4	Leeds Bradford International Airport	1	3	0	default	800
+9.5599	47.486	00a1e4	Altenrhein Airport	1	3	0	default	784
+12.1967	45.6491	00a1e4	Treviso Airport	1	3	0	default	784
+-82.3521	34.848	00a1e4	Greenville Downtown	1	3	0	default	770
+-4.4198	48.4428	00a1e4	Brest Bretagne Airport	1	3	0	default	768
+29.6215	62.6597	00a1e4	Joensuu Airport	1	3	0	default	768
+152.8735	-31.4358	00a1e4	Port Macquarie Airport	1	3	0	default	768
+24.0866	45.7871	00a1e4	Sibiu Airport	1	3	0	default	768
+-98.2396	26.1763	00a1e4	McAllen International Airport	1	3	0	default	750
+-118.3364	33.9269	00a1e4	Hawthorne	1	3	0	default	750
+50.8468	61.6486	00a1e4	Syktyvkar Airport	1	3	0	default	736
+-121.9167	36.6167	00a1e4	Marina Municipal	1	3	0	default	710
+-74.2067	44.3828	00a1e4	Adirondack Airport	1	3	0	default	710
+-92.4954	43.9043	00a1e4	Rochester International Airport	1	3	0	default	700
+-122.25	37.4833	00a1e4	San Carlos	1	3	0	default	690
+10.2295	36.8518	00a1e4	Tunis-Carthage International Airport	1	3	0	default	688
+150.8472	-31.0795	00a1e4	Tamworth Airport	1	3	0	default	688
+-1.3613	50.9507	00a1e4	Southampton Airport	1	3	0	default	688
+-74.8467	44.9378	00a1e4	Richards Field	1	3	0	default	680
+-122.0559	37.9893	00a1e4	Buchanan Field	1	3	0	default	680
+-77.4	37.2167	00a1e4	Dinwiddie County Airport	1	3	0	default	670
+-111.721	40.2204	00a1e4	Provo Airport	1	3	0	default	670
+-118.5667	34.0667	00a1e4	Santa Ynez	1	3	0	default	660
+-106.316	39.2201	00a1e4	Leadville	1	3	0	default	650
+-80.1167	26.25	00a1e4	Pompano Beach	1	3	0	default	650
+-86.3533	32.382	00a1e4	Maxwell AFB	1	3	0	default	650
+-89.8518	38.6518	00a1e4	Belleville	1	3	0	default	640
+-51.1862	-29.1971	00a1e4	Hugo Cantergiani Regional Airport	1	3	0	default	640
+-72.685	41.9406	00a1e4	Bradley International Airport	1	3	0	default	630
+-81.0167	34.9167	00a1e4	Rock Hill	1	3	0	default	630
+-112.4242	34.65	00a1e4	Prescott Airport	1	3	0	default	630
+0.0833	35.9	00a1e4	Mostaganem	1	3	0	default	624
+35.9946	31.9734	00a1e4	Marka International Airport	1	3	0	default	624
+5.7686	50.9159	00a1e4	Maastricht Aachen Airport	1	3	0	default	624
+104.1157	1.122	00a1e4	Hang Nadim International Airport	1	3	0	default	624
+-80.65	40.1833	00a1e4	Ohio County	1	3	0	default	610
+-119.0592	35.4373	00a1e4	Meadows Field Airport	1	3	0	default	610
+-5.9129	35.7292	00a1e4	Tangier Ibn Battouta Airport	1	3	0	default	608
+120.5996	24.2541	00a1e4	Taichung International Airport	1	3	0	default	608
+2.289	43.5564	00a1e4	Mazamet Airport	1	3	0	default	592
+-76.6	37.1667	00a1e4	Felker AAF	1	3	0	default	590
+-97.4333	35.2167	00a1e4	Max Westheimer	1	3	0	default	590
+120.9434	24.8187	00a1e4	Hsinchu	1	3	0	default	576
+-4.0637	57.5393	00a1e4	Inverness Airport	1	3	0	default	576
+33.6185	34.8703	00a1e4	Larnaca International Airport	1	3	0	default	576
+-46.3667	-23.9333	00a1e4	Santos	1	3	0	default	576
+27.8233	43.2339	00a1e4	Varna Airport	1	3	0	default	576
+-51.1675	-29.9953	00a1e4	Salgado Filho International Airport	1	3	0	default	560
+-151.4905	59.6429	00a1e4	Homer Airport	1	3	0	default	550
+-123.1833	49.1833	00a1e4	Boundary Bay Airport	1	3	0	default	544
+-74.4225	40.7998	00a1e4	Morristown Municipal Airport	1	3	0	default	540
+-95.4078	29.6989	00a1e4	Sugar Land Regional	1	3	0	default	530
+-107.8167	37.9333	00a1e4	Telluride Regional	1	3	0	default	530
+21.8573	43.3361	00a1e4	Nis Constantine the Great Airport	1	3	0	default	528
+-2.7667	47.65	00a1e4	Meucon	1	3	0	default	528
+-76.3986	-6.5111	00a1e4	Cad. FAP Guillermo del Castillo Paredes Airport	1	3	0	default	528
+-94.5928	39.1242	00a1e4	Charles B. Wheeler Downtown Airport	1	3	0	default	520
+12.591	41.7991	00a1e4	Ciampino-G. B. Pastine International Airport	1	3	0	default	512
+-43.9684	-19.6334	00a1e4	Tancredo Neves International Airport	1	3	0	default	512
+-60.9944	14.0199	00a1e4	George F. L. Charles Airport	1	3	0	default	512
+69.2856	41.2599	00a1e4	Yuzhny Airport	1	3	0	default	512
+-90.779	44.0335	00a1e4	Fort Mccoy	1	3	0	default	500
+149.6552	-33.4139	00a1e4	Raglan Airport	1	3	0	default	496
+27.9247	-25.9344	00a1e4	Lanseria International Airport	1	3	0	default	496
+-93.0609	44.9333	00a1e4	St. Paul Downtown Airport	1	3	0	default	490
+-71.5775	41.1682	00a1e4	Block Island	1	3	0	default	480
+-104.5033	38.2984	00a1e4	Pueblo Memorial Airport	1	3	0	default	480
+79.5429	13.6329	00a1e4	Tirupati Airport	1	3	0	default	480
+133.8539	34.757	00a1e4	Okayama Airport	1	3	0	default	480
+-80.3857	43.4559	00a1e4	Region of Waterloo International Airport	1	3	0	default	480
+-77.8487	40.8503	00a1e4	University Park Airport	1	3	0	default	470
+23.1404	63.7192	00a1e4	Kruunupyy Airport	1	3	0	default	464
+113.9854	4.3215	00a1e4	Miri Airport	1	3	0	default	464
+5.332	45.3598	00a1e4	Grenoble-Isere Airport	1	3	0	default	464
+57.4	65.95	00a1e4	Usinsk Airport	1	3	0	default	464
+113.3724	22.0085	00a1e4	Zhuhai Jinwan Airport	1	3	0	default	464
+-80.2752	25.9062	00a1e4	Opa-locka Executive Airport	1	3	0	default	450
+-92.3997	42.5561	00a1e4	Waterloo Airport	1	3	0	default	450
+-122.2954	40.5098	00a1e4	Redding Municipal Airport	1	3	0	default	440
+127.4975	36.7156	00a1e4	Cheongju Airport	1	3	0	default	432
+-119.9958	38.8944	00a1e4	South Lake Tahoe	1	3	0	default	430
+-91.5333	34.5	00a1e4	Stuttgart Municipalcipal	1	3	0	default	430
+-82.2767	29.6865	00a1e4	Gainesville Regional Airport	1	3	0	default	420
+-2.2145	49.7069	00a1e4	Alderney Airport	1	3	0	default	416
+-34.9227	-8.1257	00a1e4	Guararapes-Gilberto Freyre International Airport	1	3	0	default	416
+48.0189	46.2802	00a1e4	Astrakhan Airport	1	3	0	default	416
+120.2092	22.9507	00a1e4	Tainan Airport	1	3	0	default	416
+12.6256	44.0242	00a1e4	Miramare Airport	1	3	0	default	416
+152.8841	-25.3209	00a1e4	Hervey Bay Airport	1	3	0	default	416
+14.3286	46.6435	00a1e4	Klagenfurt Airport	1	3	0	default	416
+-78.9509	43.1075	00a1e4	Niagara Falls International Airport	1	3	0	default	410
+32.6894	39.9518	00a1e4	Etimesgut	1	3	0	default	400
+-7.2176	33.654	00a1e4	Ben Slimane	1	3	0	default	400
+-84.8333	32.8667	00a1e4	Garden Harris County	1	3	0	default	400
+-73.4167	40.7333	00a1e4	Republic Field	1	3	0	default	400
+132.7013	33.8273	00a1e4	Matsuyama Airport	1	3	0	default	400
+12.3667	43.1333	00a1e4	Sant Egidio Airport	1	3	0	default	400
+26.693	58.3087	00a1e4	Tartu Airport	1	3	0	default	400
+-85.551	42.2308	00a1e4	Kalamazoo Battle Creek International Airport	1	3	0	default	390
+-75.9816	42.2106	00a1e4	Greater Binghamton Airport	1	3	0	default	390
+25.4833	36.4	00a1e4	Santorini International Airport	1	3	0	default	384
+-4.1708	47.9744	00a1e4	Pluguffan Airport	1	3	0	default	384
+-84.6667	39.0333	00a1e4	Cincinnati Municipal Lunken Airport	1	3	0	default	380
+176.199	-37.673	00a1e4	Tauranga City Airport	1	3	0	default	368
+17.9788	53.0977	00a1e4	Bydgoszcz Airport	1	3	0	default	368
+-98.3075	40.9705	00a1e4	Grand Island Airport	1	3	0	default	360
+-81.2	42.7833	00a1e4	Pembroke Area Municipalcipal	1	3	0	default	352
+2.3167	43.2167	00a1e4	Carcassonne Airport	1	3	0	default	352
+135.3628	33.6625	00a1e4	Shirahama Airport	1	3	0	default	352
+-70.9949	48.3314	00a1e4	Saguenay-Bagotville Airport	1	3	0	default	352
+140.3933	35.7759	00a1e4	Narita International Airport	1	3	0	default	147802
+-85.2167	39.3	00a1e4	Hillenbrand	1	3	0	default	350
+-97.3333	32.75	00a1e4	Meacham Field	1	3	0	default	350
+-83.4114	42.6647	00a1e4	Pontiac	1	3	0	default	340
+83.4519	26.7442	00a1e4	Gorakhpur Airport	1	3	0	default	336
+-71.2825	41.5308	00a1e4	State	1	3	0	default	330
+-49.0752	-22.1571	00a1e4	Bauru-Arealva Airport	1	3	0	default	320
+6.1434	51.6031	00a1e4	Weeze Airport	1	3	0	default	320
+21.2391	48.6614	00a1e4	Barca Airport	1	3	0	default	320
+-80.2249	36.1348	00a1e4	Smith-Reynolds Airport	1	3	0	default	310
+-91.2556	43.8786	00a1e4	La Crosse Regional Airport	1	3	0	default	310
+-117.2814	33.1275	00a1e4	McClellan-Palomar Airport	1	3	0	default	310
+-105.1072	39.9122	00a1e4	Jeffco	1	3	0	default	310
+-83.0735	40.0811	00a1e4	Ohio State University	1	3	0	default	310
+-90.985	33.4844	00a1e4	Greenville Airport	1	3	0	default	310
+-97.3	32.7833	00a1e4	Addison Airport	1	3	0	default	310
+-122.0833	37.3833	00a1e4	Moffett Field	1	3	0	default	310
+25.2903	54.6348	00a1e4	Vilnius International Airport	1	3	0	default	304
+14.4219	62.0477	00a1e4	Sveg Airport	1	3	0	default	304
+18.3471	57.6654	00a1e4	Visby Airport	1	3	0	default	304
+11.3419	47.2597	00a1e4	Innsbruck Airport	1	3	0	default	304
+-71.3858	46.7922	00a1e4	Quebec City Jean Lesage International Airport	1	3	0	default	304
+-81.8167	28.8333	00a1e4	Leesburg	1	3	0	default	300
+-80.2295	39.2956	00a1e4	Benedum Airport	1	3	0	default	300
+-122.2766	38.2165	00a1e4	Napa County	1	3	0	default	290
+-121.1491	44.2541	00a1e4	Roberts Field Redmond Municipal Airport	1	3	0	default	290
+-75.0125	40.0803	00a1e4	North Philadelphia	1	3	0	default	290
+21.1	56.5167	00a1e4	Liepaya Airport	1	3	0	default	288
+-3.8134	48.6029	00a1e4	Morlaix	1	3	0	default	288
+174.0333	-41.35	00a1e4	Picton Aerodrome	1	3	0	default	288
+3.1605	45.785	00a1e4	Clermont-Ferrand Auvergne Airport	1	3	0	default	288
+6.243	48.9817	00a1e4	Metz-Nancy-Lorraine Airport	1	3	0	default	288
+-4.6269	54.0828	00a1e4	Isle of Man Airport	1	3	0	default	288
+-4.1	48.5	00a1e4	Landivisiau	1	3	0	default	288
+9.8369	52.5358	00a1e4	Hamburg Finkenwerder Airport	1	3	0	default	288
+-83.75	42.3	00a1e4	Municipal	1	3	0	default	280
+-119.2	34.15	00a1e4	Point Mugu NAS (Naval Base Ventura County	1	3	0	default	280
+-80.15	26.0667	00a1e4	Fort Lauderdale Executive Airport	1	3	0	default	280
+-104.7	40.4167	00a1e4	Weld County	1	3	0	default	280
+-71.1225	42.7175	00a1e4	Lawrence	1	3	0	default	280
+-1.3797	46.7018	00a1e4	Les Ajoncs	1	3	0	default	272
+2.1108	49.4595	00a1e4	Beauvais-Tille Airport	1	3	0	default	272
+-61.2611	12.9888	00a1e4	J. F. Mitchell	1	3	0	default	272
+-124.9077	49.7059	00a1e4	Comox Airport	1	3	0	default	272
+-86.1	33.4333	00a1e4	Talladega	1	3	0	default	270
+-70.8827	43.1796	00a1e4	Pease Air Force Base	1	3	0	default	270
+-79.9436	36.1031	00a1e4	Piedmont Triad International Airport	1	3	0	default	270
+-111.8833	40.8833	00a1e4	Salt Lake Skypark	1	3	0	default	260
+-98.5	29.4167	00a1e4	Kelly AFB	1	3	0	default	260
+-76.2833	35.8333	00a1e4	NAS Chambers	1	3	0	default	260
+-90.3667	38.75	00a1e4	Spirit of St. Louis Airport	1	3	0	default	260
+-63.1717	-17.8112	00a1e4	El Trompillo	1	3	0	default	256
+54.65	24.4333	00a1e4	Al Dhafra Military Airport	1	3	0	default	256
+114.3309	4.1786	00a1e4	Marudi Airport	1	3	0	default	256
+10.3955	43.6848	00a1e4	Pisa International Airport	1	3	0	default	256
+-35.8961	-7.2702	00a1e4	Joao Suassuna Airport	1	3	0	default	256
+43.7898	56.2186	00a1e4	Nizhny Novgorod International Airport	1	3	0	default	256
+49.2855	55.6074	00a1e4	Kazan International Airport	1	3	0	default	256
+7.6012	49.4414	00a1e4	Ramstein	1	3	0	default	256
+-85.6333	41.95	00a1e4	Dr Haines	1	3	0	default	250
+-91.7003	41.8894	00a1e4	The Eastern Iowa Airport	1	3	0	default	250
+-93.8833	42.0667	00a1e4	Boone	1	3	0	default	240
+-84.5167	33.7833	00a1e4	Fulton County	1	3	0	default	240
+42.7	42.25	00a1e4	Kutaisi International Airport	1	3	0	default	240
+-80.432	25.6481	00a1e4	Tamiami	1	3	0	default	230
+-89.3363	31.4672	00a1e4	Hattiesburg-Laurel Regional Airport	1	3	0	default	230
+-70.9593	41.6766	00a1e4	New Bedford Airport	1	3	0	default	230
+-8.8131	53.9116	00a1e4	Ireland West Airport Knock	1	3	0	default	224
+9.5673	59.1845	00a1e4	Skien	1	3	0	default	224
+23.9553	49.8164	00a1e4	Lviv International Airport	1	3	0	default	224
+15.6508	38.0753	00a1e4	Tito Menniti Airport	1	3	0	default	224
+-0.6106	35.6278	00a1e4	Tafaraoui	1	3	0	default	224
+-7.9488	12.5353	00a1e4	Bamako-Senou International Airport	1	3	0	default	224
+17.9486	40.6616	00a1e4	Brindisi - Salento Airport	1	3	0	default	224
+-115.2449	32.63	00a1e4	Mexicali Airport	1	3	0	default	224
+13.3649	43.6172	00a1e4	Ancona Falconara Airport	1	3	0	default	224
+41.6112	41.6068	00a1e4	Batumi Airport	1	3	0	default	224
+168.3243	-46.4164	00a1e4	Invercargill Airport	1	3	0	default	224
+175.6196	-40.3229	00a1e4	Palmerston North Airport	1	3	0	default	224
+-120.1381	39.3181	00a1e4	Truckee-Tahoe	1	3	0	default	220
+-122.8734	42.3727	00a1e4	Rogue Valley International-Medford Airport	1	3	0	default	220
+-88.2522	41.9051	00a1e4	DuPage Airport	1	3	0	default	220
+-73.1515	44.4729	00a1e4	Burlington International Airport	1	3	0	default	210
+-118.4506	34.0166	00a1e4	Santa Monica	1	3	0	default	210
+-111.7906	34.8482	00a1e4	Sedona	1	3	0	default	210
+-1.8383	50.7823	00a1e4	Bournemouth Airport	1	3	0	default	208
+8.0833	58.2041	00a1e4	Kristiansand Airport	1	3	0	default	208
+153.5564	-28.8374	00a1e4	Ballina Byron Airport	1	3	0	default	208
+-1.6405	42.7684	00a1e4	Pamplona Airport	1	3	0	default	208
+-123.4951	48.1219	00a1e4	Fairchild International	1	3	0	default	200
+-117.6348	33.974	00a1e4	Chino	1	3	0	default	200
+-74.6502	40.1553	00a1e4	Mc Guire AFB	1	3	0	default	200
+-77.6149	34.8268	00a1e4	Albert J Ellis Airport	1	3	0	default	200
+-41.9628	-22.7706	00a1e4	Buzios	1	3	0	default	192
+121.62	24.0237	00a1e4	Hualien Airport	1	3	0	default	192
+13.919	44.8957	00a1e4	Pula Airport	1	3	0	default	192
+-0.6154	35.6207	00a1e4	Es Senia Airport	1	3	0	default	192
+-23.4848	14.9413	00a1e4	Nelson Mandela International Airport	1	3	0	default	192
+8.082	48.7787	00a1e4	Baden-Airpark	1	3	0	default	192
+4.2206	39.863	00a1e4	Menorca Airport	1	3	0	default	192
+-52.7479	47.6197	00a1e4	St. John's International Airport	1	3	0	default	192
+-119.75	39	00a1e4	Douglas County	1	3	0	default	190
+-71.8032	41.3488	00a1e4	Westerly State	1	3	0	default	190
+-73.4719	44.6689	00a1e4	Plattsburgh International Airport	1	3	0	default	190
+-91.7696	38.1278	00a1e4	Rolla National	1	3	0	default	180
+-96.3836	42.4036	00a1e4	Sioux Gateway Airport	1	3	0	default	180
+-2.9729	53.1796	00a1e4	Hawarden Airport	1	3	0	default	176
+39.8833	57.6167	00a1e4	Tunoshna Airport	1	3	0	default	176
+-74.5667	45.1	00a1e4	Regional	1	3	0	default	176
+5.8818	45.6352	00a1e4	Chambery	1	3	0	default	176
+15.0676	37.4672	00a1e4	Catania-Fontanarossa Airport	1	3	0	default	176
+26.9117	37.69	00a1e4	Samos Airport	1	3	0	default	176
+-6.064	36.7438	00a1e4	Jerez Airport	1	3	0	default	176
+113.3015	23.3932	00a1e4	Guangzhou Baiyun International Airport	1	3	0	default	244620
+-118.25	34.05	00a1e4	Whiteman	1	3	0	default	170
+-97.8319	31.0678	00a1e4	Robert Gray Army Airfield	1	3	0	default	170
+-70.0642	41.2564	00a1e4	Nantucket Memorial Airport	1	3	0	default	170
+-115.1361	35.9731	00a1e4	Henderson Executive	1	3	0	default	170
+-72.8883	41.2653	00a1e4	New Haven Airport	1	3	0	default	170
+-102.6903	38.0686	00a1e4	Lamar Field	1	3	0	default	170
+-84.5859	42.7781	00a1e4	Capital Region International Airport	1	3	0	default	170
+-81.3094	28.4129	00a1e4	Orlando International Airport	1	3	0	default	168710
+-22.9511	16.7388	00a1e4	Amilcar Cabral International Airport	1	3	0	default	160
+7.6233	44.5474	00a1e4	Levaldigi Airport	1	3	0	default	160
+140.4069	36.1763	00a1e4	Ibaraki Airport	1	3	0	default	160
+-84.65	43.3833	00a1e4	Gratiot Community	1	3	0	default	160
+-97.0503	37.1669	00a1e4	Arkansas City	1	3	0	default	160
+-86.5	30.3833	00a1e4	Destin-Fort Walton Beach Airport	1	3	0	default	160
+-82.35	34.8	00a1e4	Donaldson Center	1	3	0	default	160
+76.791	30.6742	00a1e4	Chandigarh Airport	1	3	0	default	160
+106.899	-6.263	00a1e4	Halim Perdanakusuma Airport	1	3	0	default	160
+132.2359	34.1591	00a1e4	Iwakuni Kintaikyo Airport	1	3	0	default	160
+-90.0267	30.0394	00a1e4	Lakefront Airport	1	3	0	default	150
+-98.4269	40.6056	00a1e4	Hastings	1	3	0	default	150
+-86.8214	41.7031	00a1e4	Michigan City Airport	1	3	0	default	150
+-81.4399	40.9152	00a1e4	Akron-Canton Airport	1	3	0	default	150
+-81.2433	28.7754	00a1e4	Orlando Sanford International Airport	1	3	0	default	150
+-72.6488	41.7379	00a1e4	Brainard	1	3	0	default	150
+-75.6075	39.6783	00a1e4	Greater Wilmington	1	3	0	default	150
+2.5145	49.2514	00a1e4	Creil	1	3	0	default	144
+-1.0061	53.4764	00a1e4	Doncaster Sheffield Airport	1	3	0	default	144
+9.0982	41.4986	00a1e4	Sud Corse Airport	1	3	0	default	144
+-71.569	-16.3423	00a1e4	Rodriguez Ballon International Airport	1	3	0	default	144
+-16.7739	32.6982	00a1e4	Madeira Airport	1	3	0	default	144
+28.1506	61.0452	00a1e4	Lappeenranta	1	3	0	default	144
+106.7634	-6.3365	00a1e4	Pondok Cabe	1	3	0	default	144
+-43.75	-19.75	00a1e4	Belo Horizonte Airport	1	3	0	default	144
+12.2762	53.9191	00a1e4	Laage Airport	1	3	0	default	144
+-70.7667	43.4333	00a1e4	Sanford	1	3	0	default	140
+-90.1519	38.5695	00a1e4	St. Louis Downtown Airport	1	3	0	default	140
+-119.8205	36.7324	00a1e4	Fresno-Chandler	1	3	0	default	140
+-120.4555	34.8995	00a1e4	Santa Maria Public Airport	1	3	0	default	140
+-122.661	42.1903	00a1e4	Sumner Parker Field	1	3	0	default	130
+-87.2167	30.4167	00a1e4	Pensacola NAS	1	3	0	default	130
+-81.4194	40.4713	00a1e4	Harry Clever Field	1	3	0	default	130
+-80.6927	26.7859	00a1e4	Palm Beach Co Glades	1	3	0	default	130
+-75.4679	39.1283	00a1e4	Dover AFB	1	3	0	default	130
+-77.73	39.7078	00a1e4	Wash. County Regional Airport	1	3	0	default	130
+-117.4	47.6667	00a1e4	Felts Field	1	3	0	default	130
+-112.3122	47.9028	00a1e4	Cildir	1	3	0	default	128
+101.4333	1.609	00a1e4	Pinang Kampai	1	3	0	default	128
+6.5817	53.1215	00a1e4	Eelde Airport	1	3	0	default	128
+10.2968	44.8261	00a1e4	Parma Airport	1	3	0	default	128
+-1.7302	48.0689	00a1e4	Rennes Airport	1	3	0	default	128
+34.7879	32.1049	00a1e4	Dov Hoz Airport	1	3	0	default	128
+2.7624	41.9045	00a1e4	Girona-Costa Brava Airport	1	3	0	default	128
+-122.2729	40.1566	00a1e4	Red Bluff Fss	1	3	0	default	120
+-85.9922	41.7222	00a1e4	Municipal	1	3	0	default	120
+-74.2458	40.6166	00a1e4	Linden	1	3	0	default	120
+-75.8333	39.9833	00a1e4	Chestercounty Carlson	1	3	0	default	120
+-70.8833	42.55	00a1e4	Beverly Municipal Airport	1	3	0	default	120
+-78.8833	35.05	00a1e4	Pope AFB	1	3	0	default	120
+-81.8621	26.5859	00a1e4	Page Field	1	3	0	default	120
+-121.8187	37.6934	00a1e4	Livermore	1	3	0	default	120
+-105.0833	40.5833	00a1e4	Municipalcipal Airport	1	3	0	default	120
+-82.4333	27.0667	00a1e4	Venice Municipalcipal	1	3	0	default	120
+153.0315	-29.7522	00a1e4	Grafton Airport	1	3	0	default	112
+-122.6281	49.1009	00a1e4	Langley Regional	1	3	0	default	112
+-73.6	45.5	00a1e4	St. Hubert Airport	1	3	0	default	112
+27.6721	37.2495	00a1e4	Milas-Bodrum Airport	1	3	0	default	112
+-13.6076	28.9457	00a1e4	Lanzarote Airport	1	3	0	default	112
+2.8742	51.2004	00a1e4	Ostend-Bruges International Airport	1	3	0	default	112
+16.6908	49.1583	00a1e4	Turany Airport	1	3	0	default	112
+55.9397	25.613	00a1e4	Ras Al Khaimah International Airport	1	3	0	default	112
+131.2752	33.9295	00a1e4	Yamaguchi Ube Airport	1	3	0	default	112
+-81.9167	34.95	00a1e4	Spartanburg Downtown Memorial	1	3	0	default	110
+-81.6811	41.5188	00a1e4	Burke Lakefront Airport	1	3	0	default	110
+-74.0167	40.1833	00a1e4	Monmouth Executive Airport	1	3	0	default	110
+-81.4889	41.5641	00a1e4	Cuyahoga County	1	3	0	default	110
+-93.6593	41.5343	00a1e4	Des Moines International Airport	1	3	0	default	110
+-111.2175	32.4114	00a1e4	Avra Valley	1	3	0	default	110
+-79.929	40.3534	00a1e4	Allegheny County Airport	1	3	0	default	110
+-81.4678	41.04	00a1e4	Fulton International	1	3	0	default	110
+-86.2371	43.1703	00a1e4	Muskegon Airport	1	3	0	default	110
+-92.2199	38.8168	00a1e4	Columbia Regional Airport	1	3	0	default	100
+-83.5666	45.0702	00a1e4	Alpena County Regional Airport	1	3	0	default	100
+-103.6833	39.2667	00a1e4	Municipal	1	3	0	default	100
+-95.4167	29.75	00a1e4	David Wayne Hooks	1	3	0	default	100
+-86.3904	32.2966	00a1e4	Montgomery Regional Airport	1	3	0	default	100
+-149.8082	61.2532	00a1e4	Elmendorf AFB	1	3	0	default	100
+-87.8333	42.3667	00a1e4	Memorial	1	3	0	default	100
+-3.8369	35.1797	00a1e4	Charif Al Idrissi Airport	1	3	0	default	96
+25.8302	66.5617	00a1e4	Rovaniemi Airport	1	3	0	default	96
+46.0417	51.5655	00a1e4	Saratov Tsentralny Airport	1	3	0	default	96
+74.401	31.5194	00a1e4	Allama Iqbal International Airport	1	3	0	default	96
+-2.6036	49.4346	00a1e4	Guernsey Airport	1	3	0	default	96
+-25.1	36.9667	00a1e4	Vila Do Porto Airport	1	3	0	default	96
+-17.7555	28.627	00a1e4	La Palma Airport	1	3	0	default	96
+-45.4333	-21.55	00a1e4	Major-Brigadeiro Trompowsky Airport	1	3	0	default	96
+-113.5102	37.0326	00a1e4	Saint George Municipal Airport	1	3	0	default	90
+-89.2667	31.3167	00a1e4	The Hattiesburg-Bobby L. Chain Mun.	1	3	0	default	90
+-71.5176	42.7826	00a1e4	Boire Field	1	3	0	default	90
+-95.8667	41.2667	00a1e4	Municipal	1	3	0	default	90
+-86.5167	36.0094	00a1e4	Smyrna	1	3	0	default	90
+-76.4117	39.3217	00a1e4	Glenn L Martin	1	3	0	default	90
+-76.8522	40.2161	00a1e4	Capital City	1	3	0	default	90
+-114.6167	32.7167	00a1e4	Laguna AAF	1	3	0	default	90
+-111.8333	33.4167	00a1e4	Falcon Field	1	3	0	default	90
+-78.8967	38.2639	00a1e4	Shenandoah Valley Airport	1	3	0	default	90
+37.5072	55.5117	00a1e4	Ostafyevo International Business Airport	1	3	0	default	80
+153.4205	-29.1015	00a1e4	Evans Head	1	3	0	default	80
+-61.7857	12.0048	00a1e4	Maurice Bishop International Airport	1	3	0	default	80
+24.95	37.4236	00a1e4	Syros Island Airport	1	3	0	default	80
+-78	37.0667	00a1e4	Blackstone AAF	1	3	0	default	80
+-66.6743	18.4506	00a1e4	Arecibo	1	3	0	default	80
+2.1	49.05	00a1e4	Paris Cergy Pontoise	1	3	0	default	80
+-98.2242	26.0058	00a1e4	Gen Lucio Blanco International Airport	1	3	0	default	80
+29.5621	40.2558	00a1e4	Yenisehir Airport	1	3	0	default	80
+-84.0738	34.0808	00a1e4	Gwinnett County Airport	1	3	0	default	80
+-71.4388	42.9307	00a1e4	Manchester Boston Regional Airport	1	3	0	default	80
+-82.2269	29.1756	00a1e4	Taylor Field	1	3	0	default	80
+-77.6259	40.6776	00a1e4	Mifflin County	1	3	0	default	80
+-77.2	39.15	00a1e4	Montgomery County	1	3	0	default	80
+-82.0147	27.9889	00a1e4	Municipal	1	3	0	default	80
+-86.9393	40.4122	00a1e4	Purdue University	1	3	0	default	80
+-73.9645	44.2649	00a1e4	Lake Placid	1	3	0	default	80
+-116.2738	33.7479	00a1e4	Bermuda Dunes	1	3	0	default	80
+151.6156	-30.5286	00a1e4	Armidale Airport	1	3	0	default	80
+14.499	63.1956	00a1e4	Are Ostersund Airport	1	3	0	default	80
+-6.6667	34.2667	00a1e4	NAF	1	3	0	default	80
+24.148	35.5296	00a1e4	Chania International Airport	1	3	0	default	80
+-16.7509	12.3982	00a1e4	Cap Skirring	1	3	0	default	80
+16.3002	43.5398	00a1e4	Split Airport	1	3	0	default	80
+8.3431	54.9153	00a1e4	Westerland - Sylt Airport	1	3	0	default	80
+130.9435	33.8344	00a1e4	Kitakyushu Airport	1	3	0	default	80
+136.8776	-30.4847	00a1e4	Olympic Dam Airport	1	3	0	default	80
+21.0947	55.9726	00a1e4	Palanga International Airport	1	3	0	default	80
+-74.7553	46.5156	00a1e4	La Macaza	1	3	0	default	80
+-89.65	41.1833	00a1e4	Rinkenberger	1	3	0	default	70
+-75.3596	38.6899	00a1e4	Sussex County	1	3	0	default	70
+-82.45	27.95	00a1e4	Mac Dill AFB	1	3	0	default	70
+-94.1	41.85	00a1e4	Perry Municipal	1	3	0	default	70
+-81.7239	25.9444	00a1e4	Marco Island	1	3	0	default	70
+-75.4768	44.6818	00a1e4	Ogdensburg Airport	1	3	0	default	70
+-96.7833	39.0833	00a1e4	Marshall AAF	1	3	0	default	70
+-76.9198	41.2414	00a1e4	Lycoming County Airport	1	3	0	default	70
+-93.2667	44.9833	00a1e4	Flying Cloud Airport	1	3	0	default	70
+-95.6815	38.9617	00a1e4	Forbes Field	1	3	0	default	70
+-116.98	32.5722	00a1e4	Brown Field Municipalcipal	1	3	0	default	70
+-70.2234	42.0718	00a1e4	Provincetown Airport	1	3	0	default	70
+-94.1067	36.3722	00a1e4	Rogers	1	3	0	default	70
+-121.9454	38.2632	00a1e4	Travis AFB	1	3	0	default	70
+-91.1972	39.9442	00a1e4	Quincy Municipal Airport	1	3	0	default	70
+26.94	36.9633	00a1e4	Kalymnos Island National Airport	1	3	0	default	64
+16.2428	38.9063	00a1e4	Lamezia Terme International Airport	1	3	0	default	64
+100.2748	5.2967	00a1e4	Penang International Airport	1	3	0	default	64
+139.35	35.4167	00a1e4	Atsugi NAS	1	3	0	default	64
+5.4167	59.8333	00a1e4	Stord Airport	1	3	0	default	64
+3.4031	46.1702	00a1e4	Charmeil	1	3	0	default	64
+132.4164	34.3636	00a1e4	Hiroshima West	1	3	0	default	64
+104.5361	0.9192	00a1e4	Kidjang Airport	1	3	0	default	64
+10.5333	52.2667	00a1e4	Braunschweig	1	3	0	default	64
+15.3575	44.1002	00a1e4	Zadar Airport	1	3	0	default	64
+14.7542	55.0649	00a1e4	Bornholm Airport	1	3	0	default	64
+9.7926	54.9625	00a1e4	Sonderborg Airport	1	3	0	default	64
+11.5779	64.4721	00a1e4	Namsos Airport	1	3	0	default	64
+-79.4273	46.3568	00a1e4	Jack Garland Airport	1	3	0	default	64
+-115.5167	32.6667	00a1e4	International	1	3	0	default	60
+-70.55	41.6667	00a1e4	Otis AFB	1	3	0	default	60
+-96.1	29.3167	00a1e4	Wharton	1	3	0	default	60
+-82.2172	34.8954	00a1e4	Greenville-Spartanburg International Airport	1	3	0	default	60
+-111.9667	41.2167	00a1e4	Hill AFB	1	3	0	default	60
+-83.6487	32.702	00a1e4	Lewis B Wilson	1	3	0	default	60
+-82.4492	27.9153	00a1e4	Peter O'Knight	1	3	0	default	60
+-118.4417	35.1375	00a1e4	Kern County	1	3	0	default	60
+-111.3333	32.5167	00a1e4	Marana	1	3	0	default	60
+-88.2349	43.0396	00a1e4	Waukesha	1	3	0	default	60
+-71	42	00a1e4	Memorial	1	3	0	default	60
+-117.5167	34.0333	00a1e4	Brackett Field	1	3	0	default	60
+-86.5	30.4833	00a1e4	Duke Field	1	3	0	default	60
+-122.9108	48.7074	00a1e4	Orcas Island Airport	1	3	0	default	60
+-121.4095	38.6647	00a1e4	Mcclellan AFB	1	3	0	default	60
+-119.2079	34.2001	00a1e4	Ventura	1	3	0	default	60
+-71.9216	41.0762	00a1e4	Montauk Airport	1	3	0	default	50
+-96.3641	30.5882	00a1e4	Easterwood Airport	1	3	0	default	50
+-86.9833	34.6	00a1e4	Pyor	1	3	0	default	50
+-85.15	41.0667	00a1e4	Smith Field	1	3	0	default	50
+-72.2166	42.281	00a1e4	Ware	1	3	0	default	50
+-72.75	42.1333	00a1e4	Barnes	1	3	0	default	50
+-85.2648	42.3728	00a1e4	WK Kellogg Regional	1	3	0	default	50
+-112.0798	33.6892	00a1e4	Phoenix Deer Valley Airport	1	3	0	default	50
+-99.1333	30.05	00a1e4	Kerrville	1	3	0	default	50
+-96.8145	46.9209	00a1e4	Hector International Airport	1	3	0	default	50
+-123.0251	48.5236	00a1e4	Friday Harbor Airport	1	3	0	default	50
+-84.2544	39.9333	00a1e4	Dayton-Wright Brothers Airport	1	3	0	default	50
+-87.8522	43.7717	00a1e4	Memorial	1	3	0	default	50
+-86.3135	41.7007	00a1e4	South Bend Regional	1	3	0	default	50
+-94.1667	45.55	00a1e4	Saint Cloud Regional	1	3	0	default	50
+-115.1689	36.0967	00a1e4	North Air Terminal	1	3	0	default	50
+76.3925	10.1545	00a1e4	Cochin International Airport	1	3	0	default	48
+-67.1342	18.4935	00a1e4	Rafael Hernandez Airport	1	3	0	default	48
+144.3019	-36.7347	00a1e4	Bendigo	1	3	0	default	48
+153.0589	-28.8807	00a1e4	Casino	1	3	0	default	48
+152.715	-25.5148	00a1e4	Maryborough	1	3	0	default	48
+21.7	47.55	00a1e4	Debrecen Airport	1	3	0	default	48
+-8.4189	42.8976	00a1e4	Santiago De Compostela Airport	1	3	0	default	48
+-52.0334	-31.3861	00a1e4	Sao Lourenco Do Sul	1	3	0	default	48
+-5.3479	36.1516	00a1e4	North Front Airport	1	3	0	default	48
+-17.2143	28.0305	00a1e4	La Gomera Airport	1	3	0	default	48
+75.8059	26.8281	00a1e4	Jaipur Airport	1	3	0	default	48
+-75.4536	24.315	00a1e4	Cascais Municipal Aerodrome	1	3	0	default	48
+-4.5776	55.5023	00a1e4	Glasgow Prestwick Airport	1	3	0	default	48
+8.8937	41.66	00a1e4	Propriano	1	3	0	default	48
+79.8872	6.8218	00a1e4	Ratmalana	1	3	0	default	48
+176.3175	-38.1098	00a1e4	Rotorua International Airport	1	3	0	default	48
+10.2518	59.1781	00a1e4	Torp Sandefjord Airport	1	3	0	default	48
+-3.4129	50.7348	00a1e4	Exeter International Airport	1	3	0	default	48
+78.094	9.8358	00a1e4	Madurai Airport	1	3	0	default	48
+127.0265	37.0838	00a1e4	Osan AB	1	3	0	default	48
+18.1161	49.6969	00a1e4	Mosnov Airport	1	3	0	default	48
+146.5118	-34.7041	00a1e4	Narrandera	1	3	0	default	48
+56.3233	25.1103	00a1e4	Al-Fujairah International	1	3	0	default	48
+60.8043	56.7503	00a1e4	Koltsovo International Airport	1	3	0	default	48
+118.1327	24.5438	00a1e4	Xiamen Gaoqi International Airport	1	3	0	default	48
+20.8203	39.6978	00a1e4	Ioannina Airport	1	3	0	default	48
+-46.1167	-23.1833	00a1e4	Sao Jose Dos Campos	1	3	0	default	48
+17.4019	40.5178	00a1e4	M. A. Grottag	1	3	0	default	48
+-16.3412	28.4828	00a1e4	Tenerife North Airport	1	3	0	default	48
+-86.7167	41.6	00a1e4	Municipal	1	3	0	default	40
+-78.3637	34.9758	00a1e4	Sampson County	1	3	0	default	40
+-86.6147	39.14	00a1e4	Bloomington	1	3	0	default	40
+-84.905	38.1822	00a1e4	Capital City	1	3	0	default	40
+-98.5	33.9	00a1e4	Kickapoo	1	3	0	default	40
+-97.8667	27.5167	00a1e4	NAS	1	3	0	default	40
+-115.8	36.3	00a1e4	Nellis AFB	1	3	0	default	40
+-85.2017	35.0324	00a1e4	Chattanooga Airport	1	3	0	default	40
+-76.0214	43.9908	00a1e4	Watertown Airport	1	3	0	default	40
+-78.1437	39.1434	00a1e4	Winchester Regional	1	3	0	default	40
+-83.0085	42.4112	00a1e4	Detroit City	1	3	0	default	40
+-94.1197	36.1758	00a1e4	Springdale Municipal	1	3	0	default	40
+-94.17	36.0036	00a1e4	Municipal (Drake Field)	1	3	0	default	40
+-81.3917	35.7386	00a1e4	Hickory	1	3	0	default	40
+-90.0483	38.8917	00a1e4	Alton	1	3	0	default	40
+-73.1262	41.1627	00a1e4	Igor I. Sikorsky Memorial	1	3	0	default	40
+-117.2	32.7	00a1e4	North Island NAS	1	3	0	default	40
+-84.3591	30.3978	00a1e4	Tallahassee International Airport	1	3	0	default	40
+-105.6689	36.4428	00a1e4	Taos	1	3	0	default	40
+38.0529	55.8812	00a1e4	Chkalovsky	1	3	0	default	32
+-69.986	18.5714	00a1e4	La Isabela International Airport	1	3	0	default	32
+-39.25	-17.75	00a1e4	Caravelas	1	3	0	default	32
+-46.5368	-22.9796	00a1e4	Braganca Paulista	1	3	0	default	32
+152.5131	-31.8878	00a1e4	Taree Airport	1	3	0	default	32
+0.0333	51.3333	00a1e4	Biggin Hill	1	3	0	default	32
+152.3197	-24.9035	00a1e4	Bundaberg Airport	1	3	0	default	32
+-49.2317	-25.4048	00a1e4	Bacacheri	1	3	0	default	32
+3.3544	43.3242	00a1e4	Beziers Vias Airport	1	3	0	default	32
+56.6214	24.3877	00a1e4	Sohar Airport	1	3	0	default	32
+148.9733	-36.3083	00a1e4	Snowy Mountains Airport	1	3	0	default	32
+0.7167	45.1833	00a1e4	Perigueux Airport	1	3	0	default	32
+-46.9436	-23.1817	00a1e4	Comte. Rolim Adolfo Amaro State Airport	1	3	0	default	32
+77.15	31.1167	00a1e4	Simla	1	3	0	default	32
+-61.0056	14.5907	00a1e4	Martinique Aime Cesaire International Airport	1	3	0	default	32
+74.4636	43.0582	00a1e4	Manas International Airport	1	3	0	default	32
+-123.725	49.4617	00a1e4	Sechelt	1	3	0	default	32
+5.7827	43.2523	00a1e4	Le Castellet	1	3	0	default	32
+8.2333	50.0833	00a1e4	Air Base	1	3	0	default	32
+-3.7773	37.1868	00a1e4	Granada Airport	1	3	0	default	32
+11.8645	57.7778	00a1e4	Gothenburg City Airport	1	3	0	default	32
+129.7853	33.749	00a1e4	Iki Airport	1	3	0	default	32
+-9.5258	52.1809	00a1e4	Kerry County Airport	1	3	0	default	32
+-86.7405	21.2459	00a1e4	Isla Mujeres	1	3	0	default	32
+47.9551	29.2203	00a1e4	Kuwait International Airport	1	3	0	default	32
+43.8333	40.7167	00a1e4	Leninakan Airport	1	3	0	default	32
+6.1593	43.0935	00a1e4	Hyeres Airport	1	3	0	default	32
+119.629	23.5688	00a1e4	Magong Airport	1	3	0	default	32
+-61.3167	12.7	00a1e4	Canouan Island	1	3	0	default	32
+-149.7641	-17.4904	00a1e4	Temae Airport	1	3	0	default	32
+-15.9478	18.096	00a1e4	Nouakchott International Airport	1	3	0	default	32
+149.1245	-33.3816	00a1e4	Orange Airport	1	3	0	default	32
+-8.5333	37.1333	00a1e4	Portimao Airport	1	3	0	default	32
+5.3253	36.1805	00a1e4	Setif Airport	1	3	0	default	32
+127.0167	37.2833	00a1e4	Suwon	1	3	0	default	32
+-16.5727	28.0461	00a1e4	Tenerife South Airport	1	3	0	default	32
+-1.03	50.5	00a1e4	Inverlake	1	3	0	default	32
+151.6	-30.9833	00a1e4	Walcha	1	3	0	default	32
+-78.3167	44.3	00a1e4	Peterborough	1	3	0	default	32
+-124.4988	49.8335	00a1e4	Powell River	1	3	0	default	32
+51.5646	25.2607	00a1e4	Doha International Airport	1	3	0	default	32
+2.4494	48.9622	00a1e4	Le Bourget	1	3	0	default	32
+9.4819	42.5547	00a1e4	Bastia Poretta Airport	1	3	0	default	32
+14.9037	53.5844	00a1e4	Goleniow Airport	1	3	0	default	32
+5.0737	36.7129	00a1e4	Bejaia Airport	1	3	0	default	32
+-4.9963	50.4414	00a1e4	Newquay Cornwall Airport	1	3	0	default	32
+25.1	37.0667	00a1e4	Paros Airport	1	3	0	default	32
+120.95	14.6	00a1e4	Sangley Point NAS	1	3	0	default	32
+10.9586	50.9793	00a1e4	Erfurt Airport	1	3	0	default	32
+104.1	17.2833	00a1e4	Sakon Nakhon Airport	1	3	0	default	32
+-2.1822	47.2911	00a1e4	Montoir Airport	1	3	0	default	32
+-0.7705	51.2786	00a1e4	Farnborough	1	3	0	default	32
+14.7292	56.9281	00a1e4	Vaxjo Airport	1	3	0	default	32
+-90.5272	14.5833	00a1e4	La Aurora International Airport	1	3	0	default	32
+25.6753	62.3991	00a1e4	Jyvaskyla Airport	1	3	0	default	32
+101.0904	4.5666	00a1e4	Ipoh Airport	1	3	0	default	32
+23.0167	36.274	00a1e4	Kithira Airport	1	3	0	default	32
+115	4.6667	00a1e4	Limbang Airport	1	3	0	default	32
+103.8999	1.3525	00a1e4	Paya Lebar	1	3	0	default	32
+0.4833	52.3667	00a1e4	Mildenhall Airport	1	3	0	default	32
+2.8682	42.741	00a1e4	Llabanere Airport	1	3	0	default	32
+-47.7733	-21.1358	00a1e4	Dr. Leite Lopes State Airport	1	3	0	default	32
+-61.2104	13.146	00a1e4	Argyle International Airport	1	3	0	default	32
+-84.1397	9.9575	00a1e4	Tobias Bolaños International	1	3	0	default	32
+-3.5467	40.4556	00a1e4	Torrejon AFB	1	3	0	default	32
+-79.115	-8.09	00a1e4	Trujillo Airport	1	3	0	default	32
+-120.4416	50.7051	00a1e4	Kamloops Airport	1	3	0	default	32
+-72.6782	46.3567	00a1e4	Trois-Rivieres	1	3	0	default	32
+-75.6674	62.1793	00a1e4	Salluit	1	3	0	default	32
+-96.7667	35.9833	00a1e4	Municipal	1	3	0	default	30
+-122.1134	37.4593	00a1e4	Palo Alto	1	3	0	default	30
+-79.335	36.5731	00a1e4	Municipal	1	3	0	default	30
+-98.5	29.4167	00a1e4	Stinson Municipalcipal	1	3	0	default	30
+-84.7111	44.4481	00a1e4	Roscommon County	1	3	0	default	30
+-79.8833	34.7	00a1e4	Cheraw	1	3	0	default	30
+-79.5667	35.0333	00a1e4	Mackall AAF	1	3	0	default	30
+-97.3	32.7639	00a1e4	Fort Worth NAS Jrb/Carswell Field	1	3	0	default	30
+-90.2643	29.9942	00a1e4	Louis Armstrong New Orleans International Airport	1	3	0	default	30
+-82.8333	34.6833	00a1e4	Oconee County	1	3	0	default	30
+-84.2	40.5667	00a1e4	Neil Armstrong	1	3	0	default	30
+-78.6394	41.8022	00a1e4	Bradford Airport	1	3	0	default	30
+-81.8333	27.9	00a1e4	Bartow	1	3	0	default	30
+-94.738	38.8483	00a1e4	Johnson Executive	1	3	0	default	30
+-121.9333	38.05	00a1e4	Sacramento Executive Airport	1	3	0	default	30
+-80.25	40.1667	00a1e4	County	1	3	0	default	30
+-76.8774	38.8057	00a1e4	Andrews AFB	1	3	0	default	30
+-83.3297	33.9487	00a1e4	Athens-Ben Epps	1	3	0	default	30
+-89.0167	42.6833	00a1e4	Rock County	1	3	0	default	30
+-88.05	41.5833	00a1e4	Lewis Lockport	1	3	0	default	30
+-93.6222	41.9903	00a1e4	Ames	1	3	0	default	30
+-76.5	37.0833	00a1e4	Langley AFB	1	3	0	default	30
+-124.05	44.6333	00a1e4	Newport	1	3	0	default	30
+-123.025	44.9953	00a1e4	Mcnary Field	1	3	0	default	30
+-118.34	33.8028	00a1e4	Torrance Airport	1	3	0	default	30
+-122.65	45.9	00a1e4	Troutdale	1	3	0	default	30
+-77.35	38.05	00a1e4	Camp A P Hill	1	3	0	default	20
+-79.3333	34.7167	00a1e4	Maxton	1	3	0	default	20
+-116.7667	47.6833	00a1e4	Coeur D'Alene	1	3	0	default	20
+-118.2478	33.8944	00a1e4	Compton	1	3	0	default	20
+-120.7096	39.2743	00a1e4	Blue Canyon	1	3	0	default	20
+-82.5409	35.4364	00a1e4	Asheville Regional Airport	1	3	0	default	20
+-97.4233	25.9089	00a1e4	South Padre Island International Airport	1	3	0	default	20
+-96.3667	30.6667	00a1e4	Coulter Field	1	3	0	default	20
+-119.7402	39.1945	00a1e4	Carson City	1	3	0	default	20
+-96.8689	32.6797	00a1e4	Redbird	1	3	0	default	20
+-122.2158	47.4928	00a1e4	Renton	1	3	0	default	20
+-72.9483	43.5294	00a1e4	Rutland Airport	1	3	0	default	20
+-116.9722	32.8261	00a1e4	Gillespie Field	1	3	0	default	20
+-98.5013	33.9875	00a1e4	Sheppard AFB	1	3	0	default	20
+-96.9144	28.8511	00a1e4	County-Foster	1	3	0	default	20
+-85.4984	43.7222	00a1e4	Big Rapids	1	3	0	default	20
+-79.4231	35.2144	00a1e4	Pinehurst-S. Pines	1	3	0	default	20
+-72.0464	41.3289	00a1e4	New London	1	3	0	default	20
+-86.95	38.3	00a1e4	Municipal	1	3	0	default	20
+-79.8339	37.9506	00a1e4	Ingalls Field	1	3	0	default	20
+-97.6867	31.0864	00a1e4	Municipal	1	3	0	default	20
+-91.5333	41.6667	00a1e4	Iowa City	1	3	0	default	20
+-98.4181	34.5698	00a1e4	Lawton-Fort Sill Regional Airport	1	3	0	default	20
+-82.6686	30.3206	00a1e4	Lake City	1	3	0	default	20
+-77.9719	38.0099	00a1e4	Louisa	1	3	0	default	20
+-85.8558	33.5903	00a1e4	Anniston Metropolitan	1	3	0	default	20
+-84.45	33.6667	00a1e4	College Park	1	3	0	default	20
+-76.2833	36.8333	00a1e4	Lawrence County Airpark	1	3	0	default	20
+-120.4671	34.6658	00a1e4	Lompoc Airport	1	3	0	default	20
+-117.15	32.7167	00a1e4	Montgomery Field	1	3	0	default	20
+-115.5747	32.8372	00a1e4	El Centro NAF	1	3	0	default	20
+-121.8833	37.3333	00a1e4	Reid-Hillview	1	3	0	default	20
+-98.5	29.4167	00a1e4	Randolph AFB	1	3	0	default	20
+-74.2667	41.5167	00a1e4	Orange County	1	3	0	default	20
+-90.2895	34.2315	00a1e4	Selfs	1	3	0	default	20
+-85.6794	40.4908	00a1e4	Marion	1	3	0	default	20
+-72.3167	42.15	00a1e4	Metropolitan	1	3	0	default	20
+-120.6306	35.6756	00a1e4	Paso Robles	1	3	0	default	20
+-151.7048	59.4424	00a1e4	Seldovia	1	3	0	default	20
+-122.5731	47.2706	00a1e4	Industrial	1	3	0	default	20
+-97.4092	31.1503	00a1e4	Draughon-miller Central Texas Regional	1	3	0	default	20
+-89.5321	34.3827	00a1e4	University-Oxford	1	3	0	default	20
+-120.4833	37.3	00a1e4	Castle AFB	1	3	0	default	20
+-95.6738	29.8192	00a1e4	West Houston	1	3	0	default	20
+-81.5167	27.6	00a1e4	Municipal	1	3	0	default	20
+-75.2675	40.1367	00a1e4	Wings Field	1	3	0	default	20
+-74.2667	40.8333	00a1e4	Caldwell Wright	1	3	0	default	20
+-111.75	32.8833	00a1e4	Municipal	1	3	0	default	20
+-97.1333	31.9167	00a1e4	TSTC Waco Airport	1	3	0	default	20
+-86.4283	42.1278	00a1e4	Ross Field	1	3	0	default	20
+-75.9639	40.3786	00a1e4	Municipalcipal/Spaatz Field	1	3	0	default	20
+-95.9667	36.15	00a1e4	R.Lloyd Jones	1	3	0	default	20
+-76.8633	40.8168	00a1e4	Penn Valley	1	3	0	default	20
+-87.8167	42.5833	00a1e4	Kenosha Regional Airport	1	3	0	default	20
+-76.8441	39.1039	00a1e4	Tipton AAF	1	3	0	default	20
+-72.6667	40.8333	00a1e4	Suffolk County	1	3	0	default	20
+-97.1333	33.6333	00a1e4	Municipal	1	3	0	default	20
+-83.8268	34.2723	00a1e4	Lee Gilmer Memorial	1	3	0	default	20
+-122.1213	37.6591	00a1e4	Hayward Executive Airport	1	3	0	default	20
+-90.6	34.5333	00a1e4	Thompson-Robbins	1	3	0	default	20
+-122.9833	45.5167	00a1e4	Portland	1	3	0	default	20
+-94.9	38.8333	00a1e4	New Century Aircenter Airport	1	3	0	default	20
+-85.75	38.2667	00a1e4	Bowman Field Airport	1	3	0	default	20
+-112.1475	35.9519	00a1e4	National Park	1	3	0	default	20
+-77.5181	38.7219	00a1e4	Manassas Regional Airport/Harry P. Davis Field	1	3	0	default	20
+-70.6833	41.9667	00a1e4	Plymouth	1	3	0	default	20
+-75.5101	38.3394	00a1e4	Wicomico Regional Airport	1	3	0	default	20
+153.2589	-28.8307	00a1e4	Lismore Airport	1	3	0	default	16
+26.1009	35.2161	00a1e4	Sitia Airport	1	3	0	default	16
+4.9427	45.7282	00a1e4	Bron	1	3	0	default	16
+24.476	36.697	00a1e4	Milos Airport	1	3	0	default	16
+56.3786	27.222	00a1e4	Bandar Abbas International Airport	1	3	0	default	16
+3.9593	43.5788	00a1e4	Montpellier Mediterranee Airport	1	3	0	default	16
+8.7917	42.5278	00a1e4	Sainte Catherine Airport	1	3	0	default	16
+-69.7369	19.2706	00a1e4	Samaná El Catey International	1	3	0	default	16
+147.5141	-34.424	00a1e4	Temora	1	3	0	default	16
+171.2245	-44.2999	00a1e4	Timaru Airport	1	3	0	default	16
+47.2667	56.1333	00a1e4	Cheboksary Airport	1	3	0	default	16
+-3.0367	34.9877	00a1e4	Nador International Airport	1	3	0	default	16
+74.8004	31.7086	00a1e4	Sri Guru Ram Dass Jee International Airport	1	3	0	default	16
+11.289	48.0835	00a1e4	Oberpfaffenhofen	1	3	0	default	16
+-0.4181	51.5544	00a1e4	Northolt	1	3	0	default	16
+15.5149	60.4217	00a1e4	Dala Airport	1	3	0	default	16
+153.0635	-26.4223	00a1e4	Noosaville	1	3	0	default	16
+-5.7594	37.2492	00a1e4	Moron	1	3	0	default	16
+23.6846	46.7863	00a1e4	Avram Iancu Cluj International Airport	1	3	0	default	16
+100.2747	16.7816	00a1e4	Phitsanulok Airport	1	3	0	default	16
+-22.8333	16.0833	00a1e4	Rabil Airport	1	3	0	default	16
+-61.3395	10.5973	00a1e4	Piarco International Airport	1	3	0	default	16
+120.3937	23.4593	00a1e4	Chiayi Airport	1	3	0	default	16
+14.571	45.2168	00a1e4	Rijeka Airport	1	3	0	default	16
+12.1327	55.5858	00a1e4	Roskilde Airport	1	3	0	default	16
+76.2667	32.3	00a1e4	Gaggal Airport	1	3	0	default	16
+28.7858	36.7118	00a1e4	Dalaman Airport	1	3	0	default	16
+0.1642	49.3628	00a1e4	Saint Gatien Airport	1	3	0	default	16
+2.4839	44.4106	00a1e4	Marcillac Airport	1	3	0	default	16
+170.2005	-45.9277	00a1e4	Dunedin International Airport	1	3	0	default	16
+-53.6875	-29.7106	00a1e4	Santa Maria Airport	1	3	0	default	16
+8.552	55.5257	00a1e4	Esbjerg Airport	1	3	0	default	16
+-43.3714	-22.9864	00a1e4	Jacarepaguá Airport	1	3	0	default	16
+11.25	43.25	00a1e4	Siena	1	3	0	default	16
+45.1667	54.1667	00a1e4	Saransk Airport	1	3	0	default	16
+-36.0167	-6.2167	00a1e4	Santa Cruz	1	3	0	default	16
+-65.5022	18.3389	00a1e4	Diego Jimenez Torres	1	3	0	default	16
+8.6623	53.7721	00a1e4	Cuxhaven/Nordholz	1	3	0	default	16
+-48.5447	-27.6701	00a1e4	Hercilio Luz International Airport	1	3	0	default	16
+4.4167	43.75	00a1e4	Garons Airport	1	3	0	default	16
+-13.8661	28.4471	00a1e4	Fuerteventura Airport	1	3	0	default	16
+-4.8544	41.7068	00a1e4	Valladolid Airport	1	3	0	default	16
+137.5097	-33.0571	00a1e4	Whyalla Airport	1	3	0	default	16
+-2.5	42.8333	00a1e4	Vitoria Airport	1	3	0	default	16
+-123.8708	49.0529	00a1e4	Nanaimo Airport	1	3	0	default	16
+-124.5067	49.6909	00a1e4	Gillies Bay	1	3	0	default	16
+-2.3908	46.717	00a1e4	Ile d'Yeu	1	3	0	default	16
+15.5167	51.9333	00a1e4	Zielona Gora-Babimost Airport	1	3	0	default	16
+29.2394	65.988	00a1e4	Kuusamo Airport	1	3	0	default	16
+0.5391	41.7278	00a1e4	Lleida-Alguaire Airport	1	3	0	default	16
+56.2397	26.1716	00a1e4	Khasab Airport	1	3	0	default	16
+53.975	26.53	00a1e4	Kish International Airport	1	3	0	default	16
+36.3689	54.5467	00a1e4	Grabtsevo Airport	1	3	0	default	16
+12.9134	50.2019	00a1e4	Karlovy Vary Airport	1	3	0	default	16
+98.8675	3.6313	00a1e4	Kuala Namu International Airport	1	3	0	default	16
+118.3594	24.4285	00a1e4	Kinmen Airport	1	3	0	default	16
+-43.3333	-21.75	00a1e4	Francisco De Assis	1	3	0	default	16
+10.7126	53.8049	00a1e4	Lubeck Blankensee	1	3	0	default	16
+0.0034	43.1865	00a1e4	Tarbes Ossun Lourdes Airport	1	3	0	default	16
+80.8778	26.7584	00a1e4	Chaudhary Charan Singh International Airport	1	3	0	default	16
+53.3543	26.8102	00a1e4	Lavan	1	3	0	default	16
+-97.5212	25.7612	00a1e4	Matamoros Airport	1	3	0	default	16
+22.7068	51.2382	00a1e4	Lublin Airport	1	3	0	default	16
+30.5194	39.81	00a1e4	Anadolu University	1	3	0	default	16
+55.0343	25.876	00a1e4	Abu Musa	1	3	0	default	16
+55.6166	24.2602	00a1e4	Al Ain Airport	1	3	0	default	16
+-61.4714	12.4764	00a1e4	Carriacou Island	1	3	0	default	16
+116.165	5.3555	00a1e4	Keningau	1	3	0	default	16
+101.4402	0.4576	00a1e4	Sultan Syarif Kasim II International Airport	1	3	0	default	16
+100.7	4.2167	00a1e4	Pangkor Airport	1	3	0	default	16
+137.15	-31.0167	00a1e4	Andamooka	1	3	0	default	16
+151.2239	-23.8695	00a1e4	Gladstone Airport	1	3	0	default	16
+145.4667	-17	00a1e4	Mareeba	1	3	0	default	16
+116.7586	23.4302	00a1e4	Jieyang Chaoshan Airport	1	3	0	default	16
+76.65	12.3	00a1e4	Mysore	1	3	0	default	16
+87.1667	53.75	00a1e4	Novokuznetsk Airport	1	3	0	default	16
+-15.6572	11.8889	00a1e4	Osvaldo Vieira Airport	1	3	0	default	16
+0.3064	46.5861	00a1e4	Poitiers-Biard Airport	1	3	0	default	16
+-47.9028	-21.8731	00a1e4	Sao Carlos	1	3	0	default	16
+120.2687	14.7938	00a1e4	Subic Bay International	1	3	0	default	16
+153.4278	-27.9519	00a1e4	Southport	1	3	0	default	16
+103.6995	1.39	00a1e4	Tengah Air Base	1	3	0	default	16
+-1.4558	35.0128	00a1e4	Zenata Airport	1	3	0	default	16
+12.4926	37.913	00a1e4	Trapani-Birgi Airport	1	3	0	default	16
+151.9159	-27.5435	00a1e4	Toowoomba	1	3	0	default	16
+25.3	-30.3167	00a1e4	Waterkloof AFB	1	3	0	default	16
+-75.6833	44.5833	00a1e4	Brockville	1	3	0	default	16
+-121.9	49.1667	00a1e4	Chilliwack Municipalcipal Airport	1	3	0	default	16
+-79.5461	44.4842	00a1e4	Lake Simcoe Regional	1	3	0	default	16
+15.6917	58.4046	00a1e4	Linkoping City Airport	1	3	0	default	16
+-3.4364	47.7537	00a1e4	Lann Bihoue Airport	1	3	0	default	16
+15.65	46.55	00a1e4	Maribor International Airport	1	3	0	default	16
+78.7153	10.7638	00a1e4	Tiruchirapalli International Airport	1	3	0	default	16
+2.6977	49.9715	00a1e4	Albert-Bray Airport	1	3	0	default	16
+20.2498	44.9373	00a1e4	Batajnica	1	3	0	default	16
+127.4097	50.4266	00a1e4	Blagoveschensk Airport	1	3	0	default	16
+-0.4593	49.1834	00a1e4	Carpiquet Airport	1	3	0	default	16
+27.6676	37.1393	00a1e4	Imsik	1	3	0	default	16
+144.9013	-37.7266	00a1e4	Essendon Airport	1	3	0	default	16
+150.147	-35.8935	00a1e4	Moruya Airport	1	3	0	default	16
+150.9901	-33.9242	00a1e4	Sydney Bankstown	1	3	0	default	16
+175.3867	-40.2083	00a1e4	Royal Air Force Base	1	3	0	default	16
+-1.9333	34.7833	00a1e4	Les Angades Airport	1	3	0	default	16
+1.3306	36.2131	00a1e4	Chlef International Airport	1	3	0	default	16
+14.6075	36.9948	00a1e4	Comiso Airport	1	3	0	default	16
+32.4891	34.7179	00a1e4	Paphos International Airport	1	3	0	default	16
+-49.1765	-25.5322	00a1e4	Afonso Pena International Airport	1	3	0	default	16
+-56.1667	46.9167	00a1e4	Saint Pierre Airport	1	3	0	default	16
+-125.2757	49.9541	00a1e4	Campbell River Airport	1	3	0	default	16
+10.3285	45.428	00a1e4	Montichiari Airport	1	3	0	default	16
+16.6306	59.5892	00a1e4	Vasteras/Hasslo Airport	1	3	0	default	16
+175.3315	-37.8649	00a1e4	Hamilton International Airport	1	3	0	default	16
+49.4871	25.2879	00a1e4	Al-Ahsa Airport	1	3	0	default	16
+27.0885	36.7955	00a1e4	Kos Airport	1	3	0	default	16
+43.0858	40.5517	00a1e4	Kars Airport	1	3	0	default	16
+-68.9	18.4167	00a1e4	La Romana Airport	1	3	0	default	16
+54.4517	24.4192	00a1e4	Bateen	1	3	0	default	16
+103.9667	1.3667	00a1e4	Seletar	1	3	0	default	16
+127.4333	50.2167	00a1e4	Heihe Airport	1	3	0	default	16
+6.1008	45.9306	00a1e4	Annecy-Meythe	1	3	0	default	16
+27.5	40.9667	00a1e4	Corlu	1	3	0	default	16
+0.7275	47.4283	00a1e4	Val de Loire Airport	1	3	0	default	16
+21.7642	63.045	00a1e4	Vaasa Airport	1	3	0	default	16
+120.8469	27.9088	00a1e4	Wenzhou Longwan International Airport	1	3	0	default	16
+51.315	25.1173	00a1e4	Al Udeid AB	1	3	0	default	16
+-75.9396	44.9483	00a1e4	Smith Falls	1	3	0	default	16
+-89.2503	37.7782	00a1e4	Southern Illinois	1	3	0	default	10
+-87.6386	45.1274	00a1e4	Menominee	1	3	0	default	10
+-77.9858	39.4022	00a1e4	Eastern Wv Regional Airport/Shepherd Field	1	3	0	default	10
+-92.1388	34.9059	00a1e4	Little Rock AFB	1	3	0	default	10
+-77.8333	36.75	00a1e4	Lawrenceville	1	3	0	default	10
+-79.2645	42.1528	00a1e4	Jamestown Airport	1	3	0	default	10
+-88.3167	41.75	00a1e4	Municipal Airport	1	3	0	default	10
+-99.4615	27.5472	00a1e4	Laredo International Airport	1	3	0	default	10
+-87.4226	44.8419	00a1e4	Door County	1	3	0	default	10
+-79.2011	37.3269	00a1e4	Preston-Glenn Field	1	3	0	default	10
+-76.892	42.1608	00a1e4	Elmira Corning Regional Airport	1	3	0	default	10
+-79.9167	40.85	00a1e4	Butler County - Kenny Scholter Field	1	3	0	default	10
+-118.8415	37.6271	00a1e4	Mammoth Lakes Airport	1	3	0	default	10
+-90.4272	40.9362	00a1e4	Galesburg	1	3	0	default	10
+-149.8442	61.2133	00a1e4	Merrill Field	1	3	0	default	10
+-82.8833	42.5833	00a1e4	Selfridge ANGB	1	3	0	default	10
+-72.6142	44.534	00a1e4	Morrisville-Stowe	1	3	0	default	10
+-117.2128	34.5264	00a1e4	Apple Valley	1	3	0	default	10
+-87.3333	31.5167	00a1e4	Monroe - Walton County	1	3	0	default	10
+-92.9833	43.6667	00a1e4	Austin	1	3	0	default	10
+-72.3333	43.3833	00a1e4	Municipal	1	3	0	default	10
+-121.5833	39.15	00a1e4	Beale AFB	1	3	0	default	10
+-95.9667	28.9833	00a1e4	Bay City	1	3	0	default	10
+-80.0833	26.35	00a1e4	Public	1	3	0	default	10
+-81.9333	40.8	00a1e4	Wayne County	1	3	0	default	10
+-121.5694	39.0978	00a1e4	Yuba County	1	3	0	default	10
+-116.8505	33.9231	00a1e4	Banning	1	3	0	default	10
+-85.4983	37.8168	00a1e4	Samuels Field	1	3	0	default	10
+-105.2911	36.4202	00a1e4	Angel Fire	1	3	0	default	10
+-73.2925	42.4273	00a1e4	Pittsfield	1	3	0	default	10
+-122.5483	38.1466	00a1e4	Novato	1	3	0	default	10
+-87.05	30.6333	00a1e4	Whiting Field NAS	1	3	0	default	10
+-76.0333	36.8167	00a1e4	NAS	1	3	0	default	10
+-80.2747	25.3253	00a1e4	Ocean Reef	1	3	0	default	10
+-77.05	35.55	00a1e4	Warren Field	1	3	0	default	10
+-93.1667	44.1	00a1e4	Owatonna	1	3	0	default	10
+-121.8548	39.794	00a1e4	Chico Municipal Airport	1	3	0	default	10
+-71.5333	43.2	00a1e4	Concord	1	3	0	default	10
+-118.0833	34.6275	00a1e4	La Palmdale Regional Airport	1	3	0	default	10
+-82.9833	38.75	00a1e4	Greater Portsmouth Regional	1	3	0	default	10
+-90.332	41.8294	00a1e4	Clinton	1	3	0	default	10
+-89.479	45.6315	00a1e4	Oneida County Airport	1	3	0	default	10
+-85.45	31.32	00a1e4	Dothan Regional Airport	1	3	0	default	10
+-86.1842	41.0653	00a1e4	Fulton County	1	3	0	default	10
+-97.96	34.472	00a1e4	Halliburton Field	1	3	0	default	10
+-99.0017	40.7267	00a1e4	Kearney Regional Airport	1	3	0	default	10
+-72.2699	42.8946	00a1e4	Dillant-Hopkins	1	3	0	default	10
+-81.4167	27.5	00a1e4	Sebring Regional Airport	1	3	0	default	10
+-96.3225	29.5994	00a1e4	Eagle Lake	1	3	0	default	10
+-85.8833	38.9667	00a1e4	Freeman Municipalcipal	1	3	0	default	10
+-83.8	39.9167	00a1e4	Springfield	1	3	0	default	10
+-77.95	42.1167	00a1e4	Municipal	1	3	0	default	10
+-118.0333	34.0833	00a1e4	El Monte	1	3	0	default	10
+-89.1333	38.5167	00a1e4	Municipal	1	3	0	default	10
+-104.8167	38.8333	00a1e4	Butts AAF	1	3	0	default	10
+-80.4833	35.6667	00a1e4	Rowan County	1	3	0	default	10
+-78.5667	41.4333	00a1e4	St Marys	1	3	0	default	10
+-97.1759	47.9488	00a1e4	Grand Forks International Airport	1	3	0	default	10
+-94.1897	42.5525	00a1e4	Fort Dodge Airport	1	3	0	default	10
+-70.9476	43.9901	00a1e4	Fryeburg	1	3	0	default	10
+-81.75	28.0667	00a1e4	Gilbert Field	1	3	0	default	10
+-85.8333	41.5833	00a1e4	Goshen	1	3	0	default	10
+-95.55	30.7167	00a1e4	Huntsville	1	3	0	default	10
+-84.5667	39.4	00a1e4	Hamilton	1	3	0	default	10
+-75.9956	40.9833	00a1e4	Hazleton	1	3	0	default	10
+-75.9014	44.2525	00a1e4	Alexandria Bay	1	3	0	default	10
+-86.5833	34.7333	00a1e4	Redstone AAF	1	3	0	default	10
+-81.4039	26.4264	00a1e4	Immokalee	1	3	0	default	10
+-85.4389	41.8128	00a1e4	Kirsch Municipal	1	3	0	default	10
+-105.6731	41.3136	00a1e4	General Brees Field	1	3	0	default	10
+-84.6049	38.0348	00a1e4	Blue Grass Airport	1	3	0	default	10
+-85.0708	33.0075	00a1e4	Calloway	1	3	0	default	10
+-92.2214	34.7274	00a1e4	Bill and Hillary Clinton National Airport	1	3	0	default	10
+-74.75	39.9167	00a1e4	Burlington County	1	3	0	default	10
+-85.9625	32.9134	00a1e4	Thomas C Russell Field	1	3	0	default	10
+-84.1	40.7667	00a1e4	Allen County	1	3	0	default	10
+-88.2333	30.6833	00a1e4	Mobile Downtown Airport	1	3	0	default	10
+-115.5743	32.835	00a1e4	Imperial County Airport	1	3	0	default	10
+-83.6333	32.8333	00a1e4	Smart	1	3	0	default	10
+-80.1167	33.9	00a1e4	Shaw AFB	1	3	0	default	10
+-176.6447	51.8828	00a1e4	Adak Island Ns	1	3	0	default	10
+-90.4694	31.1756	00a1e4	Pike County	1	3	0	default	10
+-85.3945	40.2397	00a1e4	Delaware County	1	3	0	default	10
+-80.6482	28.1027	00a1e4	Orlando Melbourne International Airport	1	3	0	default	10
+-72.565	44.2039	00a1e4	Edward F Knapp State	1	3	0	default	10
+-122.3333	48.4167	00a1e4	Skagit Regional	1	3	0	default	10
+-117.1167	32.8667	00a1e4	Miramar MS	1	3	0	default	10
+-97.4342	41.9842	00a1e4	Stefan Field	1	3	0	default	10
+-73.8828	41.6281	00a1e4	Dutchess County	1	3	0	default	10
+-117.4422	33.9517	00a1e4	Riverside Municipalcipal	1	3	0	default	10
+-77.8906	35.8544	00a1e4	Rocky Mount-wilson	1	3	0	default	10
+-106	38.5333	00a1e4	Salida	1	3	0	default	10
+-97.0856	36.1589	00a1e4	Searcy Field	1	3	0	default	10
+-122.5646	47.1767	00a1e4	McChord AFB	1	3	0	default	10
+-95.6225	39.0697	00a1e4	Philip Billard	1	3	0	default	10
+-116.9361	33.6306	00a1e4	Thermal	1	3	0	default	10
+-72.5833	42.1167	00a1e4	State	1	3	0	default	10
+-89.1333	41.3333	00a1e4	Illinois Valley Regnl	1	3	0	default	10
+-75.3833	37.9333	00a1e4	Wallops Flight Center	1	3	0	default	10
+-118.1333	34.7	00a1e4	William J Fox	1	3	0	default	10
+-82.0167	39.9333	00a1e4	Zanesville	1	3	0	default	10
+-96.6696	39.1388	00a1e4	Manhattan Municipal Airport	1	3	0	default	10
+-86.7515	33.5635	00a1e4	Birmingham-Shuttlesworth International Airport	1	3	0	default	10
+-75.3797	41.1383	00a1e4	Mt Pocono	1	3	0	default	10
+-82.7586	27.9767	00a1e4	Executive	1	3	0	default	10
+-82.1	39.3333	00a1e4	Ohio University	1	3	0	default	10
+-82.6289	27.7642	00a1e4	Whitted	1	3	0	default	10
+-78.3212	40.2969	00a1e4	Altoona Airport	1	3	0	default	10
+-74.3167	40.0167	00a1e4	Naec	1	3	0	default	10
+-88.9644	38.6404	00a1e4	Leckrone	1	3	0	default	10
+-85.5842	44.7435	00a1e4	Cherry Capital Airport	1	3	0	default	10
+-95.9101	41.1184	00a1e4	Offutt Air Force Base	1	3	0	default	10
+-110.85	31.4167	00a1e4	International	1	3	0	default	10
+-87.0077	41.4566	00a1e4	Porter County	1	3	0	default	10
+-88.5569	43.9839	00a1e4	Wittman Field	1	3	0	default	10
+-96.6111	33.6389	00a1e4	Grayson County	1	3	0	default	10
+-95.45	30.3167	00a1e4	Montgomery Co	1	3	0	default	10
+-78.75	37.5	00a1e4	Davison AAF	1	3	0	default	10
+-122.7645	47.4917	00a1e4	Bremerton	1	3	0	default	10
+-87.5962	40.2004	00a1e4	Vermilion County	1	3	0	default	10
+-90.5894	41.6089	00a1e4	Davenport	1	3	0	default	10
+-73.4814	41.3722	00a1e4	Danbury Municipal Airport	1	3	0	default	10
+-76.172	36.2606	00a1e4	Elizabeth City	1	3	0	default	10
+-95.15	29.6	00a1e4	Ellington Field	1	3	0	default	10
+-89.6998	38.1492	00a1e4	Sparta Community	1	3	0	default	10
+-71.5667	41.9167	00a1e4	North Central	1	3	0	default	10
+-76.0678	38.8028	00a1e4	Easton	1	3	0	default	10
+-87.5297	38.0419	00a1e4	Evansville Regional Airport	1	3	0	default	10
+-77.0395	35.071	00a1e4	Coastal Carolina Regional Airport	1	3	0	default	10
+-121.6089	36.6629	00a1e4	Salinas	1	3	0	default	10
+-79.0167	35.1667	00a1e4	Simmons AAF	1	3	0	default	10
+-93.2667	44.3	00a1e4	Municipal	1	3	0	default	10
+-96.5	41.4333	00a1e4	Municipal	1	3	0	default	10
+-94.4236	43.6472	00a1e4	Fairmont	1	3	0	default	10
+-80.8873	35.7826	00a1e4	Statesville Municipal	1	3	0	default	10
+-94.357	35.3393	00a1e4	Fort Smith Regional Airport	1	3	0	default	10
+-71.9833	42.5667	00a1e4	Municipal	1	3	0	default	10
+-83.6653	33.9818	00a1e4	Winder	1	3	0	default	10
+-94.8603	29.2675	00a1e4	Scholes Field	1	3	0	default	10
+-107.8667	35.15	00a1e4	Milan	1	3	0	default	10
+-82.7242	40.7526	00a1e4	Galion	1	3	0	default	10
+-112.35	33.4333	00a1e4	Litchfield	1	3	0	default	10
+-122.4333	37.4667	00a1e4	Half Moon	1	3	0	default	10
+-82.5596	38.368	00a1e4	Tri-State/Milton Airport	1	3	0	default	10
+-80.15	26	00a1e4	North Perry	1	3	0	default	10
+-97.2232	31.6091	00a1e4	Waco Municipal Airport	1	3	0	default	10
+-80.4833	25.4833	00a1e4	AFB	1	3	0	default	10
+-84.4614	42.2589	00a1e4	Reynolds Municipal	1	3	0	default	10
+-77.6077	35.329	00a1e4	Stallings Field	1	3	0	default	10
+-92.1564	38.5922	00a1e4	Memorial	1	3	0	default	10
+-76.2981	40.1189	00a1e4	Lancaster Airport	1	3	0	default	10
+-95.2175	39.0092	00a1e4	Lawrence	1	3	0	default	10
+-81.1153	33.9369	00a1e4	Owens Field	1	3	0	default	10
+-72.23	44.8894	00a1e4	Newport	1	3	0	default	10
+-84.5167	33.9167	00a1e4	Dobbins AFB	1	3	0	default	10
+-79.9158	39.6428	00a1e4	Morgantown Airport	1	3	0	default	10
+-74.2	39.9667	00a1e4	Robert J. Miller	1	3	0	default	10
+-120.9553	37.6269	00a1e4	Modesto Municipal Airport	1	3	0	default	10
+-87.6822	44.1297	00a1e4	Municipal	1	3	0	default	10
+-115.5747	32.8372	00a1e4	NAS	1	3	0	default	10
+-73.1364	41.4792	00a1e4	Waterbury-oxford	1	3	0	default	10
+-93.2167	36.65	00a1e4	M. Graham Clark - Taney County	1	3	0	default	10
+-87.85	42.6833	00a1e4	John H. Batten Field	1	3	0	default	10
+-77.3225	37.5061	00a1e4	Richmond International Airport (Byrd Field)	1	3	0	default	10
+-94.925	39.9606	00a1e4	Rosecrans Memorial	1	3	0	default	10
+-104.325	37.3056	00a1e4	Las Animas	1	3	0	default	10
+-80.1833	25.7833	00a1e4	Dade Collier	1	3	0	default	10
+-80.7102	35.3899	00a1e4	Concord-Padgett Regional Airport	1	3	0	default	10
+-80.675	41.2607	00a1e4	Youngstown	1	3	0	default	10

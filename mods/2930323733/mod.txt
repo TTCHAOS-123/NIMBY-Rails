@@ -1,0 +1,143 @@
+[ModMeta]
+schema=1
+name=BYD electric bus pack
+author=linuxgamer19
+desc=BYD C7, C9, K7, K8 and K9
+version=1.0.0
+
+[TrainUnit]
+schema=2
+id=byd_c7
+name_loc=byd_c7_name
+name_en=BYD C7
+tags=bus
+length=8.12
+width=2.5
+max_speed=105
+power=280
+empty_mass=12500
+price=450000
+max_pax=29
+standing_pax=0
+pax_doors_per_side=1
+cost_per_km=2
+cost_per_km_per_pax=0.01
+cost_per_day=50
+tex_base=empty.png
+tex_decors=C7.png
+tex_m_width=30
+tex_m_height=3.75
+recolor_decor=false
+
+[TrainUnit]
+schema=2
+id=byd_c9
+name_loc=byd_c9_name
+name_en=BYD C9
+tags=bus
+length=12.0
+width=2.5
+max_speed=105
+power=360
+empty_mass=14000
+price=600000
+max_pax=49
+standing_pax=0
+pax_doors_per_side=1
+cost_per_km=2.5
+cost_per_km_per_pax=0.01
+cost_per_day=60
+tex_base=empty.png
+tex_decors=C9.png
+tex_m_width=30
+tex_m_height=3.75
+recolor_decor=false
+
+[TrainUnit]
+schema=2
+id=byd_k7
+name_loc=byd_k7_name
+name_en=BYD K7
+tags=bus
+length=8.49
+width=2.42
+max_speed=69
+power=125
+empty_mass=10500
+price=450000
+max_pax=50
+standing_pax=25
+pax_doors_per_side=3
+cost_per_km=2.3
+cost_per_km_per_pax=0.01
+cost_per_day=40
+tex_base=empty.png
+tex_decors=K7.png
+tex_m_width=30
+tex_m_height=3.75
+recolor_decor=false
+
+[TrainUnit]
+schema=2
+id=byd_k8
+name_loc=byd_k8_name
+name_en=BYD K8
+tags=bus
+length=10.5
+width=2.55
+max_speed=69
+power=180
+empty_mass=14500
+price=550000
+max_pax=70
+standing_pax=37
+pax_doors_per_side=4
+cost_per_km=2.7
+cost_per_km_per_pax=0.01
+cost_per_day=50
+tex_base=empty.png
+tex_decors=K8.png
+tex_m_width=30
+tex_m_height=3.75
+recolor_decor=false
+
+[TrainUnit]
+schema=2
+id=byd_k9
+name_loc=byd_k9_name
+name_en=BYD K9
+tags=bus
+length=12.0
+width=2.55
+max_speed=69
+power=200
+empty_mass=18000
+price=650000
+max_pax=90
+standing_pax=49
+pax_doors_per_side=4
+cost_per_km=3
+cost_per_km_per_pax=0.01
+cost_per_day=60
+tex_base=empty.png
+tex_decors=K9.png
+tex_m_width=30
+tex_m_height=3.75
+recolor_decor=false
+
+
+[TrainMultipleUnit]
+schema=2
+id=byd_c
+name_loc=byd_c_name
+name_en=BYD electric bus pack
+tags=bus
+year_introduced=2015
+countries_built=cn
+default_code=####
+default_name=BYD ####
+composition=byd_c7_comp,BYD C7,byd_c7 1 1 1
+composition=byd_c9_comp,BYD C9,byd_c9 1 1 1
+composition=byd_k7_comp, BYD K7,byd_k7 1 1 1
+composition=byd_k8_comp, BYD K8,byd_k8 1 1 1
+composition=byd_k9_comp, BYD K9,byd_k9 1 1 1

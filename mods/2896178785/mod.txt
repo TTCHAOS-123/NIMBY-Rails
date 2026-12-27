@@ -1,0 +1,78 @@
+[ModMeta]
+schema=1
+name=Tianjin Development Zone Tram Line1 Tram（天津开发区导轨电车1号线列车）
+author=————  [   :-)   ]
+desc=线路简介：天津开发区导轨电车1号线线路长度7.86千米，全线共设14座车站，全部为地面车站；采用胶轮导向电车。
+车辆简介：天津开发区导轨电车1号线使用Translohr STE 3型导轨电车。车辆全长25米，宽2.2米，由三节车厢编组组成，单次最高载客量210人。采用低地板设计，车距离地面高度仅为25厘米。最高时速70公里。
+Line Introduction: The length of Tianjin Development Zone Tram Line 1 is 7.86 km. There are 14 stations, they all are ground stations.
+Train Introduction: Translohr STE 3, 3car. Capacity: 210 people. Maximum speed : 70 km/h(KPH). 
+version=2.3
+
+
+[TrainUnit]
+schema=2
+id=Tianjin_Development_Zone_Tram_Line_1_Tram_head
+name_loc=Tianjin_Development_Zone_Tram_Line_1_Tram_head
+name_en=Tianjin Development Zone Tram Line 1 Tram head
+length=8.500
+width=2.200
+max_speed=100
+power=0
+empty_mass=17000
+price=100000
+max_pax=70
+cost_per_km_per_pax=0.05
+cost_per_day=100
+tex_base=Tianjin Development Zone Tram Line 1 Tram/car_0.png
+tex_top=Tianjin Development Zone Tram Line 1 Tram/head_2.png
+tex_decors=Tianjin Development Zone Tram Line 1 Tram/car_1.png
+tex_m_width=30
+tex_m_height=3.75
+
+[TrainUnit]
+schema=2
+id=Tianjin_Development_Zone_Tram_Line_1_Tram_Mcar
+name_loc=Tianjin_Development_Zone_Tram_Line_1_Tram_Mcar
+name_en=Tianjin Development Zone Tram Line 1 Tram Mcar
+length=7.050
+width=2.200
+max_speed=100
+power=1000
+empty_mass=20000
+price=200000
+max_pax=90
+cost_per_km_per_pax=0.05
+cost_per_day=100
+tex_base=Tianjin Development Zone Tram Line 1 Tram/car_0.png
+tex_top=Tianjin Development Zone Tram Line 1 Tram/car_2.png
+tex_decors=Tianjin Development Zone Tram Line 1 Tram/car_1.png
+tex_m_width=30
+tex_m_height=3.75
+
+[TrainUnit]
+schema=2
+id=Tianjin_Development_Zone_Tram_Line_1_Tram_connect
+name_loc=Tianjin_Development_Zone_Tram_Line_1_Tram_connect
+name_en=Tianjin Development Zone Tram Line 1 Tram connect
+length=1.225
+width=2.200
+max_speed=100
+power=0
+empty_mass=1000
+price=10000
+max_pax=10
+cost_per_km_per_pax=0.05
+cost_per_day=10
+tex_base=Tianjin Development Zone Tram Line 1 Tram/car_0.png
+tex_top=Tianjin Development Zone Tram Line 1 Tram/connect_2.png
+tex_decors=Tianjin Development Zone Tram Line 1 Tram/car_1.png
+tex_m_width=30
+tex_m_height=3.75
+
+
+[TrainMultipleUnit]
+schema=2
+id=Tianjin_Development_Zone_Tram_Line_1_Tram
+name_loc=Tianjin_Development_Zone_Tram_Line_1_Tram
+name_en=Tianjin Development Zone Tram Line 1 Tram
+composition=Tianjin_Development_Zone_Tram_Line_1_Tram_1,Tianjin Development Zone Tram Line 1 Tram,Tianjin_Development_Zone_Tram_Line_1_Tram_head,Tianjin_Development_Zone_Tram_Line_1_Tram_connect,Tianjin_Development_Zone_Tram_Line_1_Tram_Mcar,Tianjin_Development_Zone_Tram_Line_1_Tram_connect,Tianjin_Development_Zone_Tram_Line_1_Tram_head flip

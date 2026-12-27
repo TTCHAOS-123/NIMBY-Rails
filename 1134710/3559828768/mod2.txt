@@ -1,0 +1,15 @@
+[StyleLine]
+or railway = platform
+or highway = platform
+visual_layer_bias = 3
+pass1_color = #00000000
+pass2_color = #0073ffff
+pass2_half_stroke_px_dec=20
+
+
+[StyleLine]
+or highway = busway
+visual_layer_bias = 2
+pass1_color = #00000000
+pass2_color = #990000ff
+pass2_half_stroke_px_dec=15

@@ -1,0 +1,125 @@
+[ModMeta]
+schema=1
+name=CRH2A
+author=MikesonZhang
+desc=CRH2 EMU is a high-speed railway and a high-speed railway (high-speed passenger dedicated line) under construction for the sixth speed increase of China Railway by the Ministry of railways
+version=1.1.0
+
+[TrainUnit]
+schema=1
+id=CRH2A_car18
+name_loc=CRH2A ZE-Tc
+name_en=CRH2A ZE-Tc
+length=25.175
+width=3.38
+max_speed=250
+power=1500
+empty_mass=14000
+price=3380000
+max_pax=55
+cost_per_km_per_pax=0.03
+cost_per_day=288
+tex_base=CRH2A/loco_public0.png
+tex_top=CRH2A/18.png
+tex_decors=CRH2A/loco_public1.png
+tex_m_width=30
+tex_m_height=3.75
+
+[TrainUnit]
+schema=1
+id=CRH2A_car27
+name_loc=CRH2A ZE-M
+name_en=CRH2A ZE-M
+length=25.175
+width=3.38
+max_speed=250
+power=0
+empty_mass=14000
+price=2200000
+max_pax=85
+cost_per_km_per_pax=0.03
+cost_per_day=288
+tex_base=CRH2A/car_public0.png
+tex_top=CRH2A/27.png
+tex_decors=CRH2A/car_public1.png
+tex_m_width=30
+tex_m_height=3.75
+
+[TrainUnit]
+schema=1
+id=CRH2A_car36
+name_loc=CRH2A ZE-Mp
+name_en=CRH2A ZE-Mp
+length=25.175
+width=3.38
+max_speed=250
+power=0
+empty_mass=14000
+price=2200000
+max_pax=100
+cost_per_km_per_pax=0.03
+cost_per_day=288
+tex_base=CRH2A/car_public0.png
+tex_top=CRH2A/36.png
+tex_decors=CRH2A/car_public1.png
+tex_m_width=30
+tex_m_height=3.75
+
+[TrainUnit]
+schema=1
+id=CRH2A_car45
+name_loc=CRH2A ZE-T
+name_en=CRH2A ZE-T
+length=25.175
+width=3.38
+max_speed=250
+power=0
+empty_mass=14000
+price=2200000
+max_pax=100
+cost_per_km_per_pax=0.03
+cost_per_day=288
+tex_base=CRH2A/car_public0.png
+tex_top=CRH2A/45.png
+tex_decors=CRH2A/car_public1.png
+tex_m_width=30
+tex_m_height=3.75
+
+[TrainUnit]
+schema=1
+id=CRH2A_Reconnection
+name_loc=CRH2A ZE-Tc
+name_en=CRH2A ZE-Tc
+length=25.175
+width=3.38
+max_speed=250
+power=0
+empty_mass=14000
+price=2200000
+max_pax=100
+cost_per_km_per_pax=0.03
+cost_per_day=288
+tex_base=CRH2A/car_public0.png
+tex_top=CRH2A/Reconnection.png
+tex_decors=CRH2A/car_public1.png
+tex_m_width=30
+tex_m_height=3.75
+
+[TrainMultipleUnit]
+schema=2
+id=CRH2A_mu
+name_loc=CRH2A_name
+name_en=CRH2A
+tags=high-speed,standard,electric
+introduced=200603
+retired=2035
+countries_built=cn
+countries_operated=cn
+description_loc=CRH2A_mu
+description_en=
+photo=photo_public_domain.png
+default_code=D
+default_name=CRH2A-2006
+composition=CRH2A_loc,CRH2A 八节编组,CRH2A_car18,CRH2A_car27,CRH2A_car36,CRH2A_car45,CRH2A_car45 flip,CRH2A_car36 flip,CRH2A_car27 flip,CRH2A_car18 flip
+composition=CRH2A_loc2,CRH2A 十六节重联,CRH2A_car18,CRH2A_car27,CRH2A_car36,CRH2A_car45,CRH2A_car45 flip,CRH2A_car36 flip,CRH2A_car27 flip,CRH2A_Reconnection flip,CRH2A_Reconnection,CRH2A_car27,CRH2A_car36,CRH2A_car45,CRH2A_car45 flip,CRH2A_car36 flip,CRH2A_car27 flip,CRH2A_car18 flip
+composition=CRH2A_loc3,CRH2A 十六节长编组,CRH2A_car18,CRH2A_car27,CRH2A_car36,CRH2A_car45 10 10 10,CRH2A_car45 flip,CRH2A_car36 flip,CRH2A_car27 flip,CRH2A_car18 flip

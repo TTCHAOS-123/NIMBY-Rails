@@ -1,0 +1,97 @@
+[ModMeta]
+
+schema=1
+
+name=MTR S-train
+
+author=Made by CTX, modified by NemolaLau.
+desc=3 couches version is currently used on South Island Line and no further plans were proposed by 2020. 4 couchs version is only for fun.
+version=1.1.0
+
+
+
+[TrainUnit]
+
+schema=1
+
+id=MTR_S-train_car
+name_loc=MTR_S-train_car
+name_en=MTR S-train car
+
+length=22.4	--21.60+~0.80
+width=3.1
+
+max_speed=80
+
+power=500
+
+empty_mass=42000
+
+price=1600000
+
+max_pax=320
+
+cost_per_km_per_pax=0.04
+
+cost_per_day=50
+
+tex_base=MTR_S-train/car_1.png
+
+tex_top=MTR_S-train/car_1.png
+
+tex_decors=MTR_S-train/car_1.png
+
+tex_m_width=30
+
+tex_m_height=3.75
+
+
+
+[TrainUnit]
+
+schema=1
+
+id=MTR_S-train_head
+
+name_loc=MTR_S-train_head
+
+name_en=MTR S-train head
+
+length=23.43	--23.03+~0.40
+width=3.1
+
+max_speed=80
+
+power=500
+
+empty_mass=42500
+
+price=1600000
+
+max_pax=320
+
+cost_per_km_per_pax=0.04
+
+cost_per_day=50
+tex_base=MTR_S-train/loco_1.png
+
+tex_top=MTR_S-train/loco_1.png
+
+tex_decors=MTR_S-train/loco_1.png
+
+tex_m_width=30
+
+tex_m_height=3.75
+
+[TrainMultipleUnit]
+
+schema=2
+id=MTR_S-train
+
+name_loc=MTR_S-train
+
+name_en=MTR S-train
+tags=metro,commuter,electric
+default_code=S-train###
+default_name=S-train###
+composition=MTR_S-train,MTR S-train,MTR_S-train_head,MTR_S-train_car 1 1 2,MTR_S-train_head flip

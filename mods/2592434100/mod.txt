@@ -1,0 +1,461 @@
+[ModMeta]
+schema=1
+name=China Branches
+author=MoYuan_MBS
+desc=China Branches and Station Tracks, with 80&45 kph
+version=1.0.0
+========================================================
+;45
+
+[TrackKind]
+schema=1
+id=China Branches 45
+name_loc=China_Branches_45_name
+name_en=China Branches 45
+
+;ground 
+[TrackLayer]
+schema=1
+track_kind_id=China Branches 45
+layer=ground
+max_speed=45
+price=50000
+angle_speed_factor=88
+station_price_mul=150
+depot_price_mul=150
+crossing_price=80000
+collides_ways=false
+conflicts_tracks=false
+
+[TrackMode]
+schema=1
+track_kind_id=China Branches 45
+layer=ground
+mode=blueprint
+sleepers=BL/Sleeper1.png
+rails=@stock/common/rails.png
+
+[TrackMode]
+schema=1
+track_kind_id=China Branches 45
+layer=ground
+mode=built
+base=base/160base.png
+sleepers=45/Sleeper_B.png       
+rails=base/Rails.png
+
+[TrackMode]
+schema=1
+track_kind_id=China Branches 45
+layer=ground
+mode=built_branch
+base=base/160base.png
+sleepers=45/Sleeper_B.png
+rails=base/Rails.png
+
+[TrackMode]
+schema=1
+track_kind_id=China Branches 45
+layer=ground
+mode=built_diamond
+base=base/160base.png
+sleepers=45/Sleeper_B.png
+rails=base/Rails.png
+
+;viaduct
+[TrackLayer]
+schema=1
+track_kind_id=China Branches 45
+layer=viaduct
+max_speed=45
+price=120000
+angle_speed_factor=88
+station_price_mul=150
+depot_price_mul=150
+crossing_price=100000
+collides_ways=false
+conflicts_tracks=false
+
+[TrackMode]
+schema=1
+track_kind_id=China Branches 45
+layer=viaduct
+mode=blueprint
+sleepers=BL/Sleeper1.png
+rails=@stock/common/rails.png
+
+[TrackMode]
+schema=1
+track_kind_id=China Branches 45
+layer=viaduct
+mode=built
+base=base/160base.png
+sleepers=45/Sleeper_B.png       
+rails=base/Rails.png
+border=base/border.png
+
+[TrackMode]
+schema=1
+track_kind_id=China Branches 45
+layer=viaduct
+mode=built_branch
+base=base/160base.png
+sleepers=45/Sleeper_B.png
+rails=base/Rails.png
+border=base/border.png
+
+[TrackMode]
+schema=1
+track_kind_id=China Branches 45
+layer=viaduct
+mode=built_diamond
+base=base/160base.png
+sleepers=45/Sleeper_B.png
+rails=base/Rails.png
+border=base/border.png
+
+;tunnel
+[TrackLayer]
+schema=1
+track_kind_id=China Branches 45
+layer=tunnel
+max_speed=45
+price=250000
+angle_speed_factor=88
+station_price_mul=150
+depot_price_mul=150
+crossing_price=120000
+collides_ways=false
+conflicts_tracks=false
+
+[TrackMode]
+schema=1
+track_kind_id=China Branches 45
+layer=tunnel
+mode=blueprint
+sleepers=BL/Sleeper1.png
+rails=@stock/common/rails.png
+
+[TrackMode]
+schema=1
+track_kind_id=China Branches 45
+layer=tunnel
+mode=built
+base=base/160base_T.png
+sleepers=45/Sleeper_BT.png       
+rails=base/Rails.png
+border=base/tunnel.png
+
+[TrackMode]
+schema=1
+track_kind_id=China Branches 45
+layer=tunnel
+mode=built_branch
+base=base/160base_T.png
+sleepers=45/Sleeper_BT.png
+rails=base/Rails.png
+border=base/tunnel.png
+
+[TrackMode]
+schema=1
+track_kind_id=China Branches 45
+layer=tunnel
+mode=built_diamond
+base=base/160base_T.png
+sleepers=45/Sleeper_BT.png
+rails=base/Rails.png
+border=base/tunnel.png
+=================================================================
+;80
+
+[TrackKind]
+schema=1
+id=China Branches 80
+name_loc=China_Branches_80_name
+name_en=China Branches 80
+
+;ground 
+[TrackLayer]
+schema=1
+track_kind_id=China Branches 80
+layer=ground
+max_speed=80
+price=80000
+angle_speed_factor=92
+station_price_mul=150
+depot_price_mul=150
+crossing_price=80000
+collides_ways=false
+conflicts_tracks=false
+
+[TrackMode]
+schema=1
+track_kind_id=China Branches 80
+layer=ground
+mode=blueprint
+sleepers=BL/Sleeper1.png
+rails=@stock/common/rails.png
+
+[TrackMode]
+schema=1
+track_kind_id=China Branches 80
+layer=ground
+mode=built
+base=base/160base.png
+sleepers=80/Sleeper_B.png       
+rails=base/Rails.png
+
+[TrackMode]
+schema=1
+track_kind_id=China Branches 80
+layer=ground
+mode=built_branch
+base=base/160base.png
+sleepers=80/Sleeper_B.png
+rails=base/Rails.png
+
+[TrackMode]
+schema=1
+track_kind_id=China Branches 80
+layer=ground
+mode=built_diamond
+base=base/160base.png
+sleepers=80/Sleeper_B.png
+rails=base/Rails.png
+
+;viaduct
+[TrackLayer]
+schema=1
+track_kind_id=China Branches 80
+layer=viaduct
+max_speed=80
+price=190000
+angle_speed_factor=92
+station_price_mul=150
+depot_price_mul=150
+crossing_price=100000
+collides_ways=false
+conflicts_tracks=false
+
+[TrackMode]
+schema=1
+track_kind_id=China Branches 80
+layer=viaduct
+mode=blueprint
+sleepers=BL/Sleeper1.png
+rails=@stock/common/rails.png
+
+[TrackMode]
+schema=1
+track_kind_id=China Branches 80
+layer=viaduct
+mode=built
+base=base/160base.png
+sleepers=80/Sleeper_B.png       
+rails=base/Rails.png
+border=base/border.png
+
+[TrackMode]
+schema=1
+track_kind_id=China Branches 80
+layer=viaduct
+mode=built_branch
+base=base/160base.png
+sleepers=80/Sleeper_B.png
+rails=base/Rails.png
+border=base/border.png
+
+[TrackMode]
+schema=1
+track_kind_id=China Branches 80
+layer=viaduct
+mode=built_diamond
+base=base/160base.png
+sleepers=80/Sleeper_B.png
+rails=base/Rails.png
+border=base/border.png
+
+;tunnel
+[TrackLayer]
+schema=1
+track_kind_id=China Branches 80
+layer=tunnel
+max_speed=80
+price=280000
+angle_speed_factor=92
+station_price_mul=150
+depot_price_mul=150
+crossing_price=160000
+collides_ways=false
+conflicts_tracks=false
+
+[TrackMode]
+schema=1
+track_kind_id=China Branches 80
+layer=tunnel
+mode=blueprint
+sleepers=BL/Sleeper1.png
+rails=@stock/common/rails.png
+
+[TrackMode]
+schema=1
+track_kind_id=China Branches 80
+layer=tunnel
+mode=built
+base=base/160base_T.png
+sleepers=80/Sleeper_BT.png       
+rails=base/Rails.png
+border=base/tunnel.png
+
+[TrackMode]
+schema=1
+track_kind_id=China Branches 80
+layer=tunnel
+mode=built_branch
+base=base/160base_T.png
+sleepers=80/Sleeper_BT.png
+rails=base/Rails.png
+border=base/tunnel.png
+
+[TrackMode]
+schema=1
+track_kind_id=China Branches 80
+layer=tunnel
+mode=built_diamond
+base=base/160base_T.png
+sleepers=80/Sleeper_BT.png
+rails=base/Rails.png
+border=base/tunnel.png
+===========================================
+
+;wide
+
+[TrackKind]
+schema=1
+id=China Branches wide
+name_loc=China_Branches_wide_name
+name_en=China Branches wide
+
+;ground 
+[TrackLayer]
+schema=1
+track_kind_id=China Branches wide
+layer=ground
+max_speed=45
+price=wide000
+angle_speed_factor=92
+station_price_mul=150
+depot_price_mul=150
+crossing_price=wide000
+collides_ways=true
+conflicts_tracks=true
+
+[TrackMode]
+schema=1
+track_kind_id=China Branches wide
+layer=ground
+mode=blueprint
+sleepers=BL/Sleeper2.png
+rails=@stock/common/rails.png
+
+[TrackMode]
+schema=1
+track_kind_id=China Branches wide
+layer=ground
+mode=built
+base=base/160base.png
+sleepers=wide/Sleeper_B.png       
+rails=base/Rails.png
+
+[TrackMode]
+schema=1
+track_kind_id=China Branches wide
+layer=ground
+mode=built_branch
+base=base/160base.png
+sleepers=wide/Sleeper_B.png
+rails=base/Rails.png
+
+;viaduct
+[TrackLayer]
+schema=1
+track_kind_id=China Branches wide
+layer=viaduct
+max_speed=45
+price=190000
+angle_speed_factor=92
+station_price_mul=150
+depot_price_mul=150
+crossing_price=100000
+collides_ways=true
+conflicts_tracks=true
+
+[TrackMode]
+schema=1
+track_kind_id=China Branches wide
+layer=viaduct
+mode=blueprint
+sleepers=BL/Sleeper2.png
+rails=@stock/common/rails.png
+
+[TrackMode]
+schema=1
+track_kind_id=China Branches wide
+layer=viaduct
+mode=built
+base=base/160base.png
+sleepers=wide/Sleeper_B.png       
+rails=base/Rails.png
+border=base/border.png
+
+[TrackMode]
+schema=1
+track_kind_id=China Branches wide
+layer=viaduct
+mode=built_branch
+base=base/160base.png
+sleepers=wide/Sleeper_B.png
+rails=base/Rails.png
+border=base/border.png
+
+;tunnel
+[TrackLayer]
+schema=1
+track_kind_id=China Branches wide
+layer=tunnel
+max_speed=45
+price=2wide000
+angle_speed_factor=92
+station_price_mul=150
+depot_price_mul=150
+crossing_price=160000
+collides_ways=true
+conflicts_tracks=true
+
+[TrackMode]
+schema=1
+track_kind_id=China Branches wide
+layer=tunnel
+mode=blueprint
+sleepers=BL/Sleeper2.png
+rails=@stock/common/rails.png
+
+[TrackMode]
+schema=1
+track_kind_id=China Branches wide
+layer=tunnel
+mode=built
+base=base/160base_T.png
+sleepers=wide/Sleeper_BT.png       
+rails=base/Rails.png
+border=base/tunnel.png
+
+[TrackMode]
+schema=1
+track_kind_id=China Branches wide
+layer=tunnel
+mode=built_branch
+base=base/160base_T.png
+sleepers=wide/Sleeper_BT.png
+rails=base/Rails.png
+border=base/tunnel.png

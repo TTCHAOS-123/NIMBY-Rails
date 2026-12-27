@@ -1,0 +1,99 @@
+[ModMeta]
+schema=1
+name=Tianjin Rail Transit Line 6 Train（天津轨道交通6号线列车）
+author=————  [   :-)   ]
+desc=线路简介：天津轨道交通6号线一期工程由南孙庄站至渌水道站，全长43.43千米，东北起自东丽区南孙庄站，途经河北区、红桥区、南开区、河西区、西青区，东南止于津南区渌水道站。共设40座车站，其中1座高架站、39座地下站。标志色为粉紫色.
+车辆简介：天津轨道交通6号线列车为B型车，4动2拖6节编组，最高时速为80千米。
+Line Introduction: Tianjin Rail Transit Line 6 Phase I Project is from Nansunzhuang Station to Lushuidao Station Its length is 43.43 km. It starts from Nansunzhuang Station in Dongli District in the northeast, passes through Hebei District, Hongqiao District, Nankai District, Hexi District and Xiqing District, and ends at Lushuidao Station in Jinnan District in the southeast. There are 40 stations, including 1 elevated station and 39 underground stations. The logo color is pink purple.
+Train Introduction: China B-type metro train, 4M2T. Maximum speed : 80 km/h(KPH). 
+version=1.0
+
+
+[TrainUnit]
+schema=2
+id=Tianjin_Rail_Transit_Line_6_Train_Tc
+name_loc=Tianjin_Rail_Transit_Line_6_Train_Tc
+name_en=Tianjin Rail Transit Line 6 Train head
+length=20.320
+width=2.800
+max_speed=100
+power=0
+empty_mass=44000
+price=350000
+max_pax=300
+cost_per_km_per_pax=0.05
+cost_per_day=150
+tex_base=Tianjin Rail Transit Line 6 Train/car_0.png
+tex_top=Tianjin Rail Transit Line 6 Train/Tc_2.png
+tex_decors=Tianjin Rail Transit Line 6 Train/car_1.png
+tex_m_width=30
+tex_m_height=3.75
+
+[TrainUnit]
+schema=2
+id=Tianjin_Rail_Transit_Line_6_Train_Mp
+name_loc=Tianjin_Rail_Transit_Line_6_Train_Mp
+name_en=Tianjin Rail Transit Line 6 Train car
+length=19.520
+width=2.800
+max_speed=100
+power=800
+empty_mass=52000
+price=400000
+max_pax=315
+cost_per_km_per_pax=0.05
+cost_per_day=200
+tex_base=Tianjin Rail Transit Line 6 Train/car_0.png
+tex_top=Tianjin Rail Transit Line 6 Train/Mp_2.png
+tex_decors=Tianjin Rail Transit Line 6 Train/car_1.png
+tex_m_width=30
+tex_m_height=3.75
+
+[TrainUnit]
+schema=2
+id=Tianjin_Rail_Transit_Line_6_Train_M
+name_loc=Tianjin_Rail_Transit_Line_6_Train_M
+name_en=Tianjin Rail Transit Line 6 Train car
+length=19.520
+width=2.800
+max_speed=100
+power=800
+empty_mass=48000
+price=380000
+max_pax=315
+cost_per_km_per_pax=0.05
+cost_per_day=180
+tex_base=Tianjin Rail Transit Line 6 Train/car_0.png
+tex_top=Tianjin Rail Transit Line 6 Train/M_2.png
+tex_decors=Tianjin Rail Transit Line 6 Train/car_1.png
+tex_m_width=30
+tex_m_height=3.75
+
+[TrainUnit]
+schema=2
+id=Tianjin_Rail_Transit_Line_6_Train_T
+name_loc=Tianjin_Rail_Transit_Line_6_Train_T
+name_en=Tianjin Rail Transit Line 6 Train car
+length=19.520
+width=2.800
+max_speed=100
+power=0
+empty_mass=40000
+price=300000
+max_pax=315
+cost_per_km_per_pax=0.05
+cost_per_day=100
+tex_base=Tianjin Rail Transit Line 6 Train/car_0.png
+tex_top=Tianjin Rail Transit Line 6 Train/T_2.png
+tex_decors=Tianjin Rail Transit Line 6 Train/car_1.png
+tex_m_width=30
+tex_m_height=3.75
+
+
+[TrainMultipleUnit]
+schema=2
+id=Tianjin_Rail_Transit_Line_6_Train_mu
+name_loc=Tianjin_Rail_Transit_Line_6_Train_name
+name_en=Tianjin Rail Transit Line 6 Train
+composition=Tianjin_Rail_Transit_Line_6_Train_1,Tianjin Rail Transit Line 6 Train,Tianjin_Rail_Transit_Line_6_Train_Tc,Tianjin_Rail_Transit_Line_6_Train_Mp,Tianjin_Rail_Transit_Line_6_Train_M,Tianjin_Rail_Transit_Line_6_Train_M flip,Tianjin_Rail_Transit_Line_6_Train_Mp flip,Tianjin_Rail_Transit_Line_6_Train_Tc flip
+composition=Tianjin_Rail_Transit_Line_6_Train_2,Tianjin Rail Transit Line 6 Train 7 cars,Tianjin_Rail_Transit_Line_6_Train_Tc,Tianjin_Rail_Transit_Line_6_Train_Mp,Tianjin_Rail_Transit_Line_6_Train_M,Tianjin_Rail_Transit_Line_6_Train_T,Tianjin_Rail_Transit_Line_6_Train_M flip,Tianjin_Rail_Transit_Line_6_Train_Mp flip,Tianjin_Rail_Transit_Line_6_Train_Tc flip

@@ -1,0 +1,384 @@
+[ModMeta]
+schema=1
+name=China High-Speed Ballast Tracks
+author=MoYuan_MBS
+desc=China High-Speed Ballast Tracks with 350&300&250
+version=1.0.0
+====================================
+;350
+
+[TrackKind]
+schema=1
+id=China High-Speed Ballast 350
+name_loc=China_High-Speed_Ballast_350_name
+name_en=China High-Speed Ballast 350
+
+;ground 
+[TrackLayer]
+schema=1
+track_kind_id=China High-Speed Ballast 350
+layer=ground
+max_speed=350
+price=120000
+angle_speed_factor=4.51
+station_price_mul=150
+depot_price_mul=150
+crossing_price=80000
+collides_ways=true
+conflicts_tracks=false
+
+[TrackMode]
+schema=1
+track_kind_id=China High-Speed Ballast 350
+layer=ground
+mode=blueprint
+sleepers=BL/Sleeper1.png
+rails=@stock/common/rails.png
+
+[TrackMode]
+schema=1
+track_kind_id=China High-Speed Ballast 350
+layer=ground
+mode=built
+base=base/160base.png
+sleepers=350/Sleeper_B.png       
+
+[TrackMode]
+schema=1
+track_kind_id=China High-Speed Ballast 350
+layer=ground
+mode=built_branch
+base=base/160base.png
+sleepers=350/Sleeper_B.png
+
+;viaduct
+[TrackLayer]
+schema=1
+track_kind_id=China High-Speed Ballast 350
+layer=viaduct
+max_speed=350
+price=180000
+angle_speed_factor=4.51
+station_price_mul=150
+depot_price_mul=150
+crossing_price=100000
+collides_ways=true
+conflicts_tracks=false
+
+[TrackMode]
+schema=1
+track_kind_id=China High-Speed Ballast 350
+layer=viaduct
+mode=blueprint
+sleepers=BL/Sleeper1.png
+rails=@stock/common/rails.png
+
+[TrackMode]
+schema=1
+track_kind_id=China High-Speed Ballast 350
+layer=viaduct
+mode=built
+base=base/160base.png
+sleepers=350/Sleeper_B.png       
+border=base/border.png
+
+[TrackMode]
+schema=1
+track_kind_id=China High-Speed Ballast 350
+layer=viaduct
+mode=built_branch
+base=base/160base.png
+sleepers=350/Sleeper_B.png
+border=base/border.png
+
+;tunnel
+[TrackLayer]
+schema=1
+track_kind_id=China High-Speed Ballast 350
+layer=tunnel
+max_speed=350
+price=180000
+angle_speed_factor=4.51
+station_price_mul=150
+depot_price_mul=150
+crossing_price=100000
+collides_ways=true
+conflicts_tracks=false
+
+[TrackMode]
+schema=1
+track_kind_id=China High-Speed Ballast 350
+layer=tunnel
+mode=blueprint
+sleepers=BL/Sleeper1.png
+rails=@stock/common/rails.png
+
+[TrackMode]
+schema=1
+track_kind_id=China High-Speed Ballast 350
+layer=tunnel
+mode=built
+base=base/160base_T.png
+sleepers=350/Sleeper_BT.png       
+border=base/tunnel.png
+
+[TrackMode]
+schema=1
+track_kind_id=China High-Speed Ballast 350
+layer=tunnel
+mode=built_branch
+base=base/160base_T.png
+sleepers=350/Sleeper_BT.png
+border=base/tunnel.png
+=============================================
+;310
+
+[TrackKind]
+schema=1
+id=China High-Speed Ballast 310
+name_loc=China_High-Speed_Ballast_310_name
+name_en=China High-Speed Ballast 310
+
+;ground 
+[TrackLayer]
+schema=1
+track_kind_id=China High-Speed Ballast 310
+layer=ground
+max_speed=310
+price=120000
+angle_speed_factor=4.51
+station_price_mul=150
+depot_price_mul=150
+crossing_price=80000
+collides_ways=true
+conflicts_tracks=false
+
+[TrackMode]
+schema=1
+track_kind_id=China High-Speed Ballast 310
+layer=ground
+mode=blueprint
+sleepers=BL/Sleeper1.png
+rails=@stock/common/rails.png
+
+[TrackMode]
+schema=1
+track_kind_id=China High-Speed Ballast 310
+layer=ground
+mode=built
+base=base/160base.png
+sleepers=350/Sleeper_B.png       
+
+[TrackMode]
+schema=1
+track_kind_id=China High-Speed Ballast 310
+layer=ground
+mode=built_branch
+base=base/160base.png
+sleepers=350/Sleeper_B.png
+
+;viaduct
+[TrackLayer]
+schema=1
+track_kind_id=China High-Speed Ballast 310
+layer=viaduct
+max_speed=310
+price=180000
+angle_speed_factor=4.51
+station_price_mul=150
+depot_price_mul=150
+crossing_price=100000
+collides_ways=true
+conflicts_tracks=false
+
+[TrackMode]
+schema=1
+track_kind_id=China High-Speed Ballast 310
+layer=viaduct
+mode=blueprint
+sleepers=BL/Sleeper1.png
+rails=@stock/common/rails.png
+
+[TrackMode]
+schema=1
+track_kind_id=China High-Speed Ballast 310
+layer=viaduct
+mode=built
+base=base/160base.png
+sleepers=350/Sleeper_B.png       
+border=base/border.png
+
+[TrackMode]
+schema=1
+track_kind_id=China High-Speed Ballast 310
+layer=viaduct
+mode=built_branch
+base=base/160base.png
+sleepers=350/Sleeper_B.png
+border=base/border.png
+
+;tunnel
+[TrackLayer]
+schema=1
+track_kind_id=China High-Speed Ballast 310
+layer=tunnel
+max_speed=310
+price=180000
+angle_speed_factor=4.51
+station_price_mul=150
+depot_price_mul=150
+crossing_price=100000
+collides_ways=true
+conflicts_tracks=false
+
+[TrackMode]
+schema=1
+track_kind_id=China High-Speed Ballast 310
+layer=tunnel
+mode=blueprint
+sleepers=BL/Sleeper1.png
+rails=@stock/common/rails.png
+
+[TrackMode]
+schema=1
+track_kind_id=China High-Speed Ballast 310
+layer=tunnel
+mode=built
+base=base/160base_T.png
+sleepers=350/Sleeper_BT.png       
+border=base/tunnel.png
+
+[TrackMode]
+schema=1
+track_kind_id=China High-Speed Ballast 310
+layer=tunnel
+mode=built_branch
+base=base/160base_T.png
+sleepers=350/Sleeper_BT.png
+border=base/tunnel.png
+=============================================
+;250
+
+[TrackKind]
+schema=1
+id=China High-Speed Ballast 250
+name_loc=China_High-Speed_Ballast_250_name
+name_en=China High-Speed Ballast 250
+
+;ground 
+[TrackLayer]
+schema=1
+track_kind_id=China High-Speed Ballast 250
+layer=ground
+max_speed=250
+price=120000
+angle_speed_factor=4.51
+station_price_mul=150
+depot_price_mul=150
+crossing_price=80000
+collides_ways=true
+conflicts_tracks=false
+
+[TrackMode]
+schema=1
+track_kind_id=China High-Speed Ballast 250
+layer=ground
+mode=blueprint
+sleepers=BL/Sleeper1.png
+rails=@stock/common/rails.png
+
+[TrackMode]
+schema=1
+track_kind_id=China High-Speed Ballast 250
+layer=ground
+mode=built
+base=base/160base.png
+sleepers=350/Sleeper_B.png       
+
+[TrackMode]
+schema=1
+track_kind_id=China High-Speed Ballast 250
+layer=ground
+mode=built_branch
+base=base/160base.png
+sleepers=350/Sleeper_B.png
+
+;viaduct
+[TrackLayer]
+schema=1
+track_kind_id=China High-Speed Ballast 250
+layer=viaduct
+max_speed=250
+price=180000
+angle_speed_factor=4.51
+station_price_mul=150
+depot_price_mul=150
+crossing_price=100000
+collides_ways=true
+conflicts_tracks=false
+
+[TrackMode]
+schema=1
+track_kind_id=China High-Speed Ballast 250
+layer=viaduct
+mode=blueprint
+sleepers=BL/Sleeper1.png
+rails=@stock/common/rails.png
+
+[TrackMode]
+schema=1
+track_kind_id=China High-Speed Ballast 250
+layer=viaduct
+mode=built
+base=base/160base.png
+sleepers=350/Sleeper_B.png       
+border=base/border.png
+
+[TrackMode]
+schema=1
+track_kind_id=China High-Speed Ballast 250
+layer=viaduct
+mode=built_branch
+base=base/160base.png
+sleepers=350/Sleeper_B.png
+border=base/border.png
+
+;tunnel
+[TrackLayer]
+schema=1
+track_kind_id=China High-Speed Ballast 250
+layer=tunnel
+max_speed=250
+price=180000
+angle_speed_factor=4.51
+station_price_mul=150
+depot_price_mul=150
+crossing_price=100000
+collides_ways=true
+conflicts_tracks=false
+
+[TrackMode]
+schema=1
+track_kind_id=China High-Speed Ballast 250
+layer=tunnel
+mode=blueprint
+sleepers=BL/Sleeper1.png
+rails=@stock/common/rails.png
+
+[TrackMode]
+schema=1
+track_kind_id=China High-Speed Ballast 250
+layer=tunnel
+mode=built
+base=base/160base_T.png
+sleepers=350/Sleeper_BT.png       
+border=base/tunnel.png
+
+[TrackMode]
+schema=1
+track_kind_id=China High-Speed Ballast 250
+layer=tunnel
+mode=built_branch
+base=base/160base_T.png
+sleepers=350/Sleeper_BT.png
+border=base/tunnel.png

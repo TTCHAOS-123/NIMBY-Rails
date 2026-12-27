@@ -1,0 +1,908 @@
+[ModMeta]
+schema=1
+name=China Ballasted Railway 
+author=MikesonZhang
+desc=China's ballasted railway has a speed of 80 120 160 200 km / h
+version=1.0.4
+
+; ---------------
+
+[TrackKind]
+schema=1
+id=China_Ballasted 80
+name_loc=China_Ballasted_80_name
+name_en=China Ballasted 80km/h
+tags=standard
+
+[TrackLayer]
+schema=1
+track_kind_id=China_Ballasted 80
+layer=ground
+max_speed=80
+price=230000
+station_price_mul=3
+depot_price_mul=2
+crossing_price=62000
+
+[TrackMode]
+schema=1
+track_kind_id=China_Ballasted 80
+layer=ground
+mode=built
+base=textures/China_Ballasted 80Base.png
+sleepers=textures/China_Ballasted 80Sleepers.png
+rails=textures/China_Ballasted 80Rails.png
+
+[TrackLayer]
+schema=1
+track_kind_id=China_Ballasted 80
+layer=ground
+max_speed=80
+price=230000
+station_price_mul=3
+depot_price_mul=2
+crossing_price=62000
+
+[TrackMode]
+schema=1
+track_kind_id=China_Ballasted 80
+layer=ground
+mode=built_diamond
+base=textures/China_Ballasted 80Base.png
+sleepers=textures/China_Ballasted 80Sleepers.png
+rails=textures/China_Ballasted 80Rails.png
+
+[TrackLayer]
+schema=1
+track_kind_id=China_Ballasted 80
+layer=ground
+max_speed=80
+price=230000
+station_price_mul=3
+depot_price_mul=2
+crossing_price=62000
+
+[TrackMode]
+schema=1
+track_kind_id=China_Ballasted 80
+layer=ground
+mode=built_branch
+base=textures/China_Ballasted 80Base.png
+sleepers=textures/China_Ballasted 80Sleepers.png
+rails=textures/China_Ballasted 80Rails.png
+
+[TrackLayer]
+schema=1
+track_kind_id=China_Ballasted 80
+layer=viaduct
+max_speed=80
+price=250000
+station_price_mul=4
+depot_price_mul=3
+crossing_price=72000
+
+[TrackMode]
+schema=1
+track_kind_id=China_Ballasted 80
+layer=viaduct
+mode=built_branch
+border=textures/Border.png
+base=textures/China_Brigde.png
+sleepers=textures/China_Ballasted 80Sleepers.png
+rails=textures/China_Ballasted 80Rails.png
+
+[TrackLayer]
+schema=1
+track_kind_id=China_Ballasted 80
+layer=viaduct
+max_speed=80
+price=250000
+station_price_mul=4
+depot_price_mul=3
+crossing_price=72000
+
+[TrackMode]
+schema=1
+track_kind_id=China_Ballasted 80
+layer=viaduct
+mode=built_diamond
+border=textures/Border.png
+base=textures/China_Brigde.png
+sleepers=textures/China_Ballasted 80Sleepers.png
+rails=textures/China_Ballasted 80Rails.png
+
+
+[TrackLayer]
+schema=1
+track_kind_id=China_Ballasted 80
+layer=viaduct
+max_speed=80
+price=250000
+station_price_mul=4
+depot_price_mul=3
+crossing_price=72000
+
+[TrackMode]
+schema=1
+track_kind_id=China_Ballasted 80
+layer=viaduct
+mode=built
+border=textures/Border.png
+base=textures/China_Brigde.png
+sleepers=textures/China_Ballasted 80Sleepers.png
+rails=textures/China_Ballasted 80Rails.png
+
+
+[TrackLayer]
+schema=1
+track_kind_id=China_Ballasted 80
+layer=tunnel
+max_speed=80
+price=270000
+station_price_mul=4
+depot_price_mul=3
+crossing_price=72000
+
+[TrackMode]
+schema=1
+track_kind_id=China_Ballasted 80
+layer=tunnel
+mode=built
+sleepers=textures/China_Ballasted 80Sleepers.png
+rails=textures/China_Ballasted 80Rails.png
+
+[TrackLayer]
+schema=1
+track_kind_id=China_Ballasted 80
+layer=tunnel
+max_speed=80
+price=270000
+station_price_mul=4
+depot_price_mul=3
+crossing_price=72000
+
+[TrackMode]
+schema=1
+track_kind_id=China_Ballasted 80
+layer=tunnel
+mode=built_branch
+sleepers=textures/China_Ballasted 80Sleepers.png
+rails=textures/China_Ballasted 80Rails.png
+
+[TrackLayer]
+schema=1
+track_kind_id=China_Ballasted 80
+layer=tunnel
+max_speed=80
+price=270000
+station_price_mul=4
+depot_price_mul=3
+crossing_price=72000
+
+[TrackMode]
+schema=1
+track_kind_id=China_Ballasted 80
+layer=tunnel
+mode=built_diamond
+sleepers=textures/China_Ballasted 80Sleepers.png
+rails=textures/China_Ballasted 80Rails.png
+
+; ---------------
+
+[TrackKind]
+schema=1
+id=China_Ballasted 120
+name_loc=China_Ballasted_120_name
+name_en=China Ballasted 120km/h
+tags=standard
+
+[TrackLayer]
+schema=1
+track_kind_id=China_Ballasted 120
+layer=ground
+max_speed=120
+price=300000
+station_price_mul=3
+depot_price_mul=2
+crossing_price=72000
+
+[TrackMode]
+schema=1
+track_kind_id=China_Ballasted 120
+layer=ground
+mode=built
+base=textures/China_Ballasted 120Base.png
+sleepers=textures/China_Ballasted 120Sleepers.png
+rails=textures/China_Ballasted 120Rails.png
+
+[TrackLayer]
+schema=1
+track_kind_id=China_Ballasted 120
+layer=ground
+max_speed=120
+price=300000
+station_price_mul=3
+depot_price_mul=2
+crossing_price=72000
+
+[TrackMode]
+schema=1
+track_kind_id=China_Ballasted 120
+layer=ground
+mode=built_branch
+base=textures/China_Ballasted 120Base.png
+sleepers=textures/China_Ballasted 120Sleepers.png
+rails=textures/China_Ballasted 120Rails.png
+
+[TrackLayer]
+schema=1
+track_kind_id=China_Ballasted 120
+layer=ground
+max_speed=120
+price=300000
+station_price_mul=3
+depot_price_mul=2
+crossing_price=72000
+
+[TrackMode]
+schema=1
+track_kind_id=China_Ballasted 120
+layer=ground
+mode=built_diamond
+base=textures/China_Ballasted 120Base.png
+sleepers=textures/China_Ballasted 120Sleepers.png
+rails=textures/China_Ballasted 120Rails.png
+
+[TrackLayer]
+schema=1
+track_kind_id=China_Ballasted 120
+layer=viaduct
+max_speed=120
+price=350000
+station_price_mul=4
+depot_price_mul=3
+crossing_price=72000
+
+[TrackMode]
+schema=1
+track_kind_id=China_Ballasted 120
+layer=viaduct
+mode=built
+border=textures/Border.png
+base=textures/China_Brigde.png
+sleepers=textures/China_Ballasted 120Sleepers.png
+rails=textures/China_Ballasted 120Rails.png
+
+[TrackLayer]
+schema=1
+track_kind_id=China_Ballasted 120
+layer=viaduct
+max_speed=120
+price=350000
+station_price_mul=4
+depot_price_mul=3
+crossing_price=72000
+
+[TrackMode]
+schema=1
+track_kind_id=China_Ballasted 120
+layer=viaduct
+mode=built_branch
+border=textures/Border.png
+base=textures/China_Brigde.png
+sleepers=textures/China_Ballasted 120Sleepers.png
+rails=textures/China_Ballasted 120Rails.png
+
+[TrackLayer]
+schema=1
+track_kind_id=China_Ballasted 120
+layer=viaduct
+max_speed=120
+price=350000
+station_price_mul=4
+depot_price_mul=3
+crossing_price=72000
+
+[TrackMode]
+schema=1
+track_kind_id=China_Ballasted 120
+layer=viaduct
+mode=built_diamond
+border=textures/Border.png
+base=textures/China_Brigde.png
+sleepers=textures/China_Ballasted 120Sleepers.png
+rails=textures/China_Ballasted 120Rails.png
+
+[TrackLayer]
+schema=1
+track_kind_id=China_Ballasted 120
+layer=tunnel
+max_speed=120
+price=370000
+station_price_mul=4
+depot_price_mul=3
+crossing_price=78000
+
+[TrackMode]
+schema=1
+track_kind_id=China_Ballasted 120
+layer=tunnel
+mode=built
+sleepers=textures/China_Ballasted 120Sleepers.png
+rails=textures/China_Ballasted 120Rails.png
+
+[TrackLayer]
+schema=1
+track_kind_id=China_Ballasted 120
+layer=tunnel
+max_speed=120
+price=370000
+station_price_mul=4
+depot_price_mul=3
+crossing_price=78000
+
+[TrackMode]
+schema=1
+track_kind_id=China_Ballasted 120
+layer=tunnel
+mode=built_branch
+sleepers=textures/China_Ballasted 120Sleepers.png
+rails=textures/China_Ballasted 120Rails.png
+
+[TrackLayer]
+schema=1
+track_kind_id=China_Ballasted 120
+layer=tunnel
+max_speed=120
+price=370000
+station_price_mul=4
+depot_price_mul=3
+crossing_price=78000
+
+[TrackMode]
+schema=1
+track_kind_id=China_Ballasted 120
+layer=tunnel
+mode=built_diamond
+sleepers=textures/China_Ballasted 120Sleepers.png
+rails=textures/China_Ballasted 120Rails.png
+
+; ----------
+
+[TrackKind]
+schema=1
+id=China_Ballasted 160
+name_loc=China_Ballasted_160_name
+name_en=China Ballasted 160km/h
+tags=standard
+
+[TrackLayer]
+schema=1
+track_kind_id=China_Ballasted 160
+layer=ground
+max_speed=160
+price=480000
+station_price_mul=4
+depot_price_mul=3
+crossing_price=92000
+
+[TrackMode]
+schema=1
+track_kind_id=China_Ballasted 160
+layer=ground
+mode=built
+base=textures/China_Ballasted 160Base.png
+sleepers=textures/China_Ballasted 160Sleepers.png
+rails=textures/China_Ballasted 160Rails.png
+
+[TrackLayer]
+schema=1
+track_kind_id=China_Ballasted 160
+layer=ground
+max_speed=160
+price=480000
+station_price_mul=4
+depot_price_mul=3
+crossing_price=92000
+
+[TrackMode]
+schema=1
+track_kind_id=China_Ballasted 160
+layer=ground
+mode=built_branch
+base=textures/China_Ballasted 160Base.png
+sleepers=textures/China_Ballasted 160Sleepers.png
+rails=textures/China_Ballasted 160Rails.png
+
+[TrackLayer]
+schema=1
+track_kind_id=China_Ballasted 160
+layer=ground
+max_speed=160
+price=480000
+station_price_mul=4
+depot_price_mul=3
+crossing_price=92000
+
+[TrackMode]
+schema=1
+track_kind_id=China_Ballasted 160
+layer=ground
+mode=built_diamond
+base=textures/China_Ballasted 160Base.png
+sleepers=textures/China_Ballasted 160Sleepers.png
+rails=textures/China_Ballasted 160Rails.png
+
+[TrackLayer]
+schema=1
+track_kind_id=China_Ballasted 160
+layer=viaduct
+max_speed=160
+price=580000
+station_price_mul=5
+depot_price_mul=4
+crossing_price=112000
+
+[TrackMode]
+schema=1
+track_kind_id=China_Ballasted 160
+layer=viaduct
+mode=built
+border=textures/Border.png
+base=textures/China_Brigde.png
+sleepers=textures/China_Ballasted 160Sleepers.png
+rails=textures/China_Ballasted 160RailsBrigde.png
+
+[TrackLayer]
+schema=1
+track_kind_id=China_Ballasted 160
+layer=viaduct
+max_speed=160
+price=580000
+station_price_mul=5
+depot_price_mul=4
+crossing_price=112000
+
+[TrackMode]
+schema=1
+track_kind_id=China_Ballasted 160
+layer=viaduct
+mode=built_branch
+border=textures/Border.png
+base=textures/China_Brigde.png
+sleepers=textures/China_Ballasted 160Sleepers.png
+rails=textures/China_Ballasted 160RailsBrigde.png
+
+[TrackLayer]
+schema=1
+track_kind_id=China_Ballasted 160
+layer=viaduct
+max_speed=160
+price=580000
+station_price_mul=5
+depot_price_mul=4
+crossing_price=112000
+
+[TrackMode]
+schema=1
+track_kind_id=China_Ballasted 160
+layer=viaduct
+mode=built_diamond
+border=textures/Border.png
+base=textures/China_Brigde.png
+sleepers=textures/China_Ballasted 160Sleepers.png
+rails=textures/China_Ballasted 160RailsBrigde.png
+
+[TrackLayer]
+schema=1
+track_kind_id=China_Ballasted 160
+layer=tunnel
+max_speed=160
+price=620000
+station_price_mul=5
+depot_price_mul=4
+crossing_price=122000
+
+[TrackMode]
+schema=1
+track_kind_id=China_Ballasted 160
+layer=tunnel
+mode=built
+sleepers=textures/China_Ballasted 160Sleepers.png
+rails=textures/China_Ballasted 160Rails.png
+
+[TrackLayer]
+schema=1
+track_kind_id=China_Ballasted 160
+layer=tunnel
+max_speed=160
+price=620000
+station_price_mul=5
+depot_price_mul=4
+crossing_price=122000
+
+[TrackMode]
+schema=1
+track_kind_id=China_Ballasted 160
+layer=tunnel
+mode=built_branch
+sleepers=textures/China_Ballasted 160Sleepers.png
+rails=textures/China_Ballasted 160Rails.png
+
+[TrackLayer]
+schema=1
+track_kind_id=China_Ballasted 160
+layer=tunnel
+max_speed=160
+price=620000
+station_price_mul=5
+depot_price_mul=4
+crossing_price=122000
+
+[TrackMode]
+schema=1
+track_kind_id=China_Ballasted 160
+layer=tunnel
+mode=built_diamond
+sleepers=textures/China_Ballasted 160Sleepers.png
+rails=textures/China_Ballasted 160Rails.png
+
+; ----------
+
+[TrackKind]
+schema=1
+id=China_Ballasted 200
+name_loc=China_Ballasted_200_name
+name_en=China Ballasted 200km/h
+tags=standard
+
+[TrackLayer]
+schema=1
+track_kind_id=China_Ballasted 200
+layer=ground
+max_speed=200
+price=80000
+station_price_mul=5
+depot_price_mul=3
+crossing_price=92000
+
+[TrackMode]
+schema=1
+track_kind_id=China_Ballasted 200
+layer=ground
+mode=built
+base=textures/China_Ballasted 160Base.png
+sleepers=textures/China_Ballasted 160Sleepers.png
+rails=textures/China_Ballasted 160Rails.png
+
+[TrackLayer]
+schema=1
+track_kind_id=China_Ballasted 200
+layer=ground
+max_speed=200
+price=80000
+station_price_mul=5
+depot_price_mul=3
+crossing_price=92000
+
+[TrackMode]
+schema=1
+track_kind_id=China_Ballasted 200
+layer=ground
+mode=built_branch
+base=textures/China_Ballasted 160Base.png
+sleepers=textures/China_Ballasted 160Sleepers.png
+rails=textures/China_Ballasted 160Rails.png
+
+[TrackLayer]
+schema=1
+track_kind_id=China_Ballasted 200
+layer=ground
+max_speed=200
+price=80000
+station_price_mul=5
+depot_price_mul=3
+crossing_price=92000
+
+[TrackMode]
+schema=1
+track_kind_id=China_Ballasted 200
+layer=ground
+mode=built_diamond
+base=textures/China_Ballasted 160Base.png
+sleepers=textures/China_Ballasted 160Sleepers.png
+rails=textures/China_Ballasted 160Rails.png
+
+[TrackLayer]
+schema=1
+track_kind_id=China_Ballasted 200
+layer=viaduct
+max_speed=200
+price=700000
+station_price_mul=6
+depot_price_mul=5
+crossing_price=142000
+
+[TrackMode]
+schema=1
+track_kind_id=China_Ballasted 200
+layer=viaduct
+mode=built
+border=textures/Border.png
+base=textures/China_Brigde.png
+sleepers=textures/China_Ballasted 160Sleepers.png
+rails=textures/China_Ballasted 160RailsBrigde.png
+
+[TrackLayer]
+schema=1
+track_kind_id=China_Ballasted 200
+layer=viaduct
+max_speed=200
+price=700000
+station_price_mul=6
+depot_price_mul=5
+crossing_price=142000
+
+[TrackMode]
+schema=1
+track_kind_id=China_Ballasted 200
+layer=viaduct
+mode=built_branch
+border=textures/Border.png
+base=textures/China_Brigde.png
+sleepers=textures/China_Ballasted 160Sleepers.png
+rails=textures/China_Ballasted 160RailsBrigde.png
+
+[TrackLayer]
+schema=1
+track_kind_id=China_Ballasted 200
+layer=viaduct
+max_speed=200
+price=700000
+station_price_mul=6
+depot_price_mul=5
+crossing_price=142000
+
+[TrackMode]
+schema=1
+track_kind_id=China_Ballasted 200
+layer=viaduct
+mode=built_diamond
+border=textures/Border.png
+base=textures/China_Brigde.png
+sleepers=textures/China_Ballasted 160Sleepers.png
+rails=textures/China_Ballasted 160RailsBrigde.png
+
+[TrackLayer]
+schema=1
+track_kind_id=China_Ballasted 200
+layer=tunnel
+max_speed=200
+price=740000
+station_price_mul=6
+depot_price_mul=5
+crossing_price=152000
+
+[TrackMode]
+schema=1
+track_kind_id=China_Ballasted 200
+layer=tunnel
+mode=built
+sleepers=textures/China_Ballasted 160Sleepers.png
+rails=textures/China_Ballasted 160Rails.png
+
+[TrackLayer]
+schema=1
+track_kind_id=China_Ballasted 200
+layer=tunnel
+max_speed=200
+price=740000
+station_price_mul=6
+depot_price_mul=5
+crossing_price=152000
+
+[TrackMode]
+schema=1
+track_kind_id=China_Ballasted 200
+layer=tunnel
+mode=built_branch
+sleepers=textures/China_Ballasted 160Sleepers.png
+rails=textures/China_Ballasted 160Rails.png
+
+[TrackLayer]
+schema=1
+track_kind_id=China_Ballasted 200
+layer=tunnel
+max_speed=200
+price=740000
+station_price_mul=6
+depot_price_mul=5
+crossing_price=152000
+
+[TrackMode]
+schema=1
+track_kind_id=China_Ballasted 200
+layer=tunnel
+mode=built_diamond
+sleepers=textures/China_Ballasted 160Sleepers.png
+rails=textures/China_Ballasted 160Rails.png
+
+; ----------
+
+[TrackKind]
+schema=1
+id=China_Ballasted 250
+name_loc=China_Ballasted_250_name
+name_en=China Ballasted 250km/h
+tags=standard
+
+[TrackLayer]
+schema=1
+track_kind_id=China_Ballasted 250
+layer=ground
+max_speed=250
+price=120000
+station_price_mul=5
+depot_price_mul=3
+crossing_price=112000
+
+[TrackMode]
+schema=1
+track_kind_id=China_Ballasted 250
+layer=ground
+mode=built
+base=textures/China_Ballasted 160Base.png
+sleepers=textures/China_Ballasted 160Sleepers.png
+rails=textures/China_Ballasted 160Rails.png
+
+[TrackLayer]
+schema=1
+track_kind_id=China_Ballasted 250
+layer=ground
+max_speed=250
+price=120000
+station_price_mul=5
+depot_price_mul=3
+crossing_price=112000
+
+[TrackMode]
+schema=1
+track_kind_id=China_Ballasted 250
+layer=ground
+mode=built_branch
+base=textures/China_Ballasted 160Base.png
+sleepers=textures/China_Ballasted 160Sleepers.png
+rails=textures/China_Ballasted 160Rails.png
+
+[TrackLayer]
+schema=1
+track_kind_id=China_Ballasted 250
+layer=ground
+max_speed=250
+price=120000
+station_price_mul=5
+depot_price_mul=3
+crossing_price=112000
+
+[TrackMode]
+schema=1
+track_kind_id=China_Ballasted 250
+layer=ground
+mode=built_diamond
+base=textures/China_Ballasted 160Base.png
+sleepers=textures/China_Ballasted 160Sleepers.png
+rails=textures/China_Ballasted 160Rails.png
+
+[TrackLayer]
+schema=1
+track_kind_id=China_Ballasted 250
+layer=viaduct
+max_speed=250
+price=900000
+station_price_mul=6
+depot_price_mul=5
+crossing_price=152000
+
+[TrackMode]
+schema=1
+track_kind_id=China_Ballasted 250
+layer=viaduct
+mode=built
+border=textures/Border.png
+base=textures/China_Brigde.png
+sleepers=textures/China_Ballasted 160Sleepers.png
+rails=textures/China_Ballasted 160RailsBrigde.png
+
+[TrackLayer]
+schema=1
+track_kind_id=China_Ballasted 250
+layer=viaduct
+max_speed=250
+price=900000
+station_price_mul=6
+depot_price_mul=5
+crossing_price=152000
+
+[TrackMode]
+schema=1
+track_kind_id=China_Ballasted 250
+layer=viaduct
+mode=built_branch
+border=textures/Border.png
+base=textures/China_Brigde.png
+sleepers=textures/China_Ballasted 160Sleepers.png
+rails=textures/China_Ballasted 160RailsBrigde.png
+
+[TrackLayer]
+schema=1
+track_kind_id=China_Ballasted 250
+layer=viaduct
+max_speed=250
+price=900000
+station_price_mul=6
+depot_price_mul=5
+crossing_price=152000
+
+[TrackMode]
+schema=1
+track_kind_id=China_Ballasted 250
+layer=viaduct
+mode=built_diamond
+border=textures/Border.png
+base=textures/China_Brigde.png
+sleepers=textures/China_Ballasted 160Sleepers.png
+rails=textures/China_Ballasted 160RailsBrigde.png
+
+[TrackLayer]
+schema=1
+track_kind_id=China_Ballasted 250
+layer=tunnel
+max_speed=250
+price=1040000
+station_price_mul=6
+depot_price_mul=5
+crossing_price=172000
+
+[TrackMode]
+schema=1
+track_kind_id=China_Ballasted 250
+layer=tunnel
+mode=built
+sleepers=textures/China_Ballasted 160Sleepers.png
+rails=textures/China_Ballasted 160Rails.png
+
+[TrackLayer]
+schema=1
+track_kind_id=China_Ballasted 250
+layer=tunnel
+max_speed=250
+price=1040000
+station_price_mul=6
+depot_price_mul=5
+crossing_price=172000
+
+[TrackMode]
+schema=1
+track_kind_id=China_Ballasted 250
+layer=tunnel
+mode=built_branch
+sleepers=textures/China_Ballasted 160Sleepers.png
+rails=textures/China_Ballasted 160Rails.png
+
+[TrackLayer]
+schema=1
+track_kind_id=China_Ballasted 250
+layer=tunnel
+max_speed=250
+price=1040000
+station_price_mul=6
+depot_price_mul=5
+crossing_price=172000
+
+[TrackMode]
+schema=1
+track_kind_id=China_Ballasted 250
+layer=tunnel
+mode=built_diamond
+sleepers=textures/China_Ballasted 160Sleepers.png
+rails=textures/China_Ballasted 160Rails.png

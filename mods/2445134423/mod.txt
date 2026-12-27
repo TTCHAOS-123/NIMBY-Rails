@@ -3,7 +3,7 @@ schema=1
 name=China Metro
 author=Misaka
 desc=China Metro Train
-version=1.10.163
+version=1.12.082
 
 ======城軌動車組組成=======
 
@@ -21,7 +21,8 @@ composition=QKZ5(L型/北京首都機場線),QKZ5型(L型/北京首都機場線)
 composition=GM-L1(L型/廣州4號線),GM-L1(L型/廣州4號線),GM-L1_Mc,GM-L1 1 2 8,GM-L1_Mc flip
 composition=GM-L6(L型/廣州6號線),GM-L6(L型/廣州6號線),GM-L6_Mc,GM-L6 1 2 8,GM-L6_Mc flip
 composition=GM-D1(D型/廣州18號線),(D型/廣州18號線),CJ6-8Tc,CJ6-8M 2 6 6,CJ6-8Tc flip
-
+composition=06C01(C型/上海6號線),06C01(C型/上海6號線),06C01_Tc,06C01_M 1 2 8,06C01_T 0 0 4,06C01_Tc flip
+composition=05C02(C型/上海5號線),05C02(C型/上海5號線),05C02_Tc,05C02_M 1 4 8,05C02_T 0 0 4,05C02_Tc flip
 
 [TrainMultipleUnit]
 schema=2
@@ -49,6 +50,8 @@ composition=標準A型車(100/A型),標準A型車(100/A型),TrainA_Tc,TrainA(100
 composition=標準A型車(120/A型),標準A型車(120/A型),TrainA_Tc,TrainA(120) 1 4 8,TrainA_T 0 0 4,TrainA_Tc flip
 composition=標準A型車(140/A型),標準A型車(140/A型),TrainA_Tc,TrainA(140) 2 4 8,TrainA_T 0 0 4,TrainA_Tc flip
 composition=標準A型車(160/A型),標準A型車(160/A型),TrainA_Tc,TrainA(160) 2 4 8,TrainA_T 0 0 4,TrainA_Tc flip
+
+
 
 
 ======北京=======
@@ -2546,6 +2549,150 @@ tex_decors=CJ6-8D/C_1_0.png
 tex_m_width=30
 tex_m_height=3.75
 
+max_acceleration=3.0
+max_regular_braking=3.6
+max_emergency_braking=4.3
+
+
+====================C型車============
+[TrainUnit]
+schema=1
+id=06C01_M
+name_loc=06C01_M
+name_en=06C01_M
+length=19.44
+width=2.6
+max_speed=80
+power=720
+empty_mass=29000
+price=100000
+max_pax=295
+cost_per_km_per_pax=0
+cost_per_day=0
+tex_base=bjsubway/DKZ47/car_0.png
+tex_top=bjsubway/DKZ47/car_2.png
+tex_decors=bjsubway/DKZ47/car_1_0.png
+tex_m_width=30
+tex_m_height=3.75
+max_acceleration=3.0
+max_regular_braking=3.6
+max_emergency_braking=4.3
+
+
+[TrainUnit]
+schema=1
+id=06C01_T
+name_loc=06C01_T
+name_en=06C01_T
+length=19.44
+width=2.6
+max_speed=80
+power=0
+empty_mass=26000
+price=100000
+max_pax=295
+cost_per_km_per_pax=0
+cost_per_day=0
+tex_base=bjsubway/DKZ47/car_0.png
+tex_top=bjsubway/DKZ47/car_2.png
+tex_decors=bjsubway/DKZ47/car_1_0.png
+tex_m_width=30
+tex_m_height=3.75
+max_acceleration=3.0
+max_regular_braking=3.6
+max_emergency_braking=4.3
+
+
+[TrainUnit]
+schema=1
+id=06C01_Tc
+name_loc=06C01_Tc
+name_en=06C01_Tc
+length=19.49
+width=2.6
+max_speed=80
+power=0
+empty_mass=28000
+price=1000000
+max_pax=290
+cost_per_km_per_pax=0
+cost_per_day=0
+tex_base=bjsubway/DKZ47/loco_0.png
+tex_top=bjsubway/DKZ47/loco_2.png
+tex_decors=bjsubway/DKZ47/loco_1_0.png
+tex_m_width=30
+tex_m_height=3.75
+max_acceleration=3.0
+max_regular_braking=3.6
+max_emergency_braking=4.3
+
+
+[TrainUnit]
+schema=1
+id=05C02_M
+name_loc=05C02_M
+name_en=05C02_M
+length=19.44
+width=2.6
+max_speed=100
+power=800
+empty_mass=29000
+price=100000
+max_pax=295
+cost_per_km_per_pax=0
+cost_per_day=0
+tex_base=bjsubway/DKZ47/car_0.png
+tex_top=bjsubway/DKZ47/car_2.png
+tex_decors=bjsubway/DKZ47/car_1_0.png
+tex_m_width=30
+tex_m_height=3.75
+max_acceleration=3.0
+max_regular_braking=3.6
+max_emergency_braking=4.3
+
+[TrainUnit]
+schema=1
+id=05C02_T
+name_loc=05C02_T
+name_en=05C02_T
+length=19.44
+width=2.6
+max_speed=100
+power=0
+empty_mass=26000
+price=100000
+max_pax=295
+cost_per_km_per_pax=0
+cost_per_day=0
+tex_base=bjsubway/DKZ47/car_0.png
+tex_top=bjsubway/DKZ47/car_2.png
+tex_decors=bjsubway/DKZ47/car_1_0.png
+tex_m_width=30
+tex_m_height=3.75
+max_acceleration=3.0
+max_regular_braking=3.6
+max_emergency_braking=4.3
+
+
+[TrainUnit]
+schema=1
+id=05C02_Tc
+name_loc=05C02_Tc
+name_en=05C02_Tc
+length=19.49
+width=2.6
+max_speed=100
+power=0
+empty_mass=28000
+price=1000000
+max_pax=290
+cost_per_km_per_pax=0
+cost_per_day=0
+tex_base=bjsubway/DKZ47/loco_0.png
+tex_top=bjsubway/DKZ47/loco_2.png
+tex_decors=bjsubway/DKZ47/loco_1_0.png
+tex_m_width=30
+tex_m_height=3.75
 max_acceleration=3.0
 max_regular_braking=3.6
 max_emergency_braking=4.3

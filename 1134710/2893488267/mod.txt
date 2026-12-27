@@ -1,0 +1,61 @@
+[ModMeta]
+schema=1
+name=Tianjin Rail Transit Line 9 Train（天津轨道交通9号线列车）
+author=————  [   :-)   ]
+desc=线路简介：天津轨道交通9号线线路全长52.25千米，全线共设21座车站，其中5座地下车站、16座高架车站、1座地面车站。线路西起于河东区天津站，东至滨海新区东海路站，串接河东区、东丽区、滨海新区3个行政区。其标志色为深蓝色。
+车辆简介：天津轨道交通9号线列车为4节编组3门B型列车，最大载客800人，最高时速为100千米，具有ATO。
+Line Introduction: The total length of Tianjin Rail Transit Line 9 is 52.25km, with 21 stations, including 5 underground stations, 16 elevated stations and 1 ground station. The line starts from Tianjin Station in Hedong District in the west and ends at Donghai Road Station in Binhai New Area in the east, connecting Hedong District, Dongli District and Binhai New Area. Its logo color is dark blue.
+Train Introduction: China B-type metro train, 4car, 3doors/car. Capacity: 800 people. Maximum speed : 100 km/h(KPH). ATO.
+version=1.4
+
+[TrainUnit]
+schema=1
+id=Tianjin Rail Transit Line 9 Train_head
+name_loc=Tianjin Rail Transit Line 9 Train_name
+name_en=Tianjin Rail Transit Line 9 Train
+length=21.00
+width=2.80
+max_speed=120
+power=800
+empty_mass=39400
+price=400000
+max_pax=194
+cost_per_km_per_pax=0.05
+cost_per_day=200
+tex_base=Tianjin Rail Transit Line 9 Train/car_0.png
+tex_top=Tianjin Rail Transit Line 9 Train/head_2.png
+tex_decors=Tianjin Rail Transit Line 9 Train/car_1.png
+tex_m_width=30
+tex_m_height=3.75
+
+[TrainUnit]
+schema=1
+id=Tianjin Rail Transit Line 9 Train_car
+name_loc=Tianjin Rail Transit Line 9 Train_name
+name_en=Tianjin Rail Transit Line 9 Train
+length=21.00
+width=2.80
+max_speed=120
+power=0
+empty_mass=33400
+price=300000
+max_pax=222
+cost_per_km_per_pax=0.05
+cost_per_day=100
+tex_base=Tianjin Rail Transit Line 9 Train/car_0.png
+tex_top=Tianjin Rail Transit Line 9 Train/car_2.png
+tex_decors=Tianjin Rail Transit Line 9 Train/car_1.png
+tex_m_width=30
+tex_m_height=3.75
+
+[TrainMultipleUnit]
+schema=1
+id=Tianjin Rail Transit Line 9 Train_mu
+name_loc=Tianjin Rail Transit Line 9 Train_name
+name_en=Tianjin Rail Transit Line 9 Train
+head_id=Tianjin Rail Transit Line 9 Train_head
+car_id=Tianjin Rail Transit Line 9 Train_car
+tail_id=Tianjin Rail Transit Line 9 Train_head
+tail_flip=true
+min_cars=2
+max_cars=4

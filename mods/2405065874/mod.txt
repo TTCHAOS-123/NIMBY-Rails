@@ -1,0 +1,13 @@
+[ModMeta]
+schema=1
+name=Simplified Chinese
+author=Unknownkfa
+version=1.1.37
+
+[Language]
+code_iso_639_2=chi
+name=Simplified Chinese
+
+[LanguageDict]
+code_iso_639_2=chi
+po=chinese_simp.po

@@ -1,0 +1,20 @@
+[ModMeta]
+schema=1
+name=Flat Color Base (Obsolete)
+author=NemolaLau
+desc=There is a built-in alternative provided in-game now. As a result this mod has become obsolete. Please replace all buildings from this mod with the built-in one and disable & unsubscribe this mod as soon as possible.
+version=1.0.5
+
+[BuildingKind]
+schema=1
+id=nla_flat_color_base
+name_loc=nla_flat_color_base_name
+name_en=Flat color(Disable it now)
+tags=base
+default_draw_layer=base
+recolor=true
+rule_x=stretch
+rule_y=stretch
+pixel_m=40
+price_m2=150
+tex=textures/flat_color.png

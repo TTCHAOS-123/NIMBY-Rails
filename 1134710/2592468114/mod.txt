@@ -1,0 +1,402 @@
+[ModMeta]
+schema=1
+name=China Ballast Tracks
+author=MoYuan_MBS
+desc=China  Ballast Tracks with 160&120&80
+version=1.0.0
+====================================
+;160
+
+[TrackKind]
+schema=1
+id=China Ballast 160
+name_loc=China_Ballast_160_name
+name_en=China Ballast 160
+
+;ground 
+[TrackLayer]
+schema=1
+track_kind_id=China Ballast 160
+layer=ground
+max_speed=160
+price=120000
+angle_speed_factor=3.99
+station_price_mul=150
+depot_price_mul=150
+crossing_price=80000
+collides_ways=false
+conflicts_tracks=false
+
+[TrackMode]
+schema=1
+track_kind_id=China Ballast 160
+layer=ground
+mode=blueprint
+sleepers=BL/Sleeper1.png
+rails=@stock/common/rails.png
+
+[TrackMode]
+schema=1
+track_kind_id=China Ballast 160
+layer=ground
+mode=built
+base=base/160base.png
+sleepers=160/Sleeper_B.png   
+rails=base/Rails.png    
+
+[TrackMode]
+schema=1
+track_kind_id=China Ballast 160
+layer=ground
+mode=built_branch
+base=base/160base.png
+sleepers=160/Sleeper_B.png
+rails=base/Rails.png
+
+;viaduct
+[TrackLayer]
+schema=1
+track_kind_id=China Ballast 160
+layer=viaduct
+max_speed=160
+price=180000
+angle_speed_factor=3.99
+station_price_mul=150
+depot_price_mul=150
+crossing_price=100000
+collides_ways=false
+conflicts_tracks=false
+
+[TrackMode]
+schema=1
+track_kind_id=China Ballast 160
+layer=viaduct
+mode=blueprint
+sleepers=BL/Sleeper1.png
+rails=@stock/common/rails.png
+
+[TrackMode]
+schema=1
+track_kind_id=China Ballast 160
+layer=viaduct
+mode=built
+base=base/160base.png
+sleepers=160/Sleeper_B.png       
+border=base/border.png
+rails=base/Rails.png
+
+[TrackMode]
+schema=1
+track_kind_id=China Ballast 160
+layer=viaduct
+mode=built_branch
+base=base/160base.png
+sleepers=160/Sleeper_B.png
+border=base/border.png
+rails=base/Rails.png
+
+;tunnel
+[TrackLayer]
+schema=1
+track_kind_id=China Ballast 160
+layer=tunnel
+max_speed=160
+price=180000
+angle_speed_factor=3.99
+station_price_mul=150
+depot_price_mul=150
+crossing_price=100000
+collides_ways=true
+conflicts_tracks=false
+
+[TrackMode]
+schema=1
+track_kind_id=China Ballast 160
+layer=tunnel
+mode=blueprint
+sleepers=BL/Sleeper1.png
+rails=@stock/common/rails.png
+
+[TrackMode]
+schema=1
+track_kind_id=China Ballast 160
+layer=tunnel
+mode=built
+base=base/160base_T.png
+sleepers=160/Sleeper_BT.png       
+border=base/tunnel.png
+rails=base/Rails.png
+
+[TrackMode]
+schema=1
+track_kind_id=China Ballast 160
+layer=tunnel
+mode=built_branch
+base=base/160base_T.png
+sleepers=160/Sleeper_BT.png
+border=base/tunnel.png
+rails=base/Rails.png
+=============================================
+;120
+
+[TrackKind]
+schema=1
+id=China Ballast 120
+name_loc=China_Ballast_120_name
+name_en=China Ballast 120
+
+;ground 
+[TrackLayer]
+schema=1
+track_kind_id=China Ballast 120
+layer=ground
+max_speed=120
+price=120000
+angle_speed_factor=3.99
+station_price_mul=150
+depot_price_mul=150
+crossing_price=80000
+collides_ways=false
+conflicts_tracks=false
+
+[TrackMode]
+schema=1
+track_kind_id=China Ballast 120
+layer=ground
+mode=blueprint
+sleepers=BL/Sleeper1.png
+rails=@stock/common/rails.png
+
+[TrackMode]
+schema=1
+track_kind_id=China Ballast 120
+layer=ground
+mode=built
+base=base/160base.png
+sleepers=160/Sleeper_B.png   
+rails=base/Rails.png    
+
+[TrackMode]
+schema=1
+track_kind_id=China Ballast 120
+layer=ground
+mode=built_branch
+base=base/160base.png
+sleepers=160/Sleeper_B.png
+rails=base/Rails.png
+
+;viaduct
+[TrackLayer]
+schema=1
+track_kind_id=China Ballast 120
+layer=viaduct
+max_speed=120
+price=180000
+angle_speed_factor=3.99
+station_price_mul=150
+depot_price_mul=150
+crossing_price=100000
+collides_ways=false
+conflicts_tracks=false
+
+[TrackMode]
+schema=1
+track_kind_id=China Ballast 120
+layer=viaduct
+mode=blueprint
+sleepers=BL/Sleeper1.png
+rails=@stock/common/rails.png
+
+[TrackMode]
+schema=1
+track_kind_id=China Ballast 120
+layer=viaduct
+mode=built
+base=base/160base.png
+sleepers=160/Sleeper_B.png       
+border=base/border.png
+rails=base/Rails.png
+
+[TrackMode]
+schema=1
+track_kind_id=China Ballast 120
+layer=viaduct
+mode=built_branch
+base=base/160base.png
+sleepers=160/Sleeper_B.png
+border=base/border.png
+rails=base/Rails.png
+
+;tunnel
+[TrackLayer]
+schema=1
+track_kind_id=China Ballast 120
+layer=tunnel
+max_speed=120
+price=180000
+angle_speed_factor=3.99
+station_price_mul=150
+depot_price_mul=150
+crossing_price=100000
+collides_ways=true
+conflicts_tracks=false
+
+[TrackMode]
+schema=1
+track_kind_id=China Ballast 120
+layer=tunnel
+mode=blueprint
+sleepers=BL/Sleeper1.png
+rails=@stock/common/rails.png
+
+[TrackMode]
+schema=1
+track_kind_id=China Ballast 120
+layer=tunnel
+mode=built
+base=base/120base_T.png
+sleepers=120/Sleeper_BT.png       
+border=base/tunnel.png
+rails=base/Rails.png
+
+[TrackMode]
+schema=1
+track_kind_id=China Ballast 120
+layer=tunnel
+mode=built_branch
+base=base/120base_T.png
+sleepers=120/Sleeper_BT.png
+border=base/tunnel.png
+rails=base/Rails.png
+====================================
+;80
+
+[TrackKind]
+schema=1
+id=China Ballast 80
+name_loc=China_Ballast_80_name
+name_en=China Ballast 80
+
+;ground 
+[TrackLayer]
+schema=1
+track_kind_id=China Ballast 80
+layer=ground
+max_speed=80
+price=120000
+angle_speed_factor=3.58
+station_price_mul=150
+depot_price_mul=150
+crossing_price=80000
+collides_ways=false
+conflicts_tracks=false
+
+[TrackMode]
+schema=1
+track_kind_id=China Ballast 80
+layer=ground
+mode=blueprint
+sleepers=BL/Sleeper1.png
+rails=@stock/common/rails.png
+
+[TrackMode]
+schema=1
+track_kind_id=China Ballast 80
+layer=ground
+mode=built
+base=base/80base.png
+sleepers=80/Sleeper_B.png   
+rails=base/Rails.png    
+
+[TrackMode]
+schema=1
+track_kind_id=China Ballast 80
+layer=ground
+mode=built_branch
+base=base/80base.png
+sleepers=80/Sleeper_B.png
+rails=base/Rails.png
+
+;viaduct
+[TrackLayer]
+schema=1
+track_kind_id=China Ballast 80
+layer=viaduct
+max_speed=80
+price=180000
+angle_speed_factor=3.7
+station_price_mul=150
+depot_price_mul=150
+crossing_price=100000
+collides_ways=false
+conflicts_tracks=false
+
+[TrackMode]
+schema=1
+track_kind_id=China Ballast 80
+layer=viaduct
+mode=blueprint
+sleepers=BL/Sleeper1.png
+rails=@stock/common/rails.png
+
+[TrackMode]
+schema=1
+track_kind_id=China Ballast 80
+layer=viaduct
+mode=built
+base=base/80base.png
+sleepers=80/Sleeper_B.png       
+border=base/border.png
+rails=base/Rails.png
+
+[TrackMode]
+schema=1
+track_kind_id=China Ballast 80
+layer=viaduct
+mode=built_branch
+base=base/80base.png
+sleepers=80/Sleeper_B.png
+border=base/border.png
+rails=base/Rails.png
+
+;tunnel
+[TrackLayer]
+schema=1
+track_kind_id=China Ballast 80
+layer=tunnel
+max_speed=80
+price=180000
+angle_speed_factor=3.7
+station_price_mul=150
+depot_price_mul=150
+crossing_price=100000
+collides_ways=true
+conflicts_tracks=false
+
+[TrackMode]
+schema=1
+track_kind_id=China Ballast 80
+layer=tunnel
+mode=blueprint
+sleepers=BL/Sleeper1.png
+rails=@stock/common/rails.png
+
+[TrackMode]
+schema=1
+track_kind_id=China Ballast 80
+layer=tunnel
+mode=built
+base=base/80base_T.png
+sleepers=80/Sleeper_BT.png       
+border=base/tunnel.png
+rails=base/Rails.png
+
+[TrackMode]
+schema=1
+track_kind_id=China Ballast 80
+layer=tunnel
+mode=built_branch
+base=base/80base_T.png
+sleepers=80/Sleeper_BT.png
+border=base/tunnel.png
+rails=base/Rails.png

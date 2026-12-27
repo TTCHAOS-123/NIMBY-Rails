@@ -1,0 +1,10 @@
+[TrainMultipleUnit]
+schema=2
+id=JC(市域C型動車組)
+name_loc=JC(市域C型動車組)
+name_en=JC(市域C型動車組)
+tags=intercity,electric
+default_code=JC-####
+default_name=JC
+composition=JC(上海機場聯絡線),JC(上海機場聯絡線),JC-Tc,JC-M,JC-T,JC-M,JC-M,JC-T,JC-M,JC-Tc flip
+composition=CCD2031(上海機場聯絡線),JC(上海機場聯絡線),CCD2031-Mc,CCD2031-M 0 2 6,CCD2031-Mc flip

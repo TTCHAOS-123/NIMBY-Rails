@@ -1,0 +1,159 @@
+[ModMeta]
+schema=1
+name=High Speed Testing Tracks 
+author=MoYuan_MBS
+desc=Tracks for high speed testing trains
+version=1.0.0
+
+=============================================
+;CRTSII
+
+[TrackKind]
+schema=1
+id=CRTS II_slab_test
+name_loc=CRTS II_slab_test_name
+name_en=CRTS II_slab_test
+
+;ground 
+[TrackLayer]
+schema=1
+track_kind_id=CRTS II_slab_test
+layer=ground
+max_speed=510
+price=5000
+angle_speed_factor=4.8
+station_price_mul=5
+depot_price_mul=5
+crossing_price=9000000
+collides_ways=false
+conflicts_tracks=false
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS II_slab_test
+layer=ground
+mode=blueprint
+sleepers=CRTSII/CRTS2_bl.png
+rails=@stock/common/rails.png
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS II_slab_test
+layer=ground
+mode=built
+base=base/cement_base.png
+sleepers=CRTSII/CRTS2.png
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS II_slab_test
+layer=ground
+mode=built_branch
+base=base/cement_base.png
+sleepers=CRTSII/CRTS2_B.png
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS II_slab_test
+layer=ground
+mode=built_diamond
+base=base/cement_base.png
+sleepers=CRTSII/CRTS2_B.png
+
+;viaduct 
+[TrackLayer]
+schema=1
+track_kind_id=CRTS II_slab_test
+layer=viaduct
+max_speed=510
+price=9000000
+angle_speed_factor=4.8
+station_price_mul=5000
+depot_price_mul=5000
+crossing_price=5000
+collides_ways=false
+conflicts_tracks=false
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS II_slab_test
+layer=viaduct
+mode=blueprint
+sleepers=CRTSII/CRTS2_bl.png
+rails=@stock/common/rails.png
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS II_slab_test
+layer=viaduct
+mode=built
+base=base/cement_base.png
+sleepers=CRTSII/CRTS2.png
+border=base/border.png
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS II_slab_test
+layer=viaduct
+mode=built_branch
+base=base/cement_base.png
+sleepers=CRTSII/CRTS2_B.png
+border=base/border.png
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS II_slab_test
+layer=viaduct
+mode=built_diamond
+base=base/cement_base.png
+sleepers=CRTSII/CRTS2_B.png
+border=base/border.png
+
+;tunnel 
+[TrackLayer]
+schema=1
+track_kind_id=CRTS II_slab_test
+layer=tunnel
+max_speed=510
+price=9000000
+angle_speed_factor=4.8
+station_price_mul=5000
+depot_price_mul=5000
+crossing_price=5000
+collides_ways=false
+conflicts_tracks=false
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS II_slab_test
+layer=tunnel
+mode=blueprint
+sleepers=CRTSII/CRTS2_bl.png
+rails=@stock/common/rails.png
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS II_slab_test
+layer=tunnel
+mode=built
+base=base/cement_T.png
+sleepers=CRTSII/CRTS2_T.png
+border=base/tunnel.png
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS II_slab_test
+layer=tunnel
+mode=built_branch
+base=base/cement_T.png
+sleepers=CRTSII/CRTS2_BT.png
+border=base/tunnel.png
+
+[TrackMode]
+schema=1
+track_kind_id=CRTS II_slab_test
+layer=tunnel
+mode=built_diamond
+base=base/cement_T.png
+sleepers=CRTSII/CRTS2_BT.png
+border=base/tunnel.png

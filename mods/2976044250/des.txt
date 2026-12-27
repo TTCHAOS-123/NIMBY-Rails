@@ -1,0 +1,17 @@
+The Adtranz-CAF EMU is an Electric Multiple Unit (EMU) train that operates on the MTR rapid transit railway system in Hong Kong on the Airport Express. They are built jointly by Adtranz (acquired by Bombardier Transportation in 2001) and Construcciones y Auxiliar de Ferrocarriles (CAF)[3] and manufactured in Spain in 1996-7.
+
+港鐵機場鐵路Adtranz-CAF列車是港鐵公司（前稱地鐵公司）為其機場快綫而購入的列車。該列車由西班牙的CAF，以及德國與瑞士的Adtranz（2001年由加拿大龐巴迪公司收購，現為阿爾斯通旗下）製造
+
+Max Speed: 140 km/h (design) / 135 km/h (service)
+Max Pax: 446
+Empty Mass: 330,400 kg
+Total Power: 6360 kW
+
+Icon photo by N509FZ on Wikimedia commons
+https://commons.wikimedia.org/wiki/File:E109_passing_Sunny_Bay_Station_(20181008164606).jpg
+
+Train texture upscaled from texture created by 起跑线ctx
+https://steamcommunity.com/sharedfiles/filedetails/?id=2387263831
+
+Pantograph texture from Camper
+https://steamcommunity.com/sharedfiles/filedetails/?id=2804840630

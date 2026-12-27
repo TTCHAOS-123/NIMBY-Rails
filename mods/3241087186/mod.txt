@@ -1,0 +1,11 @@
+[ModMeta]
+schema=1
+name=Airport POIs
+author=Hannibal
+desc=Airport POIs
+version=1.0.0
+
+[POILayer]
+id = hannibal_airport_pois1
+name = Airport POIs
+tsv = airports.tsv

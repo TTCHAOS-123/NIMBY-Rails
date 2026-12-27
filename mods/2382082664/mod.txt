@@ -1,0 +1,56 @@
+[ModMeta]
+schema=1
+name=Transrapid SMT
+author=SyutungDedign
+
+[TrainUnit]
+schema=1
+id=Transrapid SMT_head
+name_loc=Transrapid SMT_name
+name_en=Transrapid SMT
+length=26.125
+width=3.3
+max_speed=431
+power=4500
+empty_mass=55875
+price=3000000
+max_pax=50
+cost_per_km_per_pax=0.05
+cost_per_day=400
+tex_base=Transrapid SMT/loco_0.png
+tex_top=Transrapid SMT/loco_1_0.png
+tex_decors=Transrapid SMT/loco_1_0.png
+tex_m_width=26
+tex_m_height=3.3
+
+[TrainUnit]
+schema=1
+id=Transrapid SMT_car
+name_loc=Transrapid SMT_name
+name_en=Transrapid SMT
+length=26.125
+width=3.3
+max_speed=431
+power=4500
+empty_mass=55875
+price=2300000
+max_pax=80
+cost_per_km_per_pax=0.05
+cost_per_day=400
+tex_base=Transrapid SMT/car_0.png
+tex_top=Transrapid SMT/car_2.png
+tex_decors=Transrapid SMT/car_1_0.png
+tex_m_width=26
+tex_m_height=3.3
+
+[TrainMultipleUnit]
+schema=1
+id=Transrapid SMT
+name_loc=Transrapid SMT_name
+name_en=Transrapid SMT
+head_id=Transrapid SMT_head
+car_id=Transrapid SMT_car
+tail_id=Transrapid SMT_head
+tail_flip=true
+min_cars=0
+max_cars=4

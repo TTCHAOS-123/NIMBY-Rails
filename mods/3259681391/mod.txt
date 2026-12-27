@@ -1,0 +1,66 @@
+[ModMeta]
+schema=1
+name=Office POIs of Hong Kong
+author=ddpi
+desc=Office POIs of Hong Kong
+version=1.0.0
+
+[DemandCurve]
+id = cbd_demand_ddpi
+name = CBD Demand
+tsv = cbd_demand.tsv
+
+[POILayer]
+id = hong_kong_pov_1
+name = 中西區 Central and Western District
+tsv = central_and_western.tsv
+
+[POILayer]
+id = hong_kong_pov_2
+name = 灣仔區 Wan Chai District
+tsv = wan_chai.tsv
+
+[POILayer]
+id = hong_kong_pov_3
+name = 東區 Eastern District
+tsv = eastern.tsv
+
+[POILayer]
+id = hong_kong_pov_4
+name = 觀塘區 Kwun Tong District
+tsv = kwun_tong.tsv
+
+[POILayer]
+id = hong_kong_pov_5
+name = 油尖旺區 Yau Tsim Wong District
+tsv = yau_tsim_wong.tsv
+
+[POILayer]
+id = hong_kong_pov_6
+name = 深水埗區 Sham Shui Po District
+tsv = sham_shui_po.tsv
+
+[POILayer]
+id = hong_kong_pov_7
+name = 新界西 New Territories W.
+tsv = western_nt.tsv
+
+[POILayer]
+id = hong_kong_pov_8
+name = 新界東 New Territories E.
+tsv = eastern_nt.tsv
+
+[POILayer]
+id = hong_kong_pov_9
+name = 九龍城區 Kowloon City District
+tsv = kowloon_city.tsv
+
+[POILayer]
+id = hong_kong_pov_10
+name = 黃大仙區 Wong Tai Sin District
+tsv = wong_tai_sin.tsv
+
+[POILayer]
+id = hong_kong_pov_11
+name = 南區 Southern District
+tsv = southern.tsv

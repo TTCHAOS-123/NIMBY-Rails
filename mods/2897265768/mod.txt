@@ -1,0 +1,78 @@
+[ModMeta]
+schema=1
+name=Tianjin Rail Transit Line 3 Train（天津轨道交通3号线列车）
+author=————  [   :-)   ]
+desc=线路简介：天津轨道交通3号线线路全长33.7千米，北起小淀站，南至天津南站，途径北辰、河北、河东、和平、河西、南开、西青7个行政区。全线共设26座车站，其中地下站18座、高架站7座、地面站1座。其标志色为蓝色。
+车辆简介：天津轨道交通3号线列车为不锈钢材质B型车，3动3拖6节编组，最高时速为80千米。
+Line Introduction: Tianjin Rail Transit Line 3 is 33.7 kilometers long, with 26 stations. The line starts from Xiaodian in the north, ends at Tianjin South Station in the east. It connects six district (Beichen, Hebei, Hedong, Heping, Hexi, Nankai and Xiqing) . Its logo color is blue.
+Train Introduction: China B-type metro train, 3M3T. Maximum speed : 80 km/h(KPH). 
+version=2.1
+
+
+[TrainUnit]
+schema=2
+id=Tianjin_Rail_Transit_Line_3_Train_Tc
+name_loc=Tianjin_Rail_Transit_Line_3_Train_Tc
+name_en=Tianjin Rail Transit Line 3 Train Tc head
+length=20.00
+width=2.80
+max_speed=100
+power=0
+empty_mass=31000
+price=350000
+max_pax=300
+cost_per_km_per_pax=0.05
+cost_per_day=150
+tex_base=Tianjin Rail Transit Line 3 Train/car_0.png
+tex_top=Tianjin Rail Transit Line 3 Train/Tc_2.png
+tex_decors=Tianjin Rail Transit Line 3 Train/car_1.png
+tex_m_width=30
+tex_m_height=3.75
+
+[TrainUnit]
+schema=2
+id=Tianjin_Rail_Transit_Line_3_Train_M
+name_loc=Tianjin_Rail_Transit_Line_3_Train_M
+name_en=Tianjin Rail Transit Line 3 Train Mcar
+length=19.00
+width=2.80
+max_speed=100
+power=1000
+empty_mass=34000
+price=400000
+max_pax=323
+cost_per_km_per_pax=0.05
+cost_per_day=200
+tex_base=Tianjin Rail Transit Line 3 Train/car_0.png
+tex_top=Tianjin Rail Transit Line 3 Train/M_2.png
+tex_decors=Tianjin Rail Transit Line 3 Train/car_1_0.png
+tex_m_width=30
+tex_m_height=3.75
+
+[TrainUnit]
+schema=2
+id=Tianjin_Rail_Transit_Line_3_Train_T
+name_loc=Tianjin_Rail_Transit_Line_3_Train_T
+name_en=Tianjin Rail Transit Line 3 Train Tcar
+length=19.00
+width=2.80
+max_speed=100
+power=0
+empty_mass=29000
+price=300000
+max_pax=323
+cost_per_km_per_pax=0.05
+cost_per_day=100
+tex_base=Tianjin Rail Transit Line 3 Train/car_0.png
+tex_top=Tianjin Rail Transit Line 3 Train/T_2.png
+tex_decors=Tianjin Rail Transit Line 3 Train/car_1_0.png
+tex_m_width=30
+tex_m_height=3.75
+
+
+[TrainMultipleUnit]
+schema=2
+id=Tianjin_Rail_Transit_Line_3_Train_mu
+name_loc=Tianjin_Rail_Transit_Line_3_Train_name
+name_en=Tianjin Rail Transit Line 3 Train
+composition=Tianjin_Rail_Transit_Line_3_Train_1,Tianjin Rail Transit Line 3 Train,Tianjin_Rail_Transit_Line_3_Train_Tc,Tianjin_Rail_Transit_Line_3_Train_M,Tianjin_Rail_Transit_Line_3_Train_M,Tianjin_Rail_Transit_Line_3_Train_T,Tianjin_Rail_Transit_Line_3_Train_M,Tianjin_Rail_Transit_Line_3_Train_Tc flip

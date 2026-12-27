@@ -1,0 +1,14 @@
+[ModMeta]
+schema = 1
+name = OpenTransportMap platforms
+author = L8Purple
+desc = Shows platforms in the colour of the transport layer in OSM
+version = 1.0.0
+
+[StyleLine]
+or railway = platform 
+or railway = platform_edge
+visual_layer_bias = 5
+pass1_color = #00000000
+pass2_color = #640046ff
+pass2_half_stroke_px_dec=5

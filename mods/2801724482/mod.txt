@@ -1,0 +1,163 @@
+[ModMeta]
+schema=1
+name=Platform Gates & Screen Doors
+author=NemolaLau
+desc=Modified from “More E&M Equipments” that made by SteyrCamper.
+version=1.0.0
+
+; ------------------------------------------------------------
+; Platform Screen Door 
+
+[BuildingKind]
+schema=1
+id=more_e_psd_psp
+name_loc=more_e_psd_psp_name
+name_en=Plat. Screen Door Panel
+tags=decoration,furniture,technical,floor
+default_draw_layer=floor
+recolor=false
+partial_repeat_x=false
+pixel_m=51.2
+price_m2=300
+tex=textures/Platform_Screen_Panel.png
+
+[BuildingKind]
+schema=1
+id=more_e_psd_psd
+name_loc=more_e_psd_psd_name
+name_en=Plat. Screen Door
+tags=decoration,furniture,technical,floor
+default_draw_layer=floor
+recolor=false
+rule_x=stretch
+pixel_m=51.2
+price_m2=300
+tex=textures/Platform_Door.png
+
+[BuildingKind]
+schema=1
+id=more_e_psd_jpn_20m_4d
+name_loc=more_e_psd_jpn_20m_4d_name
+name_en=Plat. Door JPN 20m 4 Door
+tags=decoration,furniture,technical,floor
+default_draw_layer=floor
+recolor=false
+pixel_m=25.6
+price_m2=300
+tex=textures/Platform_Screen_Door.png
+
+[BuildingKind]
+schema=1
+id=more_e_psd_chi_metro_a
+name_loc=more_e_psd_chi_metro_a_name
+name_en=Plat. Door CHI M-A
+tags=decoration,furniture,technical,floor
+default_draw_layer=floor
+recolor=false
+pixel_m=28.07
+price_m2=300
+tex=textures/Platform_Screen_Door.png
+
+[BuildingKind]
+schema=1
+id=more_e_psd_chi_metro_b
+name_loc=more_e_psd_chi_metro_b_name
+name_en=Plat. Door CHI M-B
+tags=decoration,furniture,technical,floor
+default_draw_layer=floor
+recolor=false
+pixel_m=26.23
+price_m2=300
+tex=textures/Platform_Screen_Door.png
+
+
+[BuildingKind]
+schema=1
+id=more_e_psd_chi_metro_d_g
+name_loc=more_e_psd_chi_metro_d_g_name
+name_en=Plat. Door CHI M-D
+tags=decoration,furniture,technical,floor
+default_draw_layer=floor
+recolor=false
+pixel_m=22.46
+price_m2=300
+tex=textures/Platform_Screen_Door.png
+
+
+
+; ------------------------------------------------------------
+; Platform Gate
+
+[BuildingKind]
+schema=1
+id=more_e_psg_pgb
+name_loc=more_e_psg_pgb_name
+name_en=Plat. Gate Barrier
+tags=decoration,furniture,technical,floor
+default_draw_layer=floor
+recolor=false
+partial_repeat_x=false
+pixel_m=51.2
+price_m2=300
+tex=textures/Platform_Gate_Barrier.png
+
+[BuildingKind]
+schema=1
+id=more_e_psg_psg
+name_loc=more_e_psg_psg_name
+name_en=Plat. Gate
+tags=decoration,furniture,technical,floor
+default_draw_layer=floor
+recolor=false
+rule_x=stretch
+pixel_m=51.2
+price_m2=300
+tex=textures/Platform_Gate.png
+
+[BuildingKind]
+schema=1
+id=more_e_psg_jpn_20m_4d
+name_loc=more_e_psg_jpn_20m_4d_name
+name_en=Plat. Gate JPN 20m 4 Door
+tags=decoration,furniture,technical,floor
+default_draw_layer=floor
+recolor=false
+pixel_m=25.6
+price_m2=300
+tex=textures/Platform_Screen_Gate.png
+
+[BuildingKind]
+schema=1
+id=more_e_psg_chi_metro_a
+name_loc=more_e_psg_chi_metro_a_name
+name_en=Plat. Gate CHI M-A
+tags=decoration,furniture,technical,floor
+default_draw_layer=floor
+recolor=false
+pixel_m=28.07
+price_m2=300
+tex=textures/Platform_Screen_Gate.png
+
+[BuildingKind]
+schema=1
+id=more_e_psg_chi_metro_b
+name_loc=more_e_psg_chi_metro_b_name
+name_en=Plat. Gate CHI M-B
+tags=decoration,furniture,technical,floor
+default_draw_layer=floor
+recolor=false
+pixel_m=26.23
+price_m2=300
+tex=textures/Platform_Screen_Gate.png
+
+[BuildingKind]
+schema=1
+id=more_e_psg_chi_metro_d_g
+name_loc=more_e_psg_chi_metro_d_g_name
+name_en=Plat. Gate CHI M-D
+tags=decoration,furniture,technical,floor
+default_draw_layer=floor
+recolor=false
+pixel_m=22.46
+price_m2=300
+tex=textures/Platform_Screen_Gate.png

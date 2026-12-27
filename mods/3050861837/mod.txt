@@ -1,0 +1,9 @@
+[ModMeta]
+schema = 1
+name = OpenRailwayMap: In-game Speedoverlay
+author = L8Purple
+desc = This mod makes the speed layer in the game use the same colour pallete as that from ORM
+version = 2.0.0
+
+[StyleSpeedPalette]
+texture = ORMSpeed.png

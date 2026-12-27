@@ -1,0 +1,99 @@
+[ModMeta]
+schema=1
+name=Tianjin Rail Transit Line 4 Train（天津轨道交通4号线列车）
+author=————  [   :-)   ]
+desc=线路简介：天津轨道交通4号线南段北起南开区东南角站，途经南开区、和平区、河西区、河东区、东丽区，东至东丽区新兴村站，全长约19.4千米，共设14座车站。标志色为绿色.
+车辆简介：天津轨道交通4号线列车采用6节编组B型车，4动2拖（远期预留8节编组），最高时速为80千米。
+Line Introduction: Tianjin Rail Transit Line 4 starts from Xinanjiao station of Nankai District in the north, passes through Nankai District, Heping District, Hexi District, Hedong District and Dongli District, and ends at Xinxingcun Station in Dongli District in the east. The total length is about 19.4 kilometers, with 14 stations. The sign color is green.
+Train Introduction: China B-type metro train, 4M2T (6M2T for furture). Maximum speed : 80 km/h(KPH). 
+version=1.0
+
+
+[TrainUnit]
+schema=2
+id=Tianjin_Rail_Transit_Line_4_Train_Tc
+name_loc=Tianjin_Rail_Transit_Line_4_Train_Tc
+name_en=Tianjin Rail Transit Line 4 Train head
+length=20.120
+width=2.800
+max_speed=90
+power=0
+empty_mass=44000
+price=350000
+max_pax=300
+cost_per_km_per_pax=0.05
+cost_per_day=150
+tex_base=Tianjin Rail Transit Line 4 Train/car_0.png
+tex_top=Tianjin Rail Transit Line 4 Train/Tc_2.png
+tex_decors=Tianjin Rail Transit Line 4 Train/car_1.png
+tex_m_width=30
+tex_m_height=3.800
+
+[TrainUnit]
+schema=2
+id=Tianjin_Rail_Transit_Line_4_Train_Tc_2
+name_loc=Tianjin_Rail_Transit_Line_4_Train_Tc_2
+name_en=Tianjin Rail Transit Line 4 Train tail
+length=20.120
+width=2.800
+max_speed=90
+power=0
+empty_mass=44000
+price=350000
+max_pax=300
+cost_per_km_per_pax=0.05
+cost_per_day=150
+tex_base=Tianjin Rail Transit Line 4 Train/car_0.png
+tex_top=Tianjin Rail Transit Line 4 Train/Tc_2_2.png
+tex_decors=Tianjin Rail Transit Line 4 Train/car_1.png
+tex_m_width=30
+tex_m_height=3.800
+
+[TrainUnit]
+schema=2
+id=Tianjin_Rail_Transit_Line_4_Train_Mp
+name_loc=Tianjin_Rail_Transit_Line_4_Train_Mp
+name_en=Tianjin Rail Transit Line 4 Train car
+length=19.520
+width=2.800
+max_speed=90
+power=800
+empty_mass=52000
+price=400000
+max_pax=315
+cost_per_km_per_pax=0.05
+cost_per_day=200
+tex_base=Tianjin Rail Transit Line 4 Train/car_0.png
+tex_top=Tianjin Rail Transit Line 4 Train/Mp_2.png
+tex_decors=Tianjin Rail Transit Line 4 Train/car_1.png
+tex_m_width=30
+tex_m_height=3.810
+
+[TrainUnit]
+schema=2
+id=Tianjin_Rail_Transit_Line_4_Train_M
+name_loc=Tianjin_Rail_Transit_Line_4_Train_M
+name_en=Tianjin Rail Transit Line 4 Train car
+length=19.520
+width=2.800
+max_speed=90
+power=800
+empty_mass=48000
+price=380000
+max_pax=315
+cost_per_km_per_pax=0.05
+cost_per_day=180
+tex_base=Tianjin Rail Transit Line 4 Train/car_0.png
+tex_top=Tianjin Rail Transit Line 4 Train/M_2.png
+tex_decors=Tianjin Rail Transit Line 4 Train/car_1.png
+tex_m_width=30
+tex_m_height=3.800
+
+
+[TrainMultipleUnit]
+schema=2
+id=Tianjin_Rail_Transit_Line_4_Train
+name_loc=Tianjin_Rail_Transit_Line_4_Train
+name_en=Tianjin Rail Transit Line 4 Train
+composition=Tianjin_Rail_Transit_Line_4_Train_1,Tianjin Rail Transit Line 4 Train,Tianjin_Rail_Transit_Line_4_Train_Tc,Tianjin_Rail_Transit_Line_4_Train_Mp,Tianjin_Rail_Transit_Line_4_Train_M,Tianjin_Rail_Transit_Line_4_Train_M flip,Tianjin_Rail_Transit_Line_4_Train_Mp flip,Tianjin_Rail_Transit_Line_4_Train_Tc_2 flip
+composition=Tianjin_Rail_Transit_Line_4_Train_2,Tianjin Rail Transit Line 4 Train 8 cars,Tianjin_Rail_Transit_Line_4_Train_Tc,Tianjin_Rail_Transit_Line_4_Train_Mp,Tianjin_Rail_Transit_Line_4_Train_M,Tianjin_Rail_Transit_Line_4_Train_M,Tianjin_Rail_Transit_Line_4_Train_M flip,Tianjin_Rail_Transit_Line_4_Train_M flip,Tianjin_Rail_Transit_Line_4_Train_Mp flip,Tianjin_Rail_Transit_Line_4_Train_Tc_2 flip

@@ -1,0 +1,58 @@
+[ModMeta]
+schema=1
+name=MTR LAR-Train
+author=CTX
+desc=MTR LAR-Train
+version=1.0.1
+
+[TrainUnit]
+schema=1
+id=MTR LAR-Train-car
+name_loc=MTR LAR-Train
+name_en=MTR LAR-Train
+length=20.2
+width=3.1
+max_speed=140
+power=190
+empty_mass=8000
+price=900000
+max_pax=250
+cost_per_km_per_pax=0.05
+cost_per_day=90
+tex_base=MTR LAR-Train/car_1.png
+tex_top=MTR LAR-Train/car_1.png
+tex_decors=MTR LAR-Train/car_1.png
+tex_m_width=30
+tex_m_height=3.75
+
+[TrainUnit]
+schema=1
+id=MTR LAR-Train_head
+name_loc=MTR LAR-Train
+name_en=MTR LAR-Train
+length=21.5
+width=3.1
+max_speed=140
+power=144
+empty_mass=8000
+price=800000
+max_pax=150
+cost_per_km_per_pax=0.05
+cost_per_day=90
+tex_base=MTR LAR-Train/loco_1.png
+tex_top=MTR LAR-Train/loco_1.png
+tex_decors=MTR LAR-Train/loco_1.png
+tex_m_width=30
+tex_m_height=3.75
+
+[TrainMultipleUnit]
+schema=1
+id=MTR LAR-Train
+name_loc=MTR LAR-Train
+name_en=MTR LAR-Train
+head_id=MTR LAR-Train_head
+car_id=MTR LAR-Train-car
+tail_id=MTR LAR-Train_head
+tail_flip=true
+min_cars=4
+max_cars=10

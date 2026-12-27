@@ -1,0 +1,1772 @@
+[ModMeta]
+schema=1
+name=OpenStreetMap
+author=BrokenButler
+desc=Recreation of OpenStreetMap textures
+version=1.0.0
+
+
+[StyleLandPalette]
+; Water bodies
+index 0 = #aad3df
+; Cropland, rainfed
+index 1 = #eef0d5
+; Herbaceous cover
+index 2 = #f2efe900
+; Tree or shrub cover
+index 3 = #f2efe900
+; Cropland, irrigated or post-flooding
+index 4 = #eef0d5
+; Mosaic cropland (>50%) / natural vegetation (tree, shrub, herbaceous cover) (<50%)
+index 5 = #eef0d5
+; Mosaic natural vegetation (tree, shrub, herbaceous cover) (>50%) / cropland (<50%) 
+index 6 = #f2efe900
+; Tree cover, broadleaved, evergreen, closed to open (>15%)
+index 7 = #add19e
+; Tree cover, broadleaved, deciduous, closed to open (>15%)
+index 8 = #add19e
+; Tree cover, broadleaved, deciduous, closed (>40%)
+index 9 = #add19e
+; Tree cover, broadleaved, deciduous, open (15-40%)
+index 10 = #add19e
+; Tree cover, needleleaved, evergreen, closed to open (>15%)
+index 11 = #add19e
+; Tree cover, needleleaved, evergreen, closed (>40%)
+index 12 = #add19e
+; Tree cover, needleleaved, evergreen, open (15-40%)
+index 13 = #add19e
+; Tree cover, needleleaved, deciduous, closed to open (>15%)
+index 14 = #add19e
+; Tree cover, needleleaved, deciduous, closed (>40%)
+index 15 = #add19e
+; Tree cover, needleleaved, deciduous, open (15-40%)
+index 16 = #add19e
+; Tree cover, mixed leaf type (broadleaved and needleleaved)
+index 17 = #add19e
+; Mosaic tree and shrub (>50%) / herbaceous cover (<50%)
+index 18 = #add19e
+; Mosaic herbaceous cover (>50%) / tree and shrub (<50%)
+index 19 = #f2efe900
+; Shrubland
+index 20 = #c8d7ab
+; Shrubland evergreen
+index 21 = #c8d7ab
+; Shrubland deciduous
+index 22 = #c8d7ab
+; Grassland
+index 23 = #cdebb0
+; Lichens and mosses
+index 24 = #f2efe900
+; Sparse vegetation (tree, shrub, herbaceous cover) (<15%)
+index 25 = #f2efe900
+; Sparse tree (<15%)
+index 26 = #f2efe900
+; Sparse shrub (<15%)
+index 27 = #f2efe900
+; Sparse herbaceous cover (<15%)
+index 28 = #f2efe900
+; Tree cover, flooded, fresh or brakish water
+index 29 = #add19e
+; Tree cover, flooded, saline water
+index 30 = #add19e
+; Shrub or herbaceous cover, flooded, fresh/saline/brakish water
+index 31 = #f2efe900
+; Urban areas
+index 32 = #d0d0d0
+; Bare areas
+index 33 = #f2efe900
+; Consolidated bare areas
+index 34 = #f2efe900
+; Unconsolidated bare areas
+index 35 = #f2efe900
+; Permanent snow and ice
+index 36 = #ddecec
+; Game internal color: default background
+index 255 = #f2efe9
+
+
+;Style Meshes---------------------
+;----Removing Default stuff-------
+
+[StyleMesh]
+or aeroway = heliport, taxilane
+or landuse = greenfield
+or tourism = theme_park, zoo
+or natural = fell, sand
+display = false
+
+;----Water Features---------------
+
+[StyleMesh]
+or natural = glacier
+texture = white.png
+color = #ddecec
+
+[StyleMesh]
+or natural = water
+or landuse = basin, reservoir
+or waterway = dock, riverbank
+texture = white.png
+color = #aad3df
+
+;----Landcover--------------------
+;--------Parks, woods, etc.-------
+
+[StyleMesh]
+or leisure = swimming_pool
+texture = white.png
+color = #aad3df
+
+[StyleMesh]
+or landuse = recreation_ground
+or leisure = playground, fitness_station
+texture = white.png
+color = #caface
+
+[StyleMesh]
+or tourism = camp_site, caravan_site, picnic_site
+texture = white.png
+color = #def6c0
+
+[StyleMesh]
+or landuse = quarry
+texture = mesh/quarry.png
+;color = #c5c3c3
+color = #ffffff
+
+[StyleMesh]
+or landuse = vineyard
+texture = mesh/vineyard.png
+;color = #aedfa3
+color = #ffffff
+
+[StyleMesh]
+or landuse = orchard
+texture = mesh/orchard.png
+;color = #aedfa3
+color = #ffffff
+
+[StyleMesh]
+or leisure = garden
+texture = mesh/garden.png
+;color = #cdebb0
+color = #ffffff
+
+[StyleMesh]
+or landuse = plant_nursery
+texture = mesh/plant_nursery.png
+;color = #aedfa3
+color = #ffffff
+
+[StyleMesh]
+or landuse = cemetery
+or amenity = grave_yard
+texture = mesh/cementery.png
+;color = #aacbaf
+color = #ffffff
+
+[StyleMesh]
+or amenity = place_of_worship
+or landuse = religious
+texture = white.png
+color = #d0d0d0
+
+[StyleMesh]
+or amenity = prison
+texture = mesh/prison.png
+;color = #8e8e8e24
+color = #ffffff
+
+[StyleMesh]
+or landuse = residential
+texture = white.png
+color = #e0dfdf
+
+[StyleMesh]
+or landuse = garages
+texture = white.png
+color = #dfddce
+
+[StyleMesh]
+or leisure = park
+; this is just to fix one park in tokyo...
+and not boundary = administrative
+texture = white.png
+color = #c8facc
+
+[StyleMesh]
+or leisure = ice_rink
+texture = white.png
+color = #ddecec
+
+[StyleMesh]
+or leisure = dog_park
+texture = mesh/dog_park.png
+;color = #caface
+color = #ffffff
+
+[StyleMesh]
+or leisure = golf_course, miniature_golf
+texture = white.png
+color = #def6ce
+
+[StyleMesh]
+or landuse = allotments
+texture = mesh/allotments.png
+;color = #c9e1bf
+color = #ffffff
+
+[StyleMesh]
+or landuse = forest
+or natural = wood
+texture = mesh/forest.png
+;color = #add19e
+color = #ffffff
+
+[StyleMesh]
+or landuse = farmyard
+texture = white.png
+color = #f5dcba
+
+[StyleMesh]
+or landuse = farmland, greenhouse_horticulture
+texture = white.png
+color = #eef0d5
+
+[StyleMesh]
+or natural = grassland
+or landuse = meadow, grass, village_green
+texture = white.png
+color = #cdebb0
+
+[StyleMesh]
+or landuse = retail
+or shop = mall
+or amenity = marketplace
+texture = white.png
+color = #ffd6d1
+
+[StyleMesh]
+or landuse = industrial
+texture = white.png
+color = #ebdbe8
+
+[StyleMesh]
+or man_made = wastewater_plant
+texture = white.png
+color = #ebdbe8
+
+[StyleMesh]
+or man_made = water_works
+texture = white.png
+color = #ebdbe8
+
+[StyleMesh]
+or landuse = railway
+texture = white.png
+color = #ebdbe8
+
+[StyleMesh]
+or power = plant, generator, substation
+texture = white.png
+color = #ebdbe8
+
+[StyleMesh]
+or landuse = commercial
+texture = white.png
+color = #f2dad9
+
+[StyleMesh]
+or landuse = brownfield, construction
+texture = white.png
+color = #c7c7b4
+
+[StyleMesh]
+or landuse = landfill
+texture = white.png
+color = #b6b592
+
+[StyleMesh]
+or landuse = salt_pond
+texture = mesh/salt_pond.png
+;color = #aad3df
+color = #ffffff
+
+[StyleMesh]
+or natural = bare_rock
+texture = mesh/bare_rock.png
+;color = #eee5dc
+color = #ffffff
+
+[StyleMesh]
+or natural = scree, shingle
+texture = mesh/scree.png
+;color = #eee5dc
+color = #ffffff
+
+[StyleMesh]
+or natural = sand
+texture = white.png
+color = #f5e9c6
+
+[StyleMesh]
+or natural = heath
+texture = white.png
+color = #d6d99f
+
+[StyleMesh]
+or natural = scrub
+texture = mesh/scrub.png
+;color = #c8d7ab
+color = #ffffff
+
+[StyleMesh]
+or natural = reef
+texture = mesh/reef.png
+color = #ffffff
+
+[StyleMesh]
+or natural = wetland
+and not wetland = swamp, mangrove, reedbed, bog, string_bog, fen, wet_meadow, marsh, saltmarsh, tidalflat
+texture = mesh/wetland.png
+color = #ffffff
+
+[StyleMesh]
+or wetland = swamp
+texture = mesh/swamp.png
+;color = #add19e
+color = #ffffff
+
+[StyleMesh]
+or wetland = mangrove
+texture = mesh/mangrove.png
+;color = #c8d7ab
+color = #ffffff
+
+[StyleMesh]
+or wetland = reedbed
+texture = mesh/reedbed.png
+;color = #cdebb0
+color = #ffffff
+
+[StyleMesh]
+or wetland = bog, string_bog
+texture = mesh/bog.png
+;color = #d6d99f
+color = #ffffff
+
+[StyleMesh]
+or wetland = fen
+texture = mesh/fen.png
+;color = #cdebb0
+color = #ffffff
+
+[StyleMesh]
+or wetland = wet_meadow, marsh
+texture = mesh/marsh.png
+;color = #cdebb0
+color = #ffffff
+
+[StyleMesh]
+or wetland = saltmarsh
+texture = mesh/marsh.png
+;color = #cdebb0
+color = #ffffff
+
+[StyleMesh]
+or wetland = tidalflat
+texture = tidalflat.png
+;color = #cbb19a4d
+color = #ffffff
+
+[StyleMesh]
+or amenity = hospital, clinic, university, college, school, kindegarten, community_centre, social facility, arts_centre
+texture = white.png
+color = #ffffe5
+
+[StyleMesh]
+or amenity = fire_station, police
+texture = white.png
+color = #f3e3dd
+
+[StyleMesh]
+or amenity = parking, bicycle_parking, motorcycle_parking taxi
+texture = white.png
+color = #eeeeee
+
+[StyleMesh]
+or aeroway = apron
+texture = white.png
+color = #dadae0
+
+[StyleMesh]
+or aeroway = aerodrome
+or amenity = ferry_terminal, bus_station
+texture = white.png
+color = #e9e7e2
+
+[StyleMesh]
+or natural = shoal
+and not surface = sand, gravel, fine_gravel, pebbles, pebblestone, shingle, stones, shells
+texture = white.png
+color = #fff1ba
+
+[StyleMesh]
+or natural = beach
+texture = mesh/beach.png
+;color = #fff1ba
+color = #ffffff
+
+[StyleMesh]
+or natural = shoal
+and surface = sand
+texture = mesh/beach.png
+;color = #fff1ba
+color = #ffffff
+
+[StyleMesh]
+or natural = shoal
+and surface = gravel, fine_gravel, pebbles, pebblestone, shingle, stones, shells
+texture = mesh/beach_coarse.png
+;color = #fff1ba
+color = #ffffff
+
+[StyleMesh]
+or highway = services, rest_area
+texture = white.png
+color = #efc8c8
+
+[StyleMesh]
+or railway = station
+texture = white.png
+color = #ebdbe8
+
+[StyleMesh]
+or leisure = sports_centre, water_park, stadium
+texture = white.png
+color = #caface
+
+[StyleMesh]
+or leisure = track
+and not area = no
+texture = white.png
+color = #aae0cb
+
+[StyleMesh]
+or leisure = pitch
+texture = white.png
+color = #aae0cb
+
+[StyleMesh]
+or natural = mud
+texture = white.png
+color = #cbb19a4d
+
+[StyleMesh]
+or landuse = military
+texture = mesh/military.png
+;color = #ff555514
+color = #ffffff
+
+[StyleMesh]
+or military = danger_area
+texture = mesh/danger.png
+;color = #ff55551a
+color = #ffffff
+
+[StyleMesh]
+or man_made = bridge
+texture = white.png
+color = #b8b8b8
+
+[StyleMesh]
+or golf = tee, fairway, rough, driving_range
+texture = white.png
+color = #cdebb0
+
+[StyleMesh]
+or golf = green
+texture = white.png
+color = #aae0cb
+
+[StyleMesh]
+or golf = bunker
+texture = white.png
+color = #f5e9c6
+
+[StyleMesh]
+or golf = rough
+texture = mesh/golf_rough.png
+color = #f5e9c6
+
+
+[StyleMesh]
+or waterway = dam
+texture = white.png
+color = #adadad
+
+[StyleLine]
+or waterway = dam
+pass1_texture = white.png
+pass1_color = #00000000
+pass1_half_stroke_phys_mm = 1000
+pass1_half_stroke_px_dec = 0
+pass2_texture = white.png
+pass2_color = #444444ff
+pass2_half_stroke_phys_mm = 1000
+pass2_half_stroke_px_dec = 0
+
+
+[StyleMesh]
+or man_made = pier
+texture = white.png
+color = #f2efe9
+
+[StyleLine]
+or man_made = pier
+and not type = multipolygon
+and not area = yes
+pass1_texture = white.png
+pass1_color = #00000000
+pass1_half_stroke_phys_mm = 0
+pass1_half_stroke_px_dec = 0
+pass2_texture = white.png
+pass2_color = #f2efe9ff
+pass2_half_stroke_phys_mm = 300
+pass2_half_stroke_px_dec = 0
+
+
+[StyleMesh]
+or man_made = breakwater, groyne
+texture = white.png
+color = #aaaaaa
+
+[StyleLine]
+or man_made = groyne, breakwater
+pass1_texture = white.png
+pass1_color = #00000000
+pass1_half_stroke_phys_mm = 0
+pass1_half_stroke_px_dec = 0
+pass2_texture = white.png
+pass2_color = #b8b8b8ff
+pass2_half_stroke_phys_mm = 400
+pass2_half_stroke_px_dec = 0
+
+
+[StyleMesh]
+or highway = living_street
+texture = white.png
+color = #ededed
+
+[StyleLine]
+or highway = living_street
+and area = yes
+pass1_texture = white.png
+pass1_color = #00000000
+pass1_half_stroke_phys_mm = 0
+pass1_half_stroke_px_dec = 0
+pass2_texture = white.png
+pass2_color = #999999
+pass2_half_stroke_phys_mm = 500
+pass2_half_stroke_px_dec = 0
+
+
+[StyleMesh]
+or highway = service
+texture = white.png
+color = #ffffff
+
+
+[StyleMesh]
+or highway = footway, pedestrian
+texture = white.png
+color = #dddde8
+
+[StyleLine]
+or highway = footway, pedestrian
+and area = yes
+pass1_texture = white.png
+pass1_color = #00000000
+pass1_half_stroke_phys_mm = 0
+pass1_half_stroke_px_dec = 0
+pass2_texture = white.png
+pass2_color = #808080
+pass2_half_stroke_phys_mm = 500
+pass2_half_stroke_px_dec = 0
+
+[StyleLine]
+or highway = footway, pedestrian
+and type = multipolygon
+pass1_texture = white.png
+pass1_color = #00000000
+pass1_half_stroke_phys_mm = 0
+pass1_half_stroke_px_dec = 0
+pass2_texture = white.png
+pass2_color = #808080
+pass2_half_stroke_phys_mm = 500
+pass2_half_stroke_px_dec = 0
+
+[StyleLine]
+or highway = footway, pedestrian
+and place = square
+pass1_texture = white.png
+pass1_color = #00000000
+pass1_half_stroke_phys_mm = 0
+pass1_half_stroke_px_dec = 0
+pass2_texture = white.png
+pass2_color = #808080
+pass2_half_stroke_phys_mm = 500
+pass2_half_stroke_px_dec = 0
+
+
+[StyleMesh]
+or aeroway = runway, taxiway, helipad
+texture = white.png
+color = #bbbbcc
+
+
+
+;Style Lines----------------------
+;----Water Features---------------
+;--------canal, river-------------
+
+[StyleLine]
+or waterway = canal, river
+pass1_texture = white.png
+pass1_color = #00000000
+pass1_half_stroke_phys_mm = 3000
+pass1_half_stroke_px_dec = 0
+pass2_texture = white.png
+pass2_color = #aad3df
+pass2_half_stroke_phys_mm = 3000
+pass2_half_stroke_px_dec = 0
+
+[StyleLine]
+or waterway = canal, river
+and bridge = yes, aqueduct
+pass1_texture = white.png
+pass1_color = #000000ff
+pass1_half_stroke_phys_mm = 3000
+pass1_half_stroke_px_dec = 0
+pass2_texture = white.png
+pass2_color = #aad3df
+pass2_half_stroke_phys_mm = 2500
+pass2_half_stroke_px_dec = 0
+
+[StyleLine]
+or waterway = canal, river
+and tunnel = yes, culvert
+pass1_texture = line/dash4-2x6_nn.png
+pass1_color = #aad3df
+pass1_half_stroke_phys_mm = 3000
+pass1_half_stroke_px_dec = 0
+pass2_texture = white.png
+pass2_color = #ffffff
+pass2_half_stroke_phys_mm = 2000
+pass2_half_stroke_px_dec = 0
+
+;--------stream, ditch, drain-----
+
+[StyleLine]
+or waterway = stream, ditch, drain
+pass1_texture = white.png
+pass1_color = #00000000
+pass1_half_stroke_phys_mm = 1000
+pass1_half_stroke_px_dec = 0
+pass2_texture = white.png
+pass2_color = #aad3df
+pass2_half_stroke_phys_mm = 1000
+pass2_half_stroke_px_dec = 0
+
+[StyleLine]
+or waterway = stream, ditch, drain
+and bridge = yes, aqueduct
+pass1_texture = white.png
+pass1_color = #000000ff
+pass1_half_stroke_phys_mm = 1000
+pass1_half_stroke_px_dec = 0
+pass2_texture = white.png
+pass2_color = #ffffff
+pass2_half_stroke_phys_mm = 666
+pass2_half_stroke_px_dec = 0
+
+[StyleLine]
+or waterway = stream, ditch, drain
+and tunnel = yes, culvert
+pass1_texture = line/dash4-2x6_nn.png
+pass1_color = #aad3df
+pass1_half_stroke_phys_mm = 1000
+pass1_half_stroke_px_dec = 0
+pass2_texture = white.png
+pass2_color = #ffffff
+pass2_half_stroke_phys_mm = 500
+pass2_half_stroke_px_dec = 0
+
+;--------weir---------------------
+
+[StyleLine]
+or waterway = weir
+pass1_texture = white.png
+pass1_color = #00000000
+pass1_half_stroke_phys_mm = 1000
+pass1_half_stroke_px_dec = 0
+pass2_texture = line/dash2-2x2_nn.png
+pass2_color = #aaaaaa
+pass2_half_stroke_phys_mm = 1000
+pass2_half_stroke_px_dec = 0
+
+;--------lock gates---------------
+
+[StyleLine]
+or waterway = lock_gate
+pass1_texture = white.png
+pass1_color = #00000000
+pass1_half_stroke_phys_mm = 1000
+pass1_half_stroke_px_dec = 0
+pass2_texture = white.png
+pass2_color = #aaaaaa
+pass2_half_stroke_phys_mm = 1000
+pass2_half_stroke_px_dec = 0
+
+
+;----Golf-------------------------
+;--------golf hole----------------
+
+[StyleLine]
+or golf = hole
+pass1_texture = white.png
+pass1_color = #00000000
+pass1_half_stroke_phys_mm = 1000
+pass1_half_stroke_px_dec = 0
+pass2_texture = white.png
+pass2_color = #666666
+pass2_half_stroke_phys_mm = 250
+pass2_half_stroke_px_dec = 0
+
+
+;----Amenity----------------------
+;--------leisure track------------
+
+[StyleLine]
+or leisure = track
+and not area = yes
+pass1_texture = white.png
+pass1_color = #00000000
+pass1_half_stroke_phys_mm = 500
+pass1_half_stroke_px_dec = 0
+pass2_texture = white.png
+pass2_color = #aae0cb
+pass2_half_stroke_phys_mm = 500
+pass2_half_stroke_px_dec = 0
+
+
+;--------tree row-----------------
+
+[StyleLine]
+or natural = tree_row
+pass1_texture = white.png
+pass1_color = #00000000
+pass1_half_stroke_phys_mm = 1250
+pass1_half_stroke_px_dec = 0
+pass2_texture = white.png
+pass2_color = #97c58599
+pass2_half_stroke_phys_mm = 1250
+pass2_half_stroke_px_dec = 0
+
+
+;----Aerialways-------------------
+;--------cable car, gondola, mixed
+
+[StyleLine]
+or aerialway = cable_car, gondola, mixed_lift
+pass1_texture = white.png
+pass1_color = #808080
+pass1_half_stroke_phys_mm = 500
+pass1_half_stroke_px_dec = 0
+pass2_texture = line/dash1-32x4_nn.png
+pass2_color = #000000
+pass2_half_stroke_phys_mm = 1500
+pass2_half_stroke_px_dec = 0
+
+
+;--------goods--------------------
+
+[StyleLine]
+or aerialway = goods
+pass1_texture = white.png
+pass1_color = #808080
+pass1_half_stroke_phys_mm = 500
+pass1_half_stroke_px_dec = 0
+pass2_texture = line/dash6-25x4_nn.png
+pass2_color = #707070
+pass2_half_stroke_phys_mm = 1750
+pass2_half_stroke_px_dec = 0
+
+
+;--------ski lifts----------------
+
+[StyleLine]
+or aerialway = chair_lift, drag_lift, t-bar, j-bar, platter, rope_tow, zip_line
+pass1_texture = white.png
+pass1_color = #808080
+pass1_half_stroke_phys_mm = 500
+pass1_half_stroke_px_dec = 0
+pass2_texture = line/dash1-30x4_nn.png
+pass2_color = #000000
+pass2_half_stroke_phys_mm = 2000
+pass2_half_stroke_px_dec = 0
+
+
+;--------goods conveyor-----------
+
+[StyleLine]
+or man_made = goods_conveyor
+pass1_texture = white.png
+pass1_color = #999999
+pass1_half_stroke_phys_mm = 350
+pass1_half_stroke_px_dec = 0
+pass2_texture = line/dash4-6x4_nn.png
+pass2_color = #999999
+pass2_half_stroke_phys_mm = 1000
+pass2_half_stroke_px_dec = 0
+
+
+;--------pipeline-----------------
+
+[StyleLine]
+or man_made = pipeline
+and bridge = yes
+pass1_texture = line/dash0-1-20-1x4_nn.png
+pass1_color = #90909000
+pass1_half_stroke_phys_mm = 500
+pass1_half_stroke_px_dec = 0
+pass2_texture = line/pipeline_nn.png
+pass2_color = #909090
+pass2_half_stroke_phys_mm = 1250
+pass2_half_stroke_px_dec = 0
+
+
+
+;----Roads------------------------
+;--------Motorway-----------------
+
+[StyleLine]
+or highway = motorway
+pass1_texture = white.png
+pass1_color = #dc2a67
+pass1_half_stroke_phys_mm=5000
+pass1_half_stroke_px_dec = 0
+pass2_texture = white.png
+pass2_color = #e892a2
+pass2_half_stroke_phys_mm=4300
+pass2_half_stroke_px_dec = 0
+
+[StyleLine]
+or highway = motorway
+and bridge = yes, viaduct, movable
+pass1_texture = white.png
+pass1_color = #000000ff
+pass1_half_stroke_phys_mm=5000
+pass1_half_stroke_px_dec = 0
+pass2_texture = white.png
+pass2_color = #e892a2
+pass2_half_stroke_phys_mm=4150
+pass2_half_stroke_px_dec = 0
+
+[StyleLine]
+or highway = motorway
+and tunnel = yes, building_passage
+pass1_texture = line/dash4-2x5_nn.png
+pass1_color = #dc2a67
+pass1_half_stroke_phys_mm=5000
+pass1_half_stroke_px_dec = 0
+pass2_texture = white.png
+pass2_color = #ea9cab
+pass2_half_stroke_phys_mm=4300
+pass2_half_stroke_px_dec = 0
+
+
+;--------Motorway Link------------
+
+[StyleLine]
+or highway = motorway_link
+pass1_color = #dc2a67
+pass1_texture = white.png
+pass1_half_stroke_phys_mm=3900
+pass1_half_stroke_px_dec = 0
+pass2_texture = white.png
+pass2_color = #e892a2
+pass2_half_stroke_phys_mm=3300
+pass2_half_stroke_px_dec = 0
+
+[StyleLine]
+or highway = motorway_link
+and bridge = yes, viaduct, movable
+pass1_texture = white.png
+pass1_color = #000000
+pass1_half_stroke_phys_mm=3900
+pass1_half_stroke_px_dec = 0
+pass2_texture = white.png
+pass2_color = #e892a2
+pass2_half_stroke_phys_mm=3150
+pass2_half_stroke_px_dec = 0
+
+[StyleLine]
+or highway = motorway_link
+and tunnel = yes, building_passage
+pass1_texture = line/dash4-2x5_nn.png
+pass1_color = #dc2a67
+pass1_half_stroke_phys_mm=3900
+pass1_half_stroke_px_dec = 0
+pass2_texture = white.png
+pass2_color = #ea9cab
+pass2_half_stroke_phys_mm=3300
+pass2_half_stroke_px_dec = 0
+
+
+;--------Trunk--------------------
+
+[StyleLine]
+or highway = trunk
+pass1_texture = white.png
+pass1_color = #c84e2f
+pass1_half_stroke_phys_mm=5000
+pass1_half_stroke_px_dec = 0
+pass2_texture = white.png
+pass2_color = #f9b29c
+pass2_half_stroke_phys_mm=4300
+pass2_half_stroke_px_dec = 0
+
+[StyleLine]
+or highway = trunk
+and bridge = yes, viaduct, movable
+pass1_texture = white.png
+pass1_color = #000000
+pass1_half_stroke_phys_mm=5000
+pass1_half_stroke_px_dec = 0
+pass2_texture = white.png
+pass2_color = #f9b29c
+pass2_half_stroke_phys_mm=4250
+pass2_half_stroke_px_dec = 0
+
+[StyleLine]
+or highway = trunk
+and tunnel = yes, building_passage
+pass1_texture = line/dash4-2x5_nn.png
+pass1_color = #c84e2f
+pass1_half_stroke_phys_mm=5000
+pass1_half_stroke_px_dec = 0
+pass2_texture = white.png
+pass2_color = #f9b9a5
+pass2_half_stroke_phys_mm=4300
+pass2_half_stroke_px_dec = 0
+
+
+;--------Trunk Link---------------
+
+[StyleLine]
+or highway = trunk_link
+pass1_texture = white.png
+pass1_color = #c84e2f
+pass1_half_stroke_phys_mm=3900
+pass1_half_stroke_px_dec = 0
+pass2_texture = white.png
+pass2_color = #f9b29c
+pass2_half_stroke_phys_mm=3300
+pass2_half_stroke_px_dec = 0
+
+[StyleLine]
+or highway = trunk_link
+and bridge = yes, viaduct, movable
+pass1_texture = white.png
+pass1_color = #000000
+pass1_half_stroke_phys_mm=3900
+pass1_half_stroke_px_dec = 0
+pass2_texture = white.png
+pass2_color = #f9b29c
+pass2_half_stroke_phys_mm=3150
+pass2_half_stroke_px_dec = 0
+
+[StyleLine]
+or highway = trunk_link
+and tunnel = yes, building_passage
+pass1_texture = line/dash4-2x5_nn.png
+pass1_color = #c84e2f
+pass1_half_stroke_phys_mm=3900
+pass1_half_stroke_px_dec = 0
+pass2_texture = white.png
+pass2_color = #f9b9a5
+pass2_half_stroke_phys_mm=3300
+pass2_half_stroke_px_dec = 0
+
+
+;--------Primary------------------
+
+[StyleLine]
+or highway = primary
+pass1_texture = white.png
+pass1_color = #a06b00
+pass1_half_stroke_phys_mm=5000
+pass1_half_stroke_px_dec = 0
+pass2_texture = white.png
+pass2_color = #fcd6a4
+pass2_half_stroke_phys_mm=4300
+pass2_half_stroke_px_dec = 0
+
+[StyleLine]
+or highway = primary
+and bridge = yes, viaduct, movable
+pass1_texture = white.png
+pass1_color = #000000
+pass1_half_stroke_phys_mm=5000
+pass1_half_stroke_px_dec = 0
+pass2_texture = white.png
+pass2_color = #fcd6a4
+pass2_half_stroke_phys_mm=4250
+pass2_half_stroke_px_dec = 0
+
+[StyleLine]
+or highway = primary
+and tunnel = yes, building_passage
+pass1_texture = line/dash4-2x5_nn.png
+pass1_color = #a06b00
+pass1_half_stroke_phys_mm=5000
+pass1_half_stroke_px_dec = 0
+pass2_texture = white.png
+pass2_color = #fcdaad
+pass2_half_stroke_phys_mm=4300
+pass2_half_stroke_px_dec = 0
+
+
+;--------Primary Link-------------
+
+[StyleLine]
+or highway = primary_link
+pass1_texture = white.png
+pass1_color = #a06b00
+pass1_half_stroke_phys_mm=3900
+pass1_half_stroke_px_dec = 0
+pass2_texture = white.png
+pass2_color = #fcd6a4
+pass2_half_stroke_phys_mm=3300
+pass2_half_stroke_px_dec = 0
+
+[StyleLine]
+or highway = primary_link
+and bridge = yes, viaduct, movable
+pass1_texture = white.png
+pass1_color = #000000
+pass1_half_stroke_phys_mm=3900
+pass1_half_stroke_px_dec = 0
+pass2_texture = white.png
+pass2_color = #fcd6a4
+pass2_half_stroke_phys_mm=3150
+pass2_half_stroke_px_dec = 0
+
+[StyleLine]
+or highway = primary_link
+and tunnel = yes, building_passage
+pass1_texture = line/dash4-2x5_nn.png
+pass1_color = #a06b00
+pass1_half_stroke_phys_mm=3900
+pass1_half_stroke_px_dec = 0
+pass2_texture = white.png
+pass2_color = #fcdaad
+pass2_half_stroke_phys_mm=3300
+pass2_half_stroke_px_dec = 0
+
+
+;--------Secondary----------------
+
+[StyleLine]
+or highway = secondary
+pass1_texture = white.png
+pass1_color = #707d05
+pass1_half_stroke_phys_mm=4500
+pass1_half_stroke_px_dec = 0
+pass2_texture = white.png
+pass2_color = #f7fabf
+pass2_half_stroke_phys_mm=3800
+pass2_half_stroke_px_dec = 0
+
+[StyleLine]
+or highway = secondary
+and bridge = yes, viaduct, movable
+pass1_texture = white.png
+pass1_color = #000000
+pass1_half_stroke_phys_mm=4500
+pass1_half_stroke_px_dec = 0
+pass2_texture = white.png
+pass2_color = #f7fabf
+pass2_half_stroke_phys_mm=3750
+pass2_half_stroke_px_dec = 0
+
+[StyleLine]
+or highway = secondary
+and tunnel = yes, building_passage
+pass1_texture = line/dash4-2x5_nn.png
+pass1_color = #707d05
+pass1_half_stroke_phys_mm=4500
+pass1_half_stroke_px_dec = 0
+pass2_texture = white.png
+pass2_color = #f7fac2
+pass2_half_stroke_phys_mm=3800
+pass2_half_stroke_px_dec = 0
+
+
+;--------Secondary Link-----------
+
+[StyleLine]
+or highway = secondary_link
+pass1_texture = white.png
+pass1_color = #707d05
+pass1_half_stroke_phys_mm=3500
+pass1_half_stroke_px_dec = 0
+pass2_texture = white.png
+pass2_color = #f7fabf
+pass2_half_stroke_phys_mm=2900
+pass2_half_stroke_px_dec = 0
+
+[StyleLine]
+or highway = secondary_link
+and bridge = yes, viaduct, movable
+pass1_texture = white.png
+pass1_color = #000000
+pass1_half_stroke_phys_mm=3500
+pass1_half_stroke_px_dec = 0
+pass2_texture = white.png
+pass2_color = #f7fabf
+pass2_half_stroke_phys_mm=2750
+pass2_half_stroke_px_dec = 0
+
+[StyleLine]
+or highway = secondary_link
+and tunnel = yes, building_passage
+pass1_texture = line/dash4-2x5_nn.png
+pass1_color = #707d05
+pass1_half_stroke_phys_mm=3500
+pass1_half_stroke_px_dec = 0
+pass2_texture = white.png
+pass2_color = #f7fac2
+pass2_half_stroke_phys_mm=2900
+pass2_half_stroke_px_dec = 0
+
+
+;--------Tertiary-----------------
+
+[StyleLine]
+or highway = tertiary
+pass1_texture = white.png
+pass1_color = #8f8f8fff
+pass1_half_stroke_phys_mm=4500
+pass1_half_stroke_px_dec = 0
+pass2_texture = white.png
+pass2_color = #ffffff
+pass2_half_stroke_phys_mm=3900
+pass2_half_stroke_px_dec = 0
+
+[StyleLine]
+or highway = tertiary
+and bridge = yes, viaduct, movable
+pass1_texture = white.png
+pass1_color = #000000
+pass1_half_stroke_phys_mm=4500
+pass1_half_stroke_px_dec = 0
+pass2_texture = white.png
+pass2_color = #ffffff
+pass2_half_stroke_phys_mm=3750
+pass2_half_stroke_px_dec = 0
+
+[StyleLine]
+or highway = tertiary
+and tunnel = yes, building_passage
+pass1_texture = line/dash4-2x5_nn.png
+pass1_color = #8f8f8fff
+pass1_half_stroke_phys_mm=4500
+pass1_half_stroke_px_dec = 0
+pass2_texture = white.png
+pass2_color = #ffffff
+pass2_half_stroke_phys_mm=3900
+pass2_half_stroke_px_dec = 0
+
+
+;--------Tertiary Link-----------
+
+[StyleLine]
+or highway = tertiary_link
+pass1_texture = white.png
+pass1_color = #8f8f8fff
+pass1_half_stroke_phys_mm=3500
+pass1_half_stroke_px_dec = 0
+pass2_texture = white.png
+pass2_color = #ffffff
+pass2_half_stroke_phys_mm=2900
+pass2_half_stroke_px_dec = 0
+
+[StyleLine]
+or highway = tertiary_link
+and bridge = yes, viaduct, movable
+pass1_texture = white.png
+pass1_color = #000000
+pass1_half_stroke_phys_mm=3500
+pass1_half_stroke_px_dec = 0
+pass2_texture = white.png
+pass2_color = #ffffff
+pass2_half_stroke_phys_mm=2750
+pass2_half_stroke_px_dec = 0
+
+[StyleLine]
+or highway = tertiary_link
+and tunnel = yes, building_passage
+pass1_texture = line/dash4-2x5_nn.png
+pass1_color = #8f8f8fff
+pass1_half_stroke_phys_mm=3500
+pass1_half_stroke_px_dec = 0
+pass2_texture = white.png
+pass2_color = #ffffff
+pass2_half_stroke_phys_mm=2900
+pass2_half_stroke_px_dec = 0
+
+
+;--------Residential, unclassified-----------------
+
+[StyleLine]
+or highway = residential, unclassified
+pass1_texture = white.png
+pass1_color = #b0b0b0ff
+pass1_half_stroke_phys_mm=2500
+pass1_half_stroke_px_dec = 0
+pass2_texture = white.png
+pass2_color = #ffffff
+pass2_half_stroke_phys_mm=1900
+pass2_half_stroke_px_dec = 0
+
+[StyleLine]
+or highway = residential, unclassified
+and bridge = yes, viaduct, movable
+pass1_texture = white.png
+pass1_color = #000000
+pass1_half_stroke_phys_mm=2500
+pass1_half_stroke_px_dec = 0
+pass2_texture = white.png
+pass2_color = #ffffff
+pass2_half_stroke_phys_mm=1750
+pass2_half_stroke_px_dec = 0
+
+[StyleLine]
+or highway = residential, unclassified
+and tunnel = yes, building_passage
+pass1_texture = line/dash4-2x5_nn.png
+pass1_color = #b0b0b0ff
+pass1_half_stroke_phys_mm=2500
+pass1_half_stroke_px_dec = 0
+pass2_texture = white.png
+pass2_color = #f2f2f2
+pass2_half_stroke_phys_mm=1900
+pass2_half_stroke_px_dec = 0
+
+
+;--------road------------------------------------
+
+[StyleLine]
+or highway = road
+pass1_texture = white.png
+pass1_color = #b0b0b0ff
+pass1_half_stroke_phys_mm=1500
+pass1_half_stroke_px_dec = 0
+pass2_texture = white.png
+pass2_color = #ffffffff
+pass2_half_stroke_phys_mm=900
+pass2_half_stroke_px_dec = 0
+
+[StyleLine]
+or highway = road
+and bridge = yes, viaduct, movable
+pass1_texture = white.png
+pass1_color = #000000
+pass1_half_stroke_phys_mm=1500
+pass1_half_stroke_px_dec = 0
+pass2_texture = white.png
+pass2_color = #ffffffff
+pass2_half_stroke_phys_mm=750
+pass2_half_stroke_px_dec = 0
+
+[StyleLine]
+or highway = road
+and tunnel = yes, building_passage
+pass1_texture = line/dash4-2x5_nn.png
+pass1_color = #b0b0b0ff
+pass1_half_stroke_phys_mm=1500
+pass1_half_stroke_px_dec = 0
+pass2_texture = white.png
+pass2_color = #f2f2f2ff
+pass2_half_stroke_phys_mm=900
+pass2_half_stroke_px_dec = 0
+
+
+;--------Service-----------------
+
+[StyleLine]
+or highway = service
+pass1_texture = white.png
+pass1_color = #b0b0b0ff
+pass1_half_stroke_phys_mm=1500
+pass1_half_stroke_px_dec = 0
+pass2_texture = white.png
+pass2_color = #ffffffff
+pass2_half_stroke_phys_mm=900
+pass2_half_stroke_px_dec = 0
+
+[StyleLine]
+or highway = service
+and bridge = yes, viaduct, movable
+pass1_texture = white.png
+pass1_color = #000000
+pass1_half_stroke_phys_mm=1500
+pass1_half_stroke_px_dec = 0
+pass2_texture = white.png
+pass2_color = #ffffffff
+pass2_half_stroke_phys_mm=750
+pass2_half_stroke_px_dec = 0
+
+[StyleLine]
+or highway = service
+and tunnel = yes, building_passage
+pass1_texture = line/dash4-2x5_nn.png
+pass1_color = #b0b0b0ff
+pass1_half_stroke_phys_mm=1500
+pass1_half_stroke_px_dec = 0
+pass2_texture = white.png
+pass2_color = #f2f2f2ff
+pass2_half_stroke_phys_mm=900
+pass2_half_stroke_px_dec = 0
+
+
+;---------------Pedestrian-----------------
+
+[StyleLine]
+or highway = pedestrian
+and not area = yes
+and not place = square
+and not type = multipolygon
+pass1_texture = white.png
+pass1_color = #909090
+pass1_half_stroke_phys_mm=2500
+pass1_half_stroke_px_dec = 0
+pass2_texture = white.png
+pass2_color = #dddde8
+pass2_half_stroke_phys_mm=1900
+pass2_half_stroke_px_dec = 0
+
+[StyleLine]
+or highway = pedestrian
+and not area = yes
+and not place = square
+and not type = multipolygon
+and bridge = yes, viaduct, movable
+pass1_texture = white.png
+pass1_color = #000000
+pass1_half_stroke_phys_mm=2500
+pass1_half_stroke_px_dec = 0
+pass2_texture = white.png
+pass2_color = #dddde8
+pass2_half_stroke_phys_mm=1750
+pass2_half_stroke_px_dec = 0
+
+[StyleLine]
+or highway = pedestrian
+and not area = yes
+and not place = square
+and not type = multipolygon
+and tunnel = yes, building_passage
+pass1_texture = line/dash4-2x5_nn.png
+pass1_color = #909090
+pass1_half_stroke_phys_mm=2500
+pass1_half_stroke_px_dec = 0
+pass2_texture = white.png
+pass2_color = #dddde8
+pass2_half_stroke_phys_mm=1900
+pass2_half_stroke_px_dec = 0
+
+
+;--------Living Street-----------------
+
+[StyleLine]
+or highway = living_street
+pass1_texture = white.png
+pass1_color = #b0b0b0ff
+pass1_half_stroke_phys_mm=2500
+pass1_half_stroke_px_dec = 0
+pass2_texture = white.png
+pass2_color = #edededff
+pass2_half_stroke_phys_mm=1900
+pass2_half_stroke_px_dec = 0
+
+[StyleLine]
+or highway = living_street
+and bridge = yes, viaduct, movable
+pass1_texture = white.png
+pass1_color = #000000
+pass1_half_stroke_phys_mm=2500
+pass1_half_stroke_px_dec = 0
+pass2_texture = white.png
+pass2_color = #edededff
+pass2_half_stroke_phys_mm=1750
+pass2_half_stroke_px_dec = 0
+
+[StyleLine]
+or highway = living_street
+and tunnel = yes, building_passage
+pass1_texture = line/dash4-2x5_nn.png
+pass1_color = #b0b0b0ff
+pass1_half_stroke_phys_mm=2500
+pass1_half_stroke_px_dec = 0
+pass2_texture = white.png
+pass2_color = #edededff
+pass2_half_stroke_phys_mm=1900
+pass2_half_stroke_px_dec = 0
+
+
+;--------Raceway-----------------
+
+[StyleLine]
+or highway = raceway
+pass1_texture = white.png
+pass1_color = #00000000
+pass1_half_stroke_phys_mm=0
+pass1_half_stroke_px_dec = 0
+pass2_texture = white.png
+pass2_color = #ffc0cb
+pass2_half_stroke_phys_mm=600
+pass2_half_stroke_px_dec = 0
+
+[StyleLine]
+or highway = raceway
+and bridge = yes, viaduct, movable
+pass1_texture = white.png
+pass1_color = #00000000
+pass1_half_stroke_phys_mm=0
+pass1_half_stroke_px_dec = 0
+pass2_texture = white.png
+pass2_color = #ffc0cb
+pass2_half_stroke_phys_mm=600
+pass2_half_stroke_px_dec = 0
+
+[StyleLine]
+or highway = raceway
+and tunnel = yes, building_passage
+pass1_texture = white.png
+pass1_color = #00000000
+pass1_half_stroke_phys_mm=0
+pass1_half_stroke_px_dec = 0
+pass2_texture = white.png
+pass2_color = #ffc0cb
+pass2_half_stroke_phys_mm=600
+pass2_half_stroke_px_dec = 0
+
+
+;--------Steps------------------------
+
+[StyleLine]
+or highway = steps
+pass1_texture = white.png
+pass1_color = #ffffff66
+pass1_half_stroke_phys_mm=750
+pass1_half_stroke_px_dec = 0
+pass2_texture = line/dash2-1x3_nn.png
+pass2_color = #fa8072
+pass2_half_stroke_phys_mm=500
+pass2_half_stroke_px_dec = 0
+
+[StyleLine]
+or highway = steps
+and bridge = yes, viaduct, movable
+pass1_texture = line/path_bridge_background_nn.png
+pass1_color = #ffffff
+pass1_half_stroke_phys_mm=750
+pass1_half_stroke_px_dec = 0
+pass2_texture = line/dash2-1x3_nn.png
+pass2_color = #fa8072
+pass2_half_stroke_phys_mm=500
+pass2_half_stroke_px_dec = 0
+
+[StyleLine]
+or highway = steps
+and tunnel = yes, building_passage
+pass1_texture = line/path_tunnel_background_nn.png
+pass1_color = #ffffff
+pass1_half_stroke_phys_mm=750
+pass1_half_stroke_px_dec = 0
+pass2_texture = line/dash2-1x3_nn.png
+pass2_color = #fa8072
+pass2_half_stroke_phys_mm=500
+pass2_half_stroke_px_dec = 0
+
+
+;--------Bridleway------------------------
+
+[StyleLine]
+or highway = bridleway
+pass1_texture = white.png
+pass1_color = #ffffff66
+pass1_half_stroke_phys_mm=750
+pass1_half_stroke_px_dec = 0
+pass2_texture = line/dash4-2x4_nn.png
+pass2_color = #008000
+pass2_half_stroke_phys_mm=500
+pass2_half_stroke_px_dec = 0
+
+[StyleLine]
+or highway = bridleway
+and bridge = yes, viaduct, movable
+pass1_texture = line/path_bridge_background_nn.png
+pass1_color = #ffffff
+pass1_half_stroke_phys_mm=750
+pass1_half_stroke_px_dec = 0
+pass2_texture = line/dash4-2x4_nn.png
+pass2_color = #008000
+pass2_half_stroke_phys_mm=500
+pass2_half_stroke_px_dec = 0
+
+[StyleLine]
+or highway = bridleway
+and tunnel = yes, building_passage
+pass1_texture = line/path_tunnel_background_nn.png
+pass1_color = #ffffff
+pass1_half_stroke_phys_mm=750
+pass1_half_stroke_px_dec = 0
+pass2_texture = line/dash4-2x4_nn.png
+pass2_color = #008000
+pass2_half_stroke_phys_mm=500
+pass2_half_stroke_px_dec = 0
+
+
+;--------footway, path------------------------
+
+[StyleLine]
+or highway = footway, path
+pass1_texture = white.png
+pass1_color = #ffffff66
+pass1_half_stroke_phys_mm=750
+pass1_half_stroke_px_dec = 0
+pass2_texture = line/dash4-2x2_nn.png
+pass2_color = #fa8072
+pass2_half_stroke_phys_mm=500
+pass2_half_stroke_px_dec = 0
+
+[StyleLine]
+or highway = footway, path
+and bridge = yes, viaduct, movable
+pass1_texture = line/path_bridge_background_nn.png
+pass1_color = #ffffff
+pass1_half_stroke_phys_mm=750
+pass1_half_stroke_px_dec = 0
+pass2_texture = line/dash4-2x2_nn.png
+pass2_color = #fa8072
+pass2_half_stroke_phys_mm=500
+pass2_half_stroke_px_dec = 0
+
+[StyleLine]
+or highway = footway, path
+and tunnel = yes, building_passage
+pass1_texture = line/path_tunnel_background_nn.png
+pass1_color = #ffffff
+pass1_half_stroke_phys_mm=750
+pass1_half_stroke_px_dec = 0
+pass2_texture = line/dash4-2x2_nn.png
+pass2_color = #fa8072
+pass2_half_stroke_phys_mm=500
+pass2_half_stroke_px_dec = 0
+
+
+;--------cycleway------------------------
+
+[StyleLine]
+or highway = cycleway
+or bicycle_road = yes
+pass1_texture = white.png
+pass1_color = #ffffff66
+pass1_half_stroke_phys_mm=750
+pass1_half_stroke_px_dec = 0
+pass2_texture = line/dash4-2x2_nn.png
+pass2_color = #0000ff
+pass2_half_stroke_phys_mm=500
+pass2_half_stroke_px_dec = 0
+
+[StyleLine]
+or highway = cycleway
+or bicycle_road = yes
+and bridge = yes, viaduct, movable
+pass1_texture = line/path_bridge_background_nn.png
+pass1_color = #ffffff
+pass1_half_stroke_phys_mm=750
+pass1_half_stroke_px_dec = 0
+pass2_texture = line/dash4-2x2_nn.png
+pass2_color = #0000ff
+pass2_half_stroke_phys_mm=500
+pass2_half_stroke_px_dec = 0
+
+[StyleLine]
+or highway = cycleway
+or bicycle_road = yes
+and tunnel = yes, building_passage
+pass1_texture = line/path_tunnel_background_nn.png
+pass1_color = #ffffff
+pass1_half_stroke_phys_mm=750
+pass1_half_stroke_px_dec = 0
+pass2_texture = line/dash4-2x2_nn.png
+pass2_color = #0000ff
+pass2_half_stroke_phys_mm=500
+pass2_half_stroke_px_dec = 0
+
+
+;--------Track-----------------
+
+[StyleLine]
+or highway = track
+pass1_texture = white.png
+pass1_color = #ffffff
+pass1_half_stroke_phys_mm=750
+pass1_half_stroke_px_dec = 0
+pass2_texture = line/dash4-2x2_nn.png
+pass2_color = #996600
+pass2_half_stroke_phys_mm=500
+pass2_half_stroke_px_dec = 0
+
+[StyleLine]
+or highway = track
+and bridge = yes, viaduct, movable
+pass1_texture = line/path_bridge_background_nn.png
+pass1_color = #ffffff
+pass1_half_stroke_phys_mm=750
+pass1_half_stroke_px_dec = 0
+pass2_texture = line/dash4-2x2_nn.png
+pass2_color = #996600
+pass2_half_stroke_phys_mm=500
+pass2_half_stroke_px_dec = 0
+
+[StyleLine]
+or highway = track
+and tunnel = yes, building_passage
+pass1_texture = line/path_tunnel_background_nn.png
+pass1_color = #ffffff
+pass1_half_stroke_phys_mm=750
+pass1_half_stroke_px_dec = 0
+pass2_texture = line/dash4-2x2_nn.png
+pass2_color = #996600
+pass2_half_stroke_phys_mm=500
+pass2_half_stroke_px_dec = 0
+
+
+;--------Runway-----------------
+
+[StyleLine]
+or aeroway = runway
+and not area = yes
+pass1_texture = white.png
+pass1_color = #00000000
+pass1_half_stroke_phys_mm= 0
+pass1_half_stroke_px_dec = 0
+pass2_texture = white.png
+pass2_color = #bbbbcc
+pass2_half_stroke_phys_mm=12000
+pass2_half_stroke_px_dec = 0
+
+[StyleLine]
+or aeroway = runway
+and not area = yes
+and bridge = yes, viaduct, movable
+pass1_texture = white.png
+pass1_color = #000000
+pass1_half_stroke_phys_mm=12700
+pass1_half_stroke_px_dec = 0
+pass2_texture = white.png
+pass2_color = #bbbbcc
+pass2_half_stroke_phys_mm=12000
+pass2_half_stroke_px_dec = 0
+
+[StyleLine]
+or aeroway = runway
+and not area = yes
+and tunnel = yes, building_passage
+pass1_texture = white.png
+pass1_color = #00000000
+pass1_half_stroke_phys_mm=12000
+pass1_half_stroke_px_dec = 0
+pass2_texture = white.png
+pass2_color = #bbbbcc
+pass2_half_stroke_phys_mm=12000
+pass2_half_stroke_px_dec = 0
+
+;--------Taxiway-----------------
+
+[StyleLine]
+or aeroway = taxiway
+and not area = yes
+pass1_texture = white.png
+pass1_color = #00000000
+pass1_half_stroke_phys_mm= 0
+pass1_half_stroke_px_dec = 0
+pass2_texture = white.png
+pass2_color = #bbbbcc
+pass2_half_stroke_phys_mm=6000
+pass2_half_stroke_px_dec = 0
+
+[StyleLine]
+or aeroway = taxiway
+and not area = yes
+and bridge = yes, viaduct, movable
+pass1_texture = white.png
+pass1_color = #000000
+pass1_half_stroke_phys_mm=6700
+pass1_half_stroke_px_dec = 0
+pass2_texture = white.png
+pass2_color = #bbbbcc
+pass2_half_stroke_phys_mm=6000
+pass2_half_stroke_px_dec = 0
+
+[StyleLine]
+or aeroway = taxiway
+and not area = yes
+and tunnel = yes, building_passage
+pass1_texture = white.png
+pass1_color = #00000000
+pass1_half_stroke_phys_mm=6000
+pass1_half_stroke_px_dec = 0
+pass2_texture = white.png
+pass2_color = #bbbbcc
+pass2_half_stroke_phys_mm=6000
+pass2_half_stroke_px_dec = 0
+
+
+
+;---------------------------------------------------------TODO----------------------------
+;--------Construction-----------------
+
+;[StyleLine]
+;and highway = construction
+;and construction = motorway, motorway_link
+;pass1_texture = white.png
+;pass1_color = #ffffffff
+;pass1_half_stroke_phys_mm=3000
+;pass1_half_stroke_px_dec = 0
+;pass2_texture = line/construction_nn.png
+;pass2_color = #808080ff
+;pass2_half_stroke_phys_mm=3000
+;pass2_half_stroke_px_dec = 0
+
+;----Barriers---------------------
+;-----------Ditch, Guard_rail, Fence, Handrail, Wall, Retaining_wall----------
+;[StyleLine]
+;or barrier = ditch, guard_rail, fence, handrail, wall, retaining_wall
+;pass1_texture = white.png
+;pass1_color = #00000000
+;pass1_half_stroke_phys_mm= 0
+;pass1_half_stroke_px_dec = 0
+;pass2_texture = white.png
+;pass2_color = #808080ff
+;pass2_half_stroke_phys_mm=100
+;pass2_half_stroke_px_dec = 0
+
+
+

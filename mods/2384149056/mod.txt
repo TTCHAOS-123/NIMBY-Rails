@@ -1,0 +1,58 @@
+[ModMeta]
+schema=1
+name=SP1900 MTR 130KMH
+author=CTX
+desc=SP1900 MTR 130KMH
+version=1.0.1
+
+[TrainUnit]
+schema=1
+id=SP1900 MTR 130KMH-car
+name_loc=SP1900 MTR 130KMH
+name_en=SP1900 MTR 130KMH
+length=19
+width=3.1
+max_speed=130
+power=190
+empty_mass=8000
+price=1000000
+max_pax=320
+cost_per_km_per_pax=0.05
+cost_per_day=90
+tex_base=SP1900 MTR 130KMH/car_1.png
+tex_top=SP1900 MTR 130KMH/car_1.png
+tex_decors=SP1900 MTR 130KMH/car_1.png
+tex_m_width=30
+tex_m_height=3.75
+
+[TrainUnit]
+schema=1
+id=SP1900 MTR 130KMH_head
+name_loc=SP1900 MTR 130KMH
+name_en=SP1900 MTR 130KMH
+length=20.2
+width=3.1
+max_speed=130
+power=144
+empty_mass=8000
+price=1000000
+max_pax=320
+cost_per_km_per_pax=0.05
+cost_per_day=90
+tex_base=SP1900 MTR 130KMH/loco_1.png
+tex_top=SP1900 MTR 130KMH/loco_1.png
+tex_decors=SP1900 MTR 130KMH/loco_1.png
+tex_m_width=30
+tex_m_height=3.75
+
+[TrainMultipleUnit]
+schema=1
+id=SP1900 MTR 130KMH
+name_loc=SP1900 MTR 130KMH
+name_en=SP1900 MTR 130KMH
+head_id=SP1900 MTR 130KMH_head
+car_id=SP1900 MTR 130KMH-car
+tail_id=SP1900 MTR 130KMH_head
+tail_flip=true
+min_cars=4
+max_cars=12

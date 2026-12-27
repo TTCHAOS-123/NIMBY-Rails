@@ -1,0 +1,61 @@
+[ModMeta]
+schema = 1
+name = OpenRailwayMap Electrification
+author = L8Purple
+desc = Shows whether rail is electrified and what type of electrification it has. Red is overhead wire, purpe is 3rd rail, pink is ground level power supply and blue is 4th rail.
+version = 1.4.0
+
+[StyleLine]
+or railway = rail
+or railway = subway
+or railway = tram 
+or railway = light_rail
+visual_layer_bias = 5
+pass1_color = #00000000
+pass2_color = #ffff33ff
+pass2_half_stroke_px_dec=10
+
+[StyleLine]
+or railway = rail
+or railway = subway
+or railway = tram 
+or railway = light_rail
+and electrified = contact_line
+visual_layer_bias = 5
+pass1_color = #00000000
+pass2_color = #ff0000ff
+pass2_half_stroke_px_dec=10
+
+[StyleLine]
+or railway = rail
+or railway = subway
+or railway = tram 
+or railway = light_rail
+and electrified = rail
+visual_layer_bias = 5
+pass1_color = #00000000
+pass2_color = #9933ffff
+pass2_half_stroke_px_dec=10
+
+[StyleLine]
+or railway = rail
+or railway = subway
+or railway = tram 
+or railway = light_rail
+and electrified = ground-level_power_supply
+visual_layer_bias = 5
+pass1_color = #00000000
+pass2_color = #ff33ccff
+pass2_half_stroke_px_dec=10
+
+[StyleLine]
+or railway = rail
+or railway = subway
+or railway = tram 
+or railway = light_rail
+and electrified = 4th_rail
+visual_layer_bias = 5
+pass1_color = #00000000
+pass2_color = #3366ffff
+pass2_half_stroke_px_dec=10
+

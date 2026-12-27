@@ -1,0 +1,737 @@
+[ModMeta]
+schema=1
+name=Road Network by adlet
+author=adlet
+desc=roads and certain other objects in asphalt gray
+version=1.0.0
+signature=jjekjrkewjkewjrkjrke
+
+
+;===========================================================================================================
+;Airports
+
+
+;Style Meshes---------------------
+
+[StyleMesh]
+or aeroway = apron
+texture = default/white.png
+color = #dadae0
+
+[StyleMesh]
+or aeroway = aerodrome
+texture = default/white.png
+color = #e9e7e2
+
+[StyleMesh]
+or aeroway = heliport, taxilane
+or landuse = greenfield
+display = false
+
+
+;--------Runway-----------------
+
+[StyleLine]
+or aeroway = runway
+and not area = yes
+pass1_texture = default/white.png
+pass2_texture = default/white_ptt.png
+pass1_color = #d0d0d0ff
+pass2_color = #afafafff
+pass1_half_stroke_phys_mm=16000
+pass2_half_stroke_phys_mm=15500
+
+[StyleLine]
+or aeroway = runway
+and not area = yes
+and bridge = yes, viaduct, movable
+pass1_texture = default/white.png
+pass2_texture = default/white_ptt.png
+pass1_color = #000000
+pass2_color = #afafafff
+pass1_half_stroke_phys_mm=16000
+pass2_half_stroke_phys_mm=15500
+
+[StyleLine]
+or aeroway = runway
+and not area = yes
+and tunnel = yes
+pass1_texture = default/white.png
+pass2_texture = default/white_ptt.png
+pass1_color = #00000000
+pass2_color = #afafafff
+pass1_half_stroke_phys_mm=16000
+pass2_half_stroke_phys_mm=15500
+
+;--------Taxiway-----------------
+
+[StyleLine]
+or aeroway = taxiway
+and not area = yes
+pass1_texture = default/white.png
+pass2_texture = default/white_ptt.png
+pass1_color = #00000000
+pass2_color = #afafafff
+pass1_half_stroke_phys_mm=13000
+pass2_half_stroke_phys_mm=12000
+
+[StyleLine]
+or aeroway = taxiway
+and not area = yes
+and bridge = yes, viaduct, movable
+pass1_texture = default/white.png
+pass2_texture = default/white_ptt.png
+pass1_color = #000000
+pass2_color = #afafafff
+pass1_half_stroke_phys_mm=13000
+pass2_half_stroke_phys_mm=12000
+
+[StyleLine]
+or aeroway = taxiway
+and not area = yes
+and tunnel = yes
+pass1_texture = default/white.png
+pass2_texture = default/white_ptt.png
+pass1_color = #00000000
+pass2_color = #afafafff
+pass1_half_stroke_phys_mm=13000
+pass2_half_stroke_phys_mm=12000
+
+
+;===========================================================================================================
+;----Miscellaneous------------------------
+
+;[StyleMesh]
+or type = multipolygon
+and surface = asphalt
+texture = default/white_ptt.png
+color = #abababff
+
+;=============================================
+;fences
+
+[StyleLine]
+or barrier = fence
+pass1_texture = default/fence_shade.png
+pass2_texture = default/fence.png
+pass1_color = #777777ff
+pass2_color = #a1a093ff
+pass1_half_stroke_phys_mm = 240
+pass2_half_stroke_phys_mm = 140
+
+[StyleLine]
+or barrier = wall
+pass1_texture = default/wall_shade.png
+pass2_texture = default/white.png
+pass1_color = #ffffffff
+pass2_color = #8c867fff
+pass1_half_stroke_phys_mm = 470
+pass2_half_stroke_phys_mm = 400
+
+
+
+;===========================================================================================================
+;----Roads------------------------
+
+;=============================================
+;primary, secondary, trunk, motorway, tertiary, unclassified - 2 lanes or unspecified
+
+[StyleLine]
+or highway = primary, secondary, trunk, motorway, tertiary, unclassified
+pass2_texture = default/white_ptt.png
+pass1_color = #d0d0d0ff
+pass2_color = #aaaaaaff
+pass1_half_stroke_phys_mm = 5000
+pass2_half_stroke_phys_mm = 4000
+
+[StyleLine]
+or highway = primary, secondary, trunk, motorway, tertiary, road, unclassified
+and bridge = yes, viaduct, movable
+pass1_texture = default/white_bridge_ptt.png
+pass2_texture = default/white_ptt.png
+pass2_color = #aaaaaaff
+pass1_half_stroke_phys_mm = 5600
+pass2_half_stroke_phys_mm = 4000
+
+[StyleLine]
+or highway = primary, secondary, trunk, motorway, tertiary, road, unclassified
+and layer = 1, 2, 3, 4, 5
+pass1_texture = default/white_bridge_ptt.png
+pass2_texture = default/white_ptt.png
+pass2_color = #aaaaaaff
+pass1_half_stroke_phys_mm = 5600
+pass2_half_stroke_phys_mm = 4000
+
+[StyleLine]
+or highway = primary, secondary, trunk, motorway, tertiary, unclassified
+and tunnel = yes, building_passage
+pass2_texture = default/white_ptt.png
+pass1_color = #555555ff
+pass2_color = #777777ff
+pass1_half_stroke_phys_mm = 5000
+pass2_half_stroke_phys_mm = 4000
+
+[StyleLine]
+or highway = primary, secondary, trunk, motorway, tertiary, unclassified
+and layer = -1, -2, -3, -4, -5
+pass2_texture = default/white_ptt.png
+pass1_color = #555555ff
+pass2_color = #777777ff
+pass1_half_stroke_phys_mm = 5000
+pass2_half_stroke_phys_mm = 4000
+
+;=============================================
+;primary_link, secondary_link, trunk_link, motorway_link, road, service, residential - 1 lane or unspecified
+
+[StyleLine]
+or highway = primary_link, secondary_link, trunk_link, motorway_link, road, service, residential
+pass2_texture = default/white_ptt.png
+pass1_color = #d0d0d0ff
+pass2_color = #aaaaaaff
+pass1_half_stroke_phys_mm = 2800
+pass2_half_stroke_phys_mm = 2200
+
+[StyleLine]
+or highway = primary_link, secondary_link, trunk_link, motorway_link, road, service, residential
+and bridge = yes, viaduct, movable
+pass1_texture = default/white_bridge_ptt.png
+pass2_texture = default/white_ptt.png
+pass2_color = #aaaaaaff
+pass1_half_stroke_phys_mm = 4060
+pass2_half_stroke_phys_mm = 2900
+
+[StyleLine]
+or highway = primary_link, secondary_link, trunk_link, motorway_link, road, service, residential
+and layer = 1, 2, 3, 4, 5
+pass1_texture = default/white_bridge_ptt.png
+pass2_texture = default/white_ptt.png
+pass2_color = #aaaaaaff
+pass1_half_stroke_phys_mm = 4060
+pass2_half_stroke_phys_mm = 2900
+
+[StyleLine]
+or highway = primary_link, secondary_link, trunk_link, motorway_link, road, service, residential
+and tunnel = yes
+pass2_texture = default/white_ptt.png
+pass1_color = #555555ff
+pass2_color = #777777ff
+pass1_half_stroke_phys_mm = 3100
+pass2_half_stroke_phys_mm = 2200
+
+[StyleLine]
+or highway = primary_link, secondary_link, trunk_link, motorway_link, road, service, residential
+and layer = -1, -2, -3, -4, -5
+pass2_texture = default/white_ptt.png
+pass1_color = #555555ff
+pass2_color = #777777ff
+pass1_half_stroke_phys_mm = 3100
+pass2_half_stroke_phys_mm = 2200
+
+;=============================================
+;pedestrian - 1 lane
+
+[StyleLine]
+or highway = pedestrian 
+pass1_texture = default/white_border.png
+pass2_texture = default/white.png
+pass1_color = #b8b8b8ff
+pass2_color = #b8b8b8ff
+pass1_half_stroke_phys_mm = 2350
+pass2_half_stroke_phys_mm = 2200
+visual_layer_bias = -1
+
+[StyleLine]
+or highway = pedestrian 
+and bridge = yes, viaduct, movable
+pass1_texture = default/white_fw_bridge_ptt.png
+pass2_texture = default/white.png
+pass1_color = #ffffffff
+pass2_color = #b8b8b8ff
+pass1_half_stroke_phys_mm = 4060
+pass2_half_stroke_phys_mm = 2900
+visual_layer_bias = 1
+
+[StyleLine]
+or highway = pedestrian 
+and layer = 1, 2, 3, 4, 5
+pass1_texture = default/white_fw_bridge_ptt.png
+pass2_texture = default/white.png
+pass1_color = #ffffffff
+pass2_color = #b8b8b8ff
+pass1_half_stroke_phys_mm = 4060
+pass2_half_stroke_phys_mm = 2900
+visual_layer_bias = 1
+
+[StyleLine]
+or highway = pedestrian 
+and tunnel = yes
+pass2_texture = default/white.png
+pass1_color = #555555ff
+pass2_color = #777777ff
+pass1_half_stroke_phys_mm = 3100
+pass2_half_stroke_phys_mm = 2200
+
+[StyleLine]
+or highway = pedestrian 
+and layer = -1, -2, -3, -4, -5
+pass2_texture = default/white.png
+pass1_color = #555555ff
+pass2_color = #777777ff
+pass1_half_stroke_phys_mm = 3100
+pass2_half_stroke_phys_mm = 2200
+
+;=============================================
+;tertiary_link, living_street - narrow lane
+
+[StyleLine]
+or highway = tertiary_link, living_street
+pass2_texture = default/white_ptt.png
+pass1_color = #d0d0d0ff
+pass2_color = #aaaaaaff
+pass1_half_stroke_phys_mm = 2300
+pass2_half_stroke_phys_mm = 1500
+pass1_half_stroke_px_dec = 0
+
+[StyleLine]
+or highway = tertiary_link, living_street
+and bridge = yes, viaduct, movable
+pass1_texture = default/white_bridge_ptt.png
+pass2_texture = default/white_ptt.png
+pass2_color = #aaaaaaff
+pass1_half_stroke_phys_mm = 2100
+pass2_half_stroke_phys_mm = 1500
+pass1_half_stroke_px_dec = 0
+
+[StyleLine]
+or highway = tertiary_link, living_street
+and layer = 1, 2, 3, 4, 5
+pass1_texture = default/white_bridge_ptt.png
+pass2_texture = default/white_ptt.png
+pass2_color = #aaaaaaff
+pass1_half_stroke_phys_mm = 2100
+pass2_half_stroke_phys_mm = 1500
+pass1_half_stroke_px_dec = 0
+
+[StyleLine]
+or highway = tertiary_link, living_street
+and tunnel = yes
+pass2_texture = default/white_ptt.png
+pass1_color = #555555ff
+pass2_color = #777777ff
+pass1_half_stroke_phys_mm = 2300
+pass2_half_stroke_phys_mm = 1500
+pass1_half_stroke_px_dec = 0
+
+[StyleLine]
+or highway = tertiary_link, living_street
+and layer = -1, -2, -3, -4, -5
+pass2_texture = default/white_ptt.png
+pass1_color = #555555ff
+pass2_color = #777777ff
+pass1_half_stroke_phys_mm = 2300
+pass2_half_stroke_phys_mm = 1500
+pass1_half_stroke_px_dec = 0
+
+;=============================================
+;1 lane
+
+[StyleLine]
+or highway = primary, secondary, trunk, motorway, tertiary, unclassified, primary_link, secondary_link, trunk_link, motorway_link, tertiary_link, road, service, residential
+and lanes = 1
+pass2_texture = default/white_ptt.png
+pass1_color = #d0d0d0ff
+pass2_color = #aaaaaaff
+pass1_half_stroke_phys_mm = 2800
+pass2_half_stroke_phys_mm = 2200
+
+[StyleLine]
+or highway = primary, secondary, trunk, motorway, tertiary, unclassified, primary_link, secondary_link, trunk_link, motorway_link, tertiary_link, road, service, residential
+and lanes = 1
+and bridge = yes, viaduct, movable
+pass1_texture = default/white_bridge_ptt.png
+pass2_texture = default/white_ptt.png
+pass2_color = #aaaaaaff
+pass1_half_stroke_phys_mm = 4060
+pass2_half_stroke_phys_mm = 2900
+
+[StyleLine]
+or highway = primary, secondary, trunk, motorway, tertiary, unclassified, primary_link, secondary_link, trunk_link, motorway_link, tertiary_link, road, service, residential
+and lanes = 1
+and layer = 1, 2, 3, 4, 5
+pass1_texture = default/white_bridge_ptt.png
+pass2_texture = default/white_ptt.png
+pass2_color = #aaaaaaff
+pass1_half_stroke_phys_mm = 4060
+pass2_half_stroke_phys_mm = 2900
+
+[StyleLine]
+or highway = primary, secondary, trunk, motorway, tertiary, unclassified, primary_link, secondary_link, trunk_link, motorway_link, tertiary_link, road, service, residential
+and lanes = 1
+and tunnel = yes
+pass2_texture = default/white_ptt.png
+pass1_color = #555555ff
+pass2_color = #777777ff
+pass1_half_stroke_phys_mm = 3100
+pass2_half_stroke_phys_mm = 2200
+
+[StyleLine]
+or highway = primary, secondary, trunk, motorway, tertiary, unclassified, primary_link, secondary_link, trunk_link, motorway_link, tertiary_link, road, service, residential
+and lanes = 1
+and layer = -1, -2, -3, -4, -5
+pass2_texture = default/white_ptt.png
+pass1_color = #555555ff
+pass2_color = #777777ff
+pass1_half_stroke_phys_mm = 3100
+pass2_half_stroke_phys_mm = 2200
+
+;=============================================
+;2 lanes
+
+[StyleLine]
+or highway = primary_link, secondary_link, trunk_link, motorway_link, tertiary_link, road, service, residential, living_street
+and lanes = 2
+pass2_texture = default/white_ptt.png
+pass1_color = #d0d0d0ff
+pass2_color = #aaaaaaff
+pass1_half_stroke_phys_mm = 5000
+pass2_half_stroke_phys_mm = 4000
+
+[StyleLine]
+or highway = primary_link, secondary_link, trunk_link, motorway_link, tertiary_link, road, service, residential, living_street
+and lanes = 2
+and bridge = yes, viaduct, movable
+pass1_texture = default/white_bridge_ptt.png
+pass2_texture = default/white_ptt.png
+pass2_color = #aaaaaaff
+pass1_half_stroke_phys_mm = 5600
+pass2_half_stroke_phys_mm = 4000
+
+[StyleLine]
+or highway = primary_link, secondary_link, trunk_link, motorway_link, tertiary_link, road, service, residential, living_street
+and lanes = 2
+and layer = 1, 2, 3, 4, 5
+pass1_texture = default/white_bridge_ptt.png
+pass2_texture = default/white_ptt.png
+pass2_color = #aaaaaaff
+pass1_half_stroke_phys_mm = 5600
+pass2_half_stroke_phys_mm = 4000
+
+[StyleLine]
+or highway = primary_link, secondary_link, trunk_link, motorway_link, tertiary_link, road, service, residential, living_street
+and lanes = 2
+and tunnel = yes, building_passage
+pass2_texture = default/white_ptt.png
+pass1_color = #555555ff
+pass2_color = #777777ff
+pass1_half_stroke_phys_mm = 5000
+pass2_half_stroke_phys_mm = 4000
+
+[StyleLine]
+or highway = primary_link, secondary_link, trunk_link, motorway_link, tertiary_link, road, service, residential, living_street
+and lanes = 2
+and layer = -1, -2, -3, -4, -5
+pass2_texture = default/white_ptt.png
+pass1_color = #555555ff
+pass2_color = #777777ff
+pass1_half_stroke_phys_mm = 5000
+pass2_half_stroke_phys_mm = 4000
+
+;=============================================
+;3 lanes
+
+[StyleLine]
+or highway = primary, secondary, trunk, motorway, tertiary, unclassified, primary_link, secondary_link, trunk_link, motorway_link, tertiary_link, residential 
+and lanes = 3
+pass2_texture = default/white_ptt.png
+pass1_color = #d0d0d0ff
+pass2_color = #aaaaaaff
+pass1_half_stroke_phys_mm = 6000
+pass2_half_stroke_phys_mm = 5000
+
+[StyleLine]
+or highway = primary, secondary, trunk, motorway, tertiary, unclassified, primary_link, secondary_link, trunk_link, motorway_link, tertiary_link, residential
+and lanes = 3
+and bridge = yes, viaduct, movable
+pass1_texture = default/white_bridge_ptt.png
+pass2_texture = default/white_ptt.png
+pass2_color = #aaaaaaff
+pass1_half_stroke_phys_mm = 7100
+pass2_half_stroke_phys_mm = 5000
+
+[StyleLine]
+or highway = primary, secondary, trunk, motorway, tertiary, unclassified, primary_link, secondary_link, trunk_link, motorway_link, tertiary_link, residential
+and lanes = 3
+and layer = 1, 2, 3, 4, 5
+pass1_texture = default/white_bridge_ptt.png
+pass2_texture = default/white_ptt.png
+pass2_color = #aaaaaaff
+pass1_half_stroke_phys_mm = 7100
+pass2_half_stroke_phys_mm = 5000
+
+[StyleLine]
+or highway = primary, secondary, trunk, motorway, tertiary, unclassified, primary_link, secondary_link, trunk_link, motorway_link, tertiary_link, residential
+and lanes = 3
+and tunnel = yes, building_passage
+pass2_texture = default/white_ptt.png
+pass1_color = #555555ff
+pass2_color = #777777ff
+pass1_half_stroke_phys_mm = 6000
+pass2_half_stroke_phys_mm = 5000
+
+[StyleLine]
+or highway = primary, secondary, trunk, motorway, tertiary, unclassified, primary_link, secondary_link, trunk_link, motorway_link, tertiary_link, residential
+and lanes = 3
+and layer = -1, -2, -3, -4, -5
+pass2_texture = default/white_ptt.png
+pass1_color = #555555ff
+pass2_color = #777777ff
+pass1_half_stroke_phys_mm = 6000
+pass2_half_stroke_phys_mm = 5000
+
+;=============================================
+;4 lanes
+
+[StyleLine]
+or highway = primary, secondary, trunk, motorway, tertiary, unclassified, primary_link, secondary_link, trunk_link, motorway_link, tertiary_link, residential
+and lanes = 4
+pass2_texture = default/white_ptt.png
+pass1_color = #d0d0d0ff
+pass2_color = #aaaaaaff
+pass1_half_stroke_phys_mm = 7300
+pass2_half_stroke_phys_mm = 6800
+
+[StyleLine]
+or highway = primary, secondary, trunk, motorway, tertiary, unclassified, primary_link, secondary_link, trunk_link, motorway_link, tertiary_link, residential
+and lanes = 4
+and bridge = yes, viaduct, movable
+pass1_texture = default/white_bridge_ptt.png
+pass2_texture = default/white_ptt.png
+pass2_color = #aaaaaaff
+pass1_half_stroke_phys_mm = 11200
+pass2_half_stroke_phys_mm = 8000
+
+[StyleLine]
+or highway = primary, secondary, trunk, motorway, tertiary, unclassified, primary_link, secondary_link, trunk_link, motorway_link, tertiary_link, residential
+and lanes = 4
+and layer = 1, 2, 3, 4, 5
+pass1_texture = default/white_bridge_ptt.png
+pass2_texture = default/white_ptt.png
+pass2_color = #aaaaaaff
+pass1_half_stroke_phys_mm = 11200
+pass2_half_stroke_phys_mm = 8000
+
+[StyleLine]
+or highway = primary, secondary, trunk, motorway, tertiary, unclassified, primary_link, secondary_link, trunk_link, motorway_link, tertiary_link, residential
+and lanes = 4
+and tunnel = yes, building_passage
+pass2_texture = default/white_ptt.png
+pass1_color = #555555ff
+pass2_color = #777777ff
+pass1_half_stroke_phys_mm = 9000
+pass2_half_stroke_phys_mm = 8000
+
+[StyleLine]
+or highway = primary, secondary, trunk, motorway, tertiary, unclassified, primary_link, secondary_link, trunk_link, motorway_link, tertiary_link, residential
+and lanes = 4
+and layer = -1, -2, -3, -4, -5
+pass2_texture = default/white_ptt.png
+pass1_color = #555555ff
+pass2_color = #777777ff
+pass1_half_stroke_phys_mm = 9000
+pass2_half_stroke_phys_mm = 8000
+
+;=============================================
+;5+ lanes
+
+[StyleLine]
+or highway = primary, secondary, trunk, motorway, tertiary, unclassified, primary_link, secondary_link, trunk_link, motorway_link, tertiary_link, residential
+and lanes = 5, 6, 7, 8
+pass2_texture = default/white_ptt.png
+pass1_color = #d0d0d0ff
+pass2_color = #aaaaaaff
+pass1_half_stroke_phys_mm = 9000
+pass2_half_stroke_phys_mm = 8000
+
+[StyleLine]
+or highway = primary, secondary, trunk, motorway, tertiary, unclassified, primary_link, secondary_link, trunk_link, motorway_link, tertiary_link, residential
+and lanes = 5, 6, 7, 8
+and bridge = yes, viaduct, movable
+pass1_texture = default/white_bridge_ptt.png
+pass2_texture = default/white_ptt.png
+pass2_color = #aaaaaaff
+pass1_half_stroke_phys_mm = 8900
+pass2_half_stroke_phys_mm = 6300
+
+[StyleLine]
+or highway = primary, secondary, trunk, motorway, tertiary, unclassified, primary_link, secondary_link, trunk_link, motorway_link, tertiary_link, residential
+and lanes = 5, 6, 7, 8
+and layer = 1, 2, 3, 4, 5
+pass1_texture = default/white_bridge_ptt.png
+pass2_texture = default/white_ptt.png
+pass2_color = #aaaaaaff
+pass1_half_stroke_phys_mm = 8900
+pass2_half_stroke_phys_mm = 6300
+
+[StyleLine]
+or highway = primary, secondary, trunk, motorway, tertiary, unclassified, primary_link, secondary_link, trunk_link, motorway_link, tertiary_link, residential
+and lanes = 5, 6, 7, 8
+and tunnel = yes, building_passage
+pass2_texture = default/white_ptt.png
+pass1_color = #555555ff
+pass2_color = #777777ff
+pass1_half_stroke_phys_mm = 7300
+pass2_half_stroke_phys_mm = 6300
+
+[StyleLine]
+or highway = primary, secondary, trunk, motorway, tertiary, unclassified, primary_link, secondary_link, trunk_link, motorway_link, tertiary_link, residential
+and lanes = 5, 6, 7, 8
+and layer = -1, -2, -3, -4, -5
+pass2_texture = default/white_ptt.png
+pass1_color = #555555ff
+pass2_color = #777777ff
+pass1_half_stroke_phys_mm = 7300
+pass2_half_stroke_phys_mm = 6300
+
+
+
+;=============================================
+;track
+
+[StyleLine]
+and highway = track
+pass2_texture = default/white_tr_ptt.png
+pass1_half_stroke_phys_mm = 3100
+pass2_half_stroke_phys_mm = 2300
+pass1_color = #d0d0d0ff
+pass2_color = #c2bbadff
+visual_layer_bias = -1
+
+[StyleLine]
+and highway = track
+and bridge = yes, viaduct, movable
+pass1_texture = default/white_bridge_ptt.png
+pass2_texture = default/white_tr_ptt.png
+pass1_half_stroke_phys_mm = 3500
+pass2_half_stroke_phys_mm = 2600
+pass1_color = #d0d0d0ff
+pass2_color = #c2bbadff
+visual_layer_bias = +1
+
+[StyleLine]
+and highway = track
+and layer = 1, 2, 3, 4, 5
+pass1_texture = default/white_bridge_ptt.png
+pass2_texture = default/white_tr_ptt.png
+pass1_half_stroke_phys_mm = 3500
+pass2_half_stroke_phys_mm = 2600
+pass1_color = #d0d0d0ff
+pass2_color = #c2bbadff
+
+[StyleLine]
+and highway = track
+and tunnel = yes
+pass2_texture = default/white_tr_ptt.png
+pass1_half_stroke_phys_mm = 3100
+pass2_half_stroke_phys_mm = 2300
+pass1_color = #666666ff
+pass2_color = #8f8a7fff
+
+[StyleLine]
+and highway = track
+and layer = -1, -2, -3, -4, -5
+pass2_texture = default/white_tr_ptt.png
+pass1_half_stroke_phys_mm = 3100
+pass2_half_stroke_phys_mm = 2300
+pass1_color = #666666ff
+pass2_color = #8f8a7fff
+
+
+;==============================================================
+;footways
+
+
+[StyleLine]
+and highway = path
+pass2_texture = line/dash_nn.png
+pass2_half_stroke_phys_mm = 1000
+pass2_color = #e7e7e7ff
+visual_layer_bias = -1
+
+[StyleLine]
+and highway = footway
+and not footway = crossing
+pass1_texture = default/white_border.png
+pass2_texture = default/white.png
+pass1_half_stroke_phys_mm = 1600
+pass2_half_stroke_phys_mm = 1500
+pass1_color = #b8b8b8ff
+pass2_color = #b8b8b8ff
+visual_layer_bias = -1
+
+
+[StyleLine]
+and highway = steps
+pass2_texture = default/steps.png
+pass2_half_stroke_phys_mm = 1000
+pass2_color = #bbbbbbff
+visual_layer_bias = 1
+
+[StyleLine]
+and highway = footway
+and footway = crossing
+pass2_texture = line/zebra_nn.png
+pass2_half_stroke_phys_mm = 1500
+pass2_color = #f7f7f7ff
+visual_layer_bias = 1
+
+[StyleLine]
+and highway = footway
+and bridge = yes, viaduct, movable
+pass1_texture = default/white_fw_bridge_ptt.png
+pass2_texture = default/white.png
+pass1_half_stroke_phys_mm = 3200
+pass1_half_stroke_px_dec=0
+pass2_half_stroke_phys_mm = 2200
+pass1_color = #ddddddff
+pass2_color = #b8b8b8ff
+visual_layer_bias = 1
+
+[StyleLine]
+and highway = footway
+and layer = 1, 2, 3, 4, 5
+pass1_texture = default/white_fw_bridge_ptt.png
+pass2_texture = default/white.png
+pass1_half_stroke_phys_mm = 3200
+pass1_half_stroke_px_dec=0
+pass2_half_stroke_phys_mm = 2200
+pass1_color = #ddddddff
+pass2_color = #b8b8b8ff
+visual_layer_bias = 1
+
+[StyleLine]
+and highway = footway
+and tunnel = yes
+pass2_texture = default/white.png
+pass1_half_stroke_phys_mm = 3200
+pass2_half_stroke_phys_mm = 2200
+pass1_color = #666666ff
+pass2_color = #888888ff
+
+[StyleLine]
+or highway = pedestrian, footway
+and surface = paving_stones, sett
+and not tunnel = yes
+and not layer = -1, -2, -3, -4, -5
+pass2_color = #e0d2cfff
+
+
+;=============================================
+;building_passage
+
+[StyleLine]
+or highway = primary, secondary, trunk, motorway, tertiary, unclassified, primary_link, secondary_link, trunk_link, motorway_link, tertiary_link, road, service, residential, footway
+and tunnel = building_passage
+pass2_texture = default/bdg_pass.png
+pass1_color = #d0d0d0ff
+pass2_color = #8c8c8fff
+

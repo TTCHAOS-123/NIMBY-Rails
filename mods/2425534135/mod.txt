@@ -1,0 +1,84 @@
+[ModMeta]
+schema=1
+name=E200 Electric Locomotive Chu-kuang or Fu-hsing Passenger
+author=Simmon95562
+desc=
+version=2.0.0
+
+[TrainUnit]
+schema=2
+id=E200_head
+name_loc=E200_name_h
+name_en=E200 head
+length=17
+width=2.95
+max_speed=110
+power=280
+empty_mass=96000
+price=2100000
+max_pax=0
+cost_per_km_per_pax=0.05
+cost_per_day=42
+tex_base=E200Chukuang/loco_0.png
+tex_top=E200Chukuang/loco_2.png
+tex_decors=E200Chukuang/loco_1_0.png
+tex_m_width=30
+tex_m_height=3.75
+
+[TrainUnit]
+schema=2
+id=40FP10000_Chu-kuang_car
+name_loc=40FP10000_Chu-kuang_name_i
+name_en=40FP10000_Chu-kuang inner
+tags=standard,electric,coach,sitting,standing,locomotive
+length=20
+width=2.95
+max_speed=110
+power=0
+empty_mass=35003
+price=1900000
+max_pax=48
+cost_per_km_per_pax=0.05
+cost_per_day=42
+tex_base=E200Chukuang/car_0.png
+tex_top=E200Chukuang/car_2.png
+tex_decors=E200Chukuang/car_1_0.png
+tex_m_width=30
+tex_m_height=3.75
+
+[TrainUnit]
+schema=2
+id=40FP10000_Fu-hsing_car
+name_loc=40FP10000_Fu-hsing_name_i
+name_en=40FP10000_Fu-hsing inner
+tags=standard,electric,coach,sitting,standing,locomotive
+length=20
+width=2.95
+max_speed=110
+power=0
+empty_mass=35003
+price=1900000
+max_pax=48
+cost_per_km_per_pax=0.05
+cost_per_day=42
+tex_base=E200Chukuang/car_0.png
+tex_top=E200Chukuang/car_3.png
+tex_decors=E200Chukuang/car_1_0.png
+tex_m_width=30
+tex_m_height=3.75
+
+[TrainMultipleUnit]
+schema=2
+id=E200Chukuang_mu
+name_loc=E200Chukuang_name
+name_en=E200Chukuang
+tags=standard,electric,metro,commuter
+year_introduced=1992
+countries_built=uk
+countries_operated=uk
+description_loc=London1992Stock_desc
+description_en=FIXME and also the missing photo
+default_code=E2##
+default_name=Taiwan Railway
+composition=E200Chukuang_comp,E200Chukuang,E200_head,40FP10000_Chu-kuang_car 2 3 4,40FP10000_Chu-kuang_car 2 3 4
+composition=E200Chukuang_comp,E200Chukuang,E200_head,40FP10000_Fu-hsing_car 2 3 4,40FP10000_Fu-hsing_car 2 3 4

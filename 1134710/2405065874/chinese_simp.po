@@ -1,0 +1,3465 @@
+msgid ""
+msgstr ""
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Project-Id-Version: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: zh_CN\n"
+"X-Generator: Poedit 2.2.4\n"
+"X-ZhConverter: 繁化姬 dict-6b10f519-r970 @ 2021/02/23 10:36:03 | https://zhconvert.org\n"
+
+# ----------------------------------------------------------
+# new strings
+# v1.1.37
+msgctxt "accounting_found_station_too_full"
+msgid "Compen.: full station"
+msgstr "赔偿：车站已满"
+
+# v1.1.37
+msgctxt "accounting_pax_intervention"
+msgid "Compen.: intervention"
+msgstr "赔偿：强行调动列车"
+
+# v1.1.37
+msgctxt "accounting_ticketing_profit"
+msgid "Profit"
+msgstr "利润"
+
+# v1.1.37
+msgctxt "accounting_trains_maintenance"
+msgid "Maintenance"
+msgstr "维护"
+
+# v1.1.37
+msgctxt "accounting_utc_warn"
+msgid "Accounting time: {} UTC-0"
+msgstr "会计时间： {} UTC±0"
+
+# v1.1.37
+msgctxt "client_stream_stats"
+msgid "Client stream stats"
+msgstr "客户流统计"
+
+# v1.1.37
+msgctxt "continue_game"
+msgid "Continue game"
+msgstr "继续游戏"
+
+# v1.1.37
+msgctxt "delete_game_tooltip"
+msgid "Move selected game to the trash bin"
+msgstr "移动已选取游戏到垃圾桶"
+
+# v1.1.37
+msgctxt "editor_tip_create_prompt_sel"
+msgid "To move or delete tracks, you must select their control points"
+msgstr "要移动或删除轨道，你必须要选择其控制点"
+
+# v1.1.37
+msgctxt "error_too_new_save_v"
+msgid "The game version ({}.{}.{}.{}) that created this save file is newer than your game version ({}.{}.{}.{}). Update the game to load this file."
+msgstr "此游戏存档版本 ({}.{}.{}.{}) 比你现时游戏版本({}.{}.{}.{})新，请更新以读取此存档。"
+
+# v1.1.37
+msgctxt "error_too_old_save_v"
+msgid "The game version ({}.{}.{}.{}) that created this save file is too old and it cannot be loaded. Try the legacy branches in Steam."
+msgstr "此游戏存档版本 ({}.{}.{}.{}) 比你现时游戏版本旧，请尝试使用Steam中的旧版本。"
+
+# v1.1.37
+msgctxt "ev_too_short_warn"
+msgid "Too short stop time and/or train full"
+msgstr "太短停车时间/列车已满"
+
+# v1.1.37
+msgctxt "file_picker_company"
+msgid "Company:"
+msgstr "公司："
+
+# v1.1.37
+msgctxt "file_picker_date"
+msgid "In-game date:"
+msgstr "游戏日期："
+
+# v1.1.37
+msgctxt "file_picker_file_modified"
+msgid "File modified:"
+msgstr "文件修改："
+
+# v1.1.37
+msgctxt "file_picker_file_name"
+msgid "File name:"
+msgstr "文件名称："
+
+# v1.1.37
+msgctxt "file_picker_version"
+msgid "Game version:"
+msgstr "游戏版本："
+
+# v1.1.37
+msgctxt "file_picker_version_old"
+msgid "1.1.35 or earlier (model v{})"
+msgstr "1.1.35或更早 (model v{})"
+
+# v1.1.37
+msgctxt "full_date_time"
+msgid "{weekday} {day} {month}, {year} / {hours:02d}:{mins:02d}:{secs:02d}"
+msgstr "{year}年{month}{day}日，{weekday}  / {hours:02d}:{mins:02d}:{secs:02d}"
+
+# v1.1.37
+msgctxt "host_game_speed"
+msgid "Game speed:"
+msgstr "游戏速度："
+
+# v1.1.37
+msgctxt "host_game_speed_warn"
+msgid "Large and complex builds, with many trains and stations, may not be playable at more than 1x speed in a multiplayer session."
+msgstr "在多人游戏中，包含许多列车和车站的大型复杂建筑可能无法以超过1倍的速度播放。"
+
+# v1.1.37
+msgctxt "info_table_count_tp"
+msgid "How many pax match this grouping criteria"
+msgstr "有多少人符合此分组条件"
+
+# v1.1.37
+msgctxt "info_table_pax_destination_tp"
+msgid "Destination station"
+msgstr "目的地车站"
+
+# v1.1.37
+msgctxt "info_table_pax_fare_tp"
+msgid "Fare(s) paid so far"
+msgstr "到目前为止已付款的票价"
+
+# v1.1.37
+msgctxt "info_table_pax_leg_tp"
+msgid "Elapsed time of the current trip leg, including station waits"
+msgstr "当前行程的过去时间，包括车站等待"
+
+# v1.1.37
+msgctxt "info_table_pax_next"
+msgid "Next stop"
+msgstr "下一站"
+
+# v1.1.37
+msgctxt "info_table_pax_next_tp"
+msgid "Next stop station"
+msgstr "下一个车站"
+
+# v1.1.37
+msgctxt "info_table_pax_origin_tp"
+msgid "Origin station"
+msgstr "起点站"
+
+# v1.1.37
+msgctxt "info_table_pax_sax_tp"
+msgid "Satisfaction"
+msgstr "满足度"
+
+# v1.1.37
+msgctxt "info_table_pax_total_tp"
+msgid "Trip total elapsed time"
+msgstr "行程总时间"
+
+# v1.1.37
+msgctxt "line_list_sort_alpha"
+msgid "Alphabetical"
+msgstr "按字母顺序排列"
+
+# v1.1.37
+msgctxt "line_list_sort_pax_Compensation"
+msgid "Compensations"
+msgstr "补偿"
+
+# v1.1.37
+msgctxt "line_list_sort_pax_board"
+msgid "Boarded"
+msgstr "已到达"
+
+# v1.1.37
+msgctxt "line_list_sort_pax_fares"
+msgid "Fares"
+msgstr "车费"
+
+# v1.1.37
+msgctxt "line_list_sort_pax_profit"
+msgid "Profit"
+msgstr "利润"
+
+# v1.1.37
+msgctxt "line_list_sort_pax_refunds"
+msgid "Refunds"
+msgstr "退款"
+
+# v1.1.37
+msgctxt "lineeditor_auto_acc_ramp"
+msgid "Acceleration ramp:"
+msgstr "加速倍率："
+
+# v1.1.37
+msgctxt "lineeditor_auto_acc_ramp_01"
+msgid "Fixed 0.1 ms-2"
+msgstr "固定 0.1 ms-2"
+
+# v1.1.37
+msgctxt "lineeditor_auto_acc_ramp_02"
+msgid "Fixed 0.2 ms-2"
+msgstr "固定 0.2 ms-2"
+
+# v1.1.37
+msgctxt "lineeditor_auto_acc_ramp_03"
+msgid "Fixed 0.3 ms-2"
+msgstr "固定 0.3 ms-2"
+
+# v1.1.37
+msgctxt "lineeditor_auto_acc_ramp_04"
+msgid "Fixed 0.4 ms-2"
+msgstr "固定 0.4 ms-2"
+
+# v1.1.37
+msgctxt "lineeditor_auto_acc_ramp_05"
+msgid "Fixed 0.5 ms-2"
+msgstr "固定 0.5 ms-2"
+
+# v1.1.37
+msgctxt "lineeditor_auto_eta_max_speed"
+msgid "Train max speed:"
+msgstr "列车最高速度："
+
+# v1.1.37
+msgctxt "lineeditor_auto_eta_title"
+msgid "Leg travel times calculator"
+msgstr "计算路程旅途时间"
+
+# v1.1.37
+msgctxt "lineeditor_auto_inverval_sugg"
+msgid "Min. interval hint:"
+msgstr "最短间隔提示："
+
+# v1.1.37
+msgctxt "lineeditor_auto_inverval_title"
+msgid "Min. interval time bulk edit"
+msgstr "最短间隔时间批量修改"
+
+# v1.1.37
+msgctxt "lineeditor_auto_wait_title"
+msgid "Min. stop time bulk edit"
+msgstr "最短停站时间批量修改"
+
+# v1.1.37
+msgctxt "lineeditor_bulk_wait"
+msgid "Min. stop time (h:mm:ss):"
+msgstr "最短停站时间 (h:mm:ss):"
+
+# v1.1.37
+msgctxt "lineeditor_bulk_wait_run"
+msgid "Set min. stop times"
+msgstr "设定最短停站时间"
+
+# v1.1.37
+msgctxt "lineeditor_move_camera"
+msgid "Pan and zoom view when selecting a line or station"
+msgstr "选择路线或车站时平移和缩放视图"
+
+# v1.1.37
+msgctxt "lineeditor_tooltip_show_mini_editor"
+msgid "Timing calculator"
+msgstr "时间计算器"
+
+# v1.1.37
+msgctxt "list_sort_reverse"
+msgid "Reverse"
+msgstr "反转"
+
+# v1.1.37
+msgctxt "max_speed_desc"
+msgid "Map and UI is disabled in max speed mode. Slow down to cancel."
+msgstr "在最高速度模式下，地图和用户界面已停用。 若想取消，请减慢速度。"
+
+# v1.1.37
+msgctxt "mod_disable_in_game"
+msgid "Disable in this game"
+msgstr "在此游戏停用"
+
+# v1.1.37
+msgctxt "mod_enable_all_installed"
+msgid "Enable all installed mods"
+msgstr "启用所有已安装的模组"
+
+# v1.1.37
+msgctxt "mod_enable_in_game"
+msgid "Enable in this game"
+msgstr "在此游戏启用"
+
+# v1.1.37
+msgctxt "mod_icon_hint"
+msgid "JPG format in RGB, max 1MB"
+msgstr "JPG格式，RGB色彩模式，最大1MB"
+
+# v1.1.37
+msgctxt "mod_keep_desc"
+msgid "Keep Steamworks description"
+msgstr "保留Steam工作坊描述"
+
+# v1.1.37
+msgctxt "mod_keep_icon"
+msgid "Keep Steamworks icon"
+msgstr "保留Steam工作坊图示"
+
+# v1.1.37
+msgctxt "mod_panel_list_title"
+msgid "Subscribed mods:"
+msgstr "已订阅模组："
+
+# v1.1.37
+msgctxt "mod_panel_steamworks"
+msgid "Subscribe to new mods in the Workshop"
+msgstr "到Steam工作坊订阅新模组"
+
+# v1.1.37
+msgctxt "mod_sub_all_not_installed"
+msgid "Subscribe to all missing mods"
+msgstr "订阅所有丢失的模组"
+
+# v1.1.37
+msgctxt "motd"
+msgid "Host message"
+msgstr "主机方讯息"
+
+# v1.1.37
+msgctxt "motd_desc"
+msgid "Optionally write here a message to be shown to all clients on joining your game."
+msgstr "可选地在这里写一条消息，在加入您的游戏时显示给所有客户。"
+
+# v1.1.37
+msgctxt "motd_empty_text"
+msgid "< Host message is empty >"
+msgstr "< 主机方讯息是空白 >"
+
+# v1.1.37
+msgctxt "motd_empty_url"
+msgid "< Host chat link is empty or invalid >"
+msgstr "<主机方聊天连结为空白或无效>"
+
+# v1.1.37
+msgctxt "motd_url_desc"
+msgid "Optionally paste here a URL that clients can visit to join your chat. For example, a Discord invite."
+msgstr "（可选）在此处贴上一个可供客户端访问以加入您的聊天室的超连结。 例如，Discord邀请。"
+
+# v1.1.37
+msgctxt "mpinfo_stats_stream"
+msgid "Stream stats (hoster UI)"
+msgstr "流统计（主机方界面）"
+
+# v1.1.37
+msgctxt "mvo_user_line_stops"
+msgid "Line stops"
+msgstr "路线车站"
+
+# v1.1.37
+msgctxt "mvo_user_station_event"
+msgid "Station events"
+msgstr "车站事件"
+
+# v1.1.37
+msgctxt "mvo_user_station_icons"
+msgid "Station icons"
+msgstr "车站图示"
+
+# v1.1.37
+msgctxt "mvo_user_station_names"
+msgid "Station names"
+msgstr "车站名称"
+
+# v1.1.37
+msgctxt "mvo_user_train_counters"
+msgid "Train counters"
+msgstr "列车统计"
+
+# v1.1.37
+msgctxt "mvo_user_train_icons"
+msgid "Train icons"
+msgstr "列车图示"
+
+# v1.1.37
+msgctxt "mvo_user_zoom_out_tracks"
+msgid "Zoomed out tracks"
+msgstr "缩小时继续显示轨道"
+
+# v1.1.37
+msgctxt "no_line_header"
+msgid "<No line>"
+msgstr "<没有线路>"
+
+# v1.1.37
+msgctxt "open"
+msgid "Open"
+msgstr "开启"
+
+# v1.1.37
+msgctxt "open_games_folder_tooltip"
+msgid "Open saved games folder"
+msgstr "开启游戏存档文件夹"
+
+# v1.1.37
+msgctxt "overwrite_other_version_file"
+msgid "Overwrite other version file"
+msgstr "覆盖其他版本存档"
+
+# v1.1.37
+msgctxt "ovewrite_other_desc"
+msgid "{} was saved with a different game version. Do you want to overwrite it, or rename it to keep its original contents, then save the game?"
+msgstr "{} 是不同游戏版本的存档，你确定覆盖它，还是重新命名并保留原先存档，再储存游戏？"
+
+# v1.1.37
+msgctxt "paxlist_groupby_next"
+msgid "Group by next stop"
+msgstr "以下一站分组"
+
+# v1.1.37
+msgctxt "pending_validations"
+msgid "Validating tracks and stations, {} to go"
+msgstr "验证轨道和车站，{}出发"
+
+# v1.1.37
+msgctxt "rename_save"
+msgid "Rename and save"
+msgstr "重新命名并储存"
+
+# v1.1.37
+msgctxt "right_bar_company"
+msgid "Company and accounting"
+msgstr "公司与财务"
+
+# v1.1.37
+msgctxt "right_bar_main"
+msgid "Main menu"
+msgstr "主目录"
+
+# v1.1.37
+msgctxt "right_bar_map"
+msgid "Map options"
+msgstr "地图选项"
+
+# v1.1.37
+msgctxt "right_bar_mods"
+msgid "Mods"
+msgstr "模组"
+
+# v1.1.37
+msgctxt "right_bar_online"
+msgid "Multiplayer status"
+msgstr "多人游戏状态"
+
+# v1.1.37
+msgctxt "right_bar_search"
+msgid "Search"
+msgstr "寻找"
+
+# v1.1.37
+msgctxt "sax_refund_warn_fare"
+msgid "Refund risk due to fare"
+msgstr "票价导致的退款风险"
+
+# v1.1.37
+msgctxt "sax_tooltip2"
+msgid "{0} (Neutral at {1}, ${2:.2f})"
+msgstr "{0} (平淡于 {1}, ${2:.2f})"
+
+# v1.1.37
+msgctxt "sax_tooltip_new"
+msgid "Expects {0}, ${1:.2f}"
+msgstr "期望 {0}, ${1:.2f}"
+
+# v1.1.37
+msgctxt "station_name_empty"
+msgid "<Empty name>"
+msgstr "<空白名称>"
+
+# v1.1.37
+msgctxt "stream_ahead_desc"
+msgid "You are ahead of the host. Pausing your clock to wait for it."
+msgstr "您超越了主机方。 暂停时钟以等待。"
+
+# v1.1.37
+msgctxt "stream_catch_up_desc"
+msgid "You are falling behind the host. Speeding up the clock to catch up."
+msgstr "您落后于主机方。 加快时间以赶上。"
+
+# v1.1.37
+msgctxt "train_info_dynamics"
+msgid "Dynamics:"
+msgstr "动力："
+
+# v1.1.37
+msgctxt "train_info_total_power"
+msgid "Total power:"
+msgstr "总功率："
+
+# v1.1.37
+msgctxt "train_list_filter_all"
+msgid "All trains"
+msgstr "所有列车"
+
+# v1.1.37
+msgctxt "train_list_filter_by_line"
+msgid "Group by line"
+msgstr "以路线分组"
+
+# v1.1.37
+msgctxt "train_list_filter_by_model"
+msgid "Group by model"
+msgstr "以车型分组"
+
+# v1.1.37
+msgctxt "train_list_filter_depot"
+msgid "In depot"
+msgstr "在车厂"
+
+# v1.1.37
+msgctxt "train_sched_pause_warn"
+msgid "Unpause the game to apply orders. Orders may take some time to apply."
+msgstr "取消暂停游戏以应用订单。 订单可能需要一些时间才能申请。"
+
+# v1.1.37
+msgctxt "traineditor_move_camera"
+msgid "Focus camera when selecting a train"
+msgstr "在选择列车时，聚焦镜头"
+
+# v1.1.37
+msgctxt "traineditor_sell_all_selected"
+msgid "Sell selected trains"
+msgstr "售卖所选择列车"
+
+# v1.1.37
+msgctxt "traineditor_tooltip_sell"
+msgid "Sell selected train"
+msgstr "售卖所选择列车"
+
+# v1.1.37
+msgctxt "ugc_valid_title_req"
+msgid "Title is required"
+msgstr "需要标题"
+
+# v1.1.37
+msgctxt "used_active_mod"
+msgid "This mod is used by one or more objects in the game, and cannot be disabled."
+msgstr "此模组被游戏中的一个或多个对象使用，无法停用。"
+
+# v1.1.37
+msgctxt "wrong_protocol_desc"
+msgid "Your serialization and protocol do not match with the server. Make sure both your game and the server are running exactly the same game version, as displayed in the main menu."
+msgstr "您的序列化和协议与伺服器不匹配。 确保您的游戏和伺服器都运行与主目录中所显示的游戏版本完全相同。"
+
+# v1.1.37
+msgctxt "wrong_schema_mod"
+msgid "This mod data is enabled in the current game, but its installed files require a newer game version. Update the game."
+msgstr "此模组数据已启用于目前游戏之中，但其需要更新的游戏版本。 请更新游戏。"
+
+# ----------------------------------------------------------
+# modified strings
+# v1.1.37
+msgctxt "accounting_pax_lost"
+msgid "Compen.: lost"
+msgstr "赔偿：迷路"
+
+# v1.1.37
+msgctxt "accounting_pax_reached_depot"
+msgid "Refund: reached depot"
+msgstr "退款：到达车厂"
+
+# v1.1.37
+msgctxt "accounting_pax_refunded"
+msgid "Refunded (incl. compen.)"
+msgstr "已退款 (包括赔偿金)"
+
+# v1.1.37
+msgctxt "accounting_pax_refused_fare"
+msgid "Refund: too high fare"
+msgstr "退款：票价太高"
+
+# v1.1.37
+msgctxt "accounting_pax_waited_too_long"
+msgid "Compen.: waited too long"
+msgstr "赔偿：等候时间过长"
+
+# v1.1.37
+msgctxt "conflicts_pop_desc"
+msgid "One or more tracks have conflicts and cannot be constructed, or their validation is still pending. Move, edit or delete all tracks marked in red."
+msgstr "一个或多个轨道存在冲突，无法构建，或者它们的验证仍在进行中。 移动，编辑或删除所有标记为红色的轨道。"
+
+# v1.1.37
+msgctxt "editor_add"
+msgid "Append to tracks or create [N]ew ones"
+msgstr "衍伸既有轨道或创建新轨道 [N]"
+
+# v1.1.37
+msgctxt "editor_branch"
+msgid "Create new track [B]ranches"
+msgstr "创建新轨道分岔 [B]"
+
+# v1.1.37
+msgctxt "editor_depot"
+msgid "Create new de[P]ot"
+msgstr "创建新车厂 [P]"
+
+# v1.1.37
+msgctxt "editor_move"
+msgid "[M]ove, delete and edit tracks"
+msgstr "移动，删除，编辑轨道 [M]"
+
+# v1.1.37
+msgctxt "editor_station"
+msgid "Create new s[T]ation platforms"
+msgstr "创建新车站站台 [T]"
+
+# v1.1.37
+msgctxt "editor_tip_create_left1"
+msgid "Left click on track or station control points to select them"
+msgstr "左键点击路轨或车站控制点以选择"
+
+# v1.1.37
+msgctxt "editor_tip_create_left2"
+msgid "Left click on station name plates to edit station details"
+msgstr "左键点击车站名片以编辑车站资料"
+
+# v1.1.37
+msgctxt "editor_tip_create_left3"
+msgid "Left click on track or station control points to reset selection"
+msgstr "左键点击路轨或车站控制点以重设选择范围"
+
+# v1.1.37
+msgctxt "editor_warn_zero_leg"
+msgid "At least one travel time is set to 0. Pax AI will get confused when riding this line. Try the timing calculator."
+msgstr "至少有一个旅程时间设定为零。乘客AI在乘搭此路线时会因此而感到困惑，请尝试使用时间计算器。"
+
+# v1.1.37
+msgctxt "error_too_old_save"
+msgid "The game version that created this save file is too old and it cannot be loaded. Try the older v1.1 legacy branches in Steam."
+msgstr "创建此储存文件的游戏版本过旧，无法加载。 在Steam中尝试旧的版本1.1旧版分支。"
+
+# v1.1.37
+msgctxt "info_table_count"
+msgid "#"
+msgstr "#"
+
+# v1.1.37
+msgctxt "info_table_pax_fare"
+msgid "Paid"
+msgstr "已付款"
+
+# v1.1.37
+msgctxt "lineeditor_auto_eta_run"
+msgid "Estimate leg travel times"
+msgstr "估计路程旅途时间"
+
+# v1.1.37
+msgctxt "lineeditor_auto_inverval"
+msgid "Min. interval (h:mm:ss):"
+msgstr "最短间隔时间 (h:mm:ss):"
+
+# v1.1.37
+msgctxt "loan_n"
+msgid "Loan {0} of {1}"
+msgstr "贷款 {0} 之 {1}"
+
+# v1.1.37
+msgctxt "missing_mod"
+msgid "This mod data is enabled in the current game, but it is not installed in this PC. Some textures might be missing."
+msgstr "此模组数据在此游戏中已启用，但并没有被安装于此电脑。可能是部份材质已丢失。"
+
+# v1.1.37
+msgctxt "mode_map_default"
+msgid "Plain map [Home]"
+msgstr "普通地图图层 [Home]"
+
+# v1.1.37
+msgctxt "mode_map_population"
+msgid "Population overlay [Home]"
+msgstr "人口覆盖图层 [Home]"
+
+# v1.1.37
+msgctxt "mode_map_tracks"
+msgid "Plain tracks [End]"
+msgstr "普通轨道图层 [End]"
+
+# v1.1.37
+msgctxt "mode_map_tracks_lines"
+msgid "Lines overlay [End]"
+msgstr "路线图层 [End]"
+
+# v1.1.37
+msgctxt "mode_map_tracks_speed"
+msgid "Speed overlay [End]"
+msgstr "速度图层 [End]"
+
+# v1.1.37
+msgctxt "paxlist_n_new_pax"
+msgid "{} new"
+msgstr "{} 新乘客"
+
+# v1.1.37
+msgctxt "subscribe_to_mods"
+msgid "Subscribe to new mods"
+msgstr "订阅新模组"
+
+# v1.1.37
+msgctxt "train_info_maintenance_cost"
+msgid "Maintenance cost:"
+msgstr "维护成本："
+
+# v1.1.37
+msgctxt "train_list_filter_alert"
+msgid "With alert warnings"
+msgstr "带有警报警告"
+
+# ----------------------------------------------------------
+# unmodified strings
+# v1.1.31
+msgctxt "10_minutes"
+msgid "10 minutes"
+msgstr "10分钟"
+
+# v1.1.31
+msgctxt "15_minutes"
+msgid "15 minutes"
+msgstr "15分钟"
+
+# v1.1.31
+msgctxt "20_minutes"
+msgid "20 minutes"
+msgstr "20 分钟"
+
+# v1.1.31
+msgctxt "30_minutes"
+msgid "30 minutes"
+msgstr "30分钟"
+
+# v1.1.31
+msgctxt "5_minutes"
+msgid "5 minutes"
+msgstr "5分钟"
+
+# v1.1.31
+msgctxt "60_minutes"
+msgid "60 minutes"
+msgstr "60分钟"
+
+# v1.1.31
+msgctxt "accounting"
+msgid "Accounting"
+msgstr "财务状况"
+
+# v1.1.31
+msgctxt "accounting_cash_total"
+msgid "$ Total"
+msgstr "$ 总共"
+
+# v1.1.31
+msgctxt "accounting_construction"
+msgid "Construction"
+msgstr "建筑"
+
+# v1.1.31
+msgctxt "accounting_construction_depots"
+msgid "Depots"
+msgstr "车厂"
+
+# v1.1.31
+msgctxt "accounting_construction_stations"
+msgid "Stations"
+msgstr "车站"
+
+# v1.1.31
+msgctxt "accounting_construction_total"
+msgid "Total construction"
+msgstr "总共建筑物"
+
+# v1.1.31
+msgctxt "accounting_construction_tracks"
+msgid "Tracks"
+msgstr "轨道"
+
+# v1.1.31
+msgctxt "accounting_financing"
+msgid "Financing"
+msgstr "财务"
+
+# v1.1.31
+msgctxt "accounting_financing_credit"
+msgid "Credit"
+msgstr "贷款"
+
+# v1.1.31
+msgctxt "accounting_financing_interest"
+msgid "Interest"
+msgstr "利息"
+
+# v1.1.31
+msgctxt "accounting_pax"
+msgid "Passengers"
+msgstr "乘客"
+
+# v1.1.31
+msgctxt "accounting_pax_boarded"
+msgid "Boarded train"
+msgstr "乘车人数"
+
+# v1.1.31
+msgctxt "accounting_pax_compensated"
+msgid "Compensated"
+msgstr "赔偿人数"
+
+# v1.1.31
+msgctxt "accounting_pax_post"
+msgid "pax"
+msgstr "乘客数"
+
+# v1.1.31
+msgctxt "accounting_pax_reached_destination"
+msgid "Reached destination"
+msgstr "到达目的地"
+
+# v1.1.31
+msgctxt "accounting_pax_reached_transfer"
+msgid "Reached transfer"
+msgstr "到达转乘站"
+
+# v1.1.31
+msgctxt "accounting_pax_spawned"
+msgid "Started trip"
+msgstr "总乘客人数"
+
+# v1.1.31
+msgctxt "accounting_period_day"
+msgid "Day"
+msgstr "日"
+
+# v1.1.31
+msgctxt "accounting_period_lifetme"
+msgid "Lifetime"
+msgstr "总计"
+
+# v1.1.31
+msgctxt "accounting_period_month"
+msgid "Month"
+msgstr "月"
+
+# v1.1.31
+msgctxt "accounting_period_quarter"
+msgid "Quarter"
+msgstr "季"
+
+# v1.1.31
+msgctxt "accounting_period_week"
+msgid "Week"
+msgstr "星期"
+
+# v1.1.31
+msgctxt "accounting_period_year"
+msgid "Year"
+msgstr "年"
+
+# v1.1.31
+msgctxt "accounting_quarter1"
+msgid "Q1"
+msgstr "第一季度"
+
+# v1.1.31
+msgctxt "accounting_quarter2"
+msgid "Q2"
+msgstr "第二季度"
+
+# v1.1.31
+msgctxt "accounting_quarter3"
+msgid "Q3"
+msgstr "第三季度"
+
+# v1.1.31
+msgctxt "accounting_quarter4"
+msgid "Q4"
+msgstr "第四季度"
+
+# v1.1.31
+msgctxt "accounting_ticketing"
+msgid "Ticketing"
+msgstr "票务"
+
+# v1.1.31
+msgctxt "accounting_ticketing_compensations"
+msgid "Compensations"
+msgstr "赔偿金"
+
+# v1.1.31
+msgctxt "accounting_ticketing_fares"
+msgid "Fares"
+msgstr "车票"
+
+# v1.1.31
+msgctxt "accounting_ticketing_refunds"
+msgid "Refunds"
+msgstr "退款"
+
+# v1.1.31
+msgctxt "accounting_trains"
+msgid "Trains"
+msgstr "列车"
+
+# v1.1.31
+msgctxt "accounting_trains_intervention"
+msgid "Interventions"
+msgstr "强行调动"
+
+# v1.1.31
+msgctxt "accounting_trains_purchases"
+msgid "New trains"
+msgstr "新列车"
+
+# v1.1.31
+msgctxt "accounting_trains_running"
+msgid "Running costs"
+msgstr "运作成本"
+
+# v1.1.31
+msgctxt "accounting_trains_sales"
+msgid "Train sales"
+msgstr "列车售卖"
+
+# v1.1.31
+msgctxt "accounting_week_title"
+msgid "Week of {0} {1} {2}"
+msgstr "从{2}年{0}{1}日开始的一星期"
+
+# v1.1.31
+msgctxt "acl_action_allow"
+msgid "Always allow"
+msgstr "永远允许"
+
+# v1.1.31
+msgctxt "acl_action_drop"
+msgid "Ignore"
+msgstr "无视"
+
+# v1.1.31
+msgctxt "acl_action_queue"
+msgid "Ask me"
+msgstr "询问我"
+
+# v1.1.31
+msgctxt "acl_allowed"
+msgid "Allowed"
+msgstr "允许"
+
+# v1.1.31
+msgctxt "acl_denied"
+msgid "Denied"
+msgstr "拒绝"
+
+# v1.1.31
+msgctxt "acl_friend_action"
+msgid "If an uninvited friend wants to join:"
+msgstr "如果未被邀请的朋友想要加入："
+
+# v1.1.31
+msgctxt "acl_pending"
+msgid "Pending"
+msgstr "等待中"
+
+# v1.1.31
+msgctxt "acl_stranger_action"
+msgid "If an uninvited stranger wants to join:"
+msgstr "如果未被邀请的陌生人想要加入："
+
+# v1.1.31
+msgctxt "autosave_interval"
+msgid "Autosave interval:"
+msgstr "自动储存间隔："
+
+# v1.1.31
+msgctxt "autosave_slots"
+msgid "Autosave slots:"
+msgstr "自动储存栏位："
+
+# v1.1.31
+msgctxt "autosaving"
+msgid "Autosaving..."
+msgstr "自动储存..."
+
+# v1.1.31
+msgctxt "back"
+msgid "Back"
+msgstr "返回"
+
+# v1.1.31
+msgctxt "bad_angle"
+msgid "bad angle"
+msgstr "坏角度"
+
+# v1.1.31
+msgctxt "banner_expain_ignore"
+msgid "Ignored join requests can be authorized in the server management window."
+msgstr "可以在伺服器管理视窗中授权忽略的加入请求。"
+
+# v1.1.31
+msgctxt "banner_join_friend"
+msgid "{} wants to join your game."
+msgstr "{} 想加入你的游戏。"
+
+# v1.1.31
+msgctxt "banner_join_stranger"
+msgid "{} (not a friend) wants to join your game."
+msgstr "{} (不是朋友) 想加入你的游戏。"
+
+# v1.1.31
+msgctxt "banner_new_join"
+msgid "{} joined the game."
+msgstr "{} 加入了游戏。"
+
+# v1.1.31
+msgctxt "banner_prompt_client_join_anon"
+msgid "Do you want to join a game hosted by {}? Your current game will be autosaved and you will quit the current server."
+msgstr "你想加入{}主持的游戏吗？你目前的游戏将自动储存并离开目前伺服器。"
+
+# v1.1.31
+msgctxt "banner_prompt_client_join_user"
+msgid "{0} proposes you to join a game hosted by {1}. Do you want to join? Your current game will be autosaved and you will quit the current server."
+msgstr "{0}建议您加入由{1}主持的游戏。 你想要加入吗？ 您目前的游戏将被会自动储存，并且您将退出目前所在的伺服器。"
+
+# v1.1.31
+msgctxt "banner_prompt_game_join_anon"
+msgid "Do you want to join a game hosted by {}? Your current game will be autosaved."
+msgstr "您要加入{}主持的游戏吗？ 您目前的游戏将会被自动储存。"
+
+# v1.1.31
+msgctxt "banner_prompt_game_join_user"
+msgid "{0} proposes you to join a game hosted by {1}. Do you want to join? Your current game will be autosaved."
+msgstr "{0}建议您加入由{1}主持的游戏。 你想要加入吗？ 您目前的游戏将会被自动储存。"
+
+# v1.1.31
+msgctxt "banner_prompt_nogame_join_anon"
+msgid "Do you want to join a game hosted by {}?"
+msgstr "您要加入{}主持的游戏吗？"
+
+# v1.1.31
+msgctxt "banner_prompt_nogame_join_user"
+msgid "{0} proposes you to join a game hosted by {1}. Do you want to join?"
+msgstr "{0}建议您加入由{1}主持的游戏。 你想要加入吗？"
+
+# v1.1.31
+msgctxt "banner_prompt_server_join_anon"
+msgid "Do you want to join a game hosted by {}? WARNING: You are currently hosting a game. All your connected players will be disconnected. Your current game will be autosaved."
+msgstr "您要加入{}主持的游戏吗？ 警告：您当前正在主持游戏。 所有正连线于至的玩家都将断开连线。 您目前的游戏将会被自动储存。"
+
+# v1.1.31
+msgctxt "banner_prompt_server_join_user"
+msgid "{0} proposes you to join a game hosted by {1}. Do you want to join? WARNING: You are currently hosting a game. All your connected players will be disconnected. Your current game will be autosaved."
+msgstr "{0}建议您加入由{1}主持的游戏。 你想要加入吗？ 警告：您当前正在主持游戏。 所有正连线于至的玩家都将断开连线。 您目前的游戏将会被自动储存。"
+
+# v1.1.31
+msgctxt "bill_tab_client"
+msgid "By me"
+msgstr "由我"
+
+# v1.1.31
+msgctxt "bill_tab_global"
+msgid "Global"
+msgstr "全部"
+
+# v1.1.31
+msgctxt "bill_tab_selection"
+msgid "Selection"
+msgstr "选择范围"
+
+# v1.1.31
+msgctxt "build"
+msgid "Build"
+msgstr "建造"
+
+# v1.1.31
+msgctxt "build_all_bp"
+msgid "Build all blueprints"
+msgstr "建造所有蓝图"
+
+# v1.1.31
+msgctxt "build_my_bp"
+msgid "Build my blueprints"
+msgstr "建造我的蓝图"
+
+# v1.1.31
+msgctxt "build_selected_bp"
+msgid "Build selected blueprints"
+msgstr "建造已选取的蓝图"
+
+# v1.1.31
+msgctxt "cancel"
+msgid "Cancel"
+msgstr "取消"
+
+# v1.1.31
+msgctxt "cancel_quit"
+msgid "Quit"
+msgstr "离开"
+
+# v1.1.31
+msgctxt "client_blueprint_bill"
+msgid "My blueprint bill"
+msgstr "我的蓝图开支"
+
+# v1.1.31
+msgctxt "client_conn_info"
+msgid "Host: {0} | {1}ms | {2:.2f}%▲ {3:.2f}%▼ | {4}▲ {5}▼ B/s"
+msgstr "主办: {0} | {1}ms | {2:.2f}%▲ {3:.2f}%▼ | {4}▲ {5}▼ B/s"
+
+# v1.1.31
+msgctxt "company_tab_info"
+msgid "Info"
+msgstr "资讯"
+
+# v1.1.31
+msgctxt "confirm_bp"
+msgid "Do you want to build the current blueprint?"
+msgstr "你想建造目前的蓝图？"
+
+# v1.1.31
+msgctxt "confirm_bp_price"
+msgid "Do you want to build the current blueprint for ${}?"
+msgstr "你想用${}来建造目前的蓝图?"
+
+# v1.1.31
+msgctxt "confirm_construction"
+msgid "Confirm construction"
+msgstr "确认建造"
+
+# v1.1.31
+msgctxt "confirm_delete"
+msgid "Confirm delete"
+msgstr "确认删除"
+
+# v1.1.31
+msgctxt "confirm_delete_desc"
+msgid "One or more selected tracks are already built. Deleting them will not refund your money. This operation cannot be undone. Are you sure?"
+msgstr "一个或多个所选择的轨道已经成功建造。 删除它们将不会退款。 此操作将无法撤消。 你确定吗？"
+
+# v1.1.31
+msgctxt "conflict_map_hit"
+msgid "water or road hits"
+msgstr "与水或道路冲突"
+
+# v1.1.31
+msgctxt "conflicts"
+msgid "Conflicts"
+msgstr "冲突"
+
+# v1.1.31
+msgctxt "connecting_elip"
+msgid "Connecting..."
+msgstr "连线中…"
+
+# v1.1.31
+msgctxt "connection_denied"
+msgid "Connection denied"
+msgstr "连线被拒绝"
+
+# v1.1.31
+msgctxt "construct_no_bps"
+msgid "There are no pending track or station blueprints to build"
+msgstr "没有待建的轨道或车站蓝图"
+
+# v1.1.31
+msgctxt "construction_conflicts_cash"
+msgid "Not enough money for construction"
+msgstr "建设资金不足"
+
+# v1.1.31
+msgctxt "construction_conflicts_error"
+msgid "Conflicts block construction"
+msgstr "冲突建筑"
+
+# v1.1.31
+msgctxt "copy"
+msgid "Copy"
+msgstr "复制"
+
+# v1.1.31
+msgctxt "credits"
+msgid "Credits"
+msgstr "开发人员"
+
+# v1.1.31
+msgctxt "credits_acknowledgments"
+msgid "Acknowledgments"
+msgstr "致谢"
+
+# v1.1.31
+msgctxt "credits_art"
+msgid "Art"
+msgstr "图像艺术"
+
+# v1.1.31
+msgctxt "credits_programming"
+msgid "Programming and design"
+msgstr "程式设计"
+
+# v1.1.31
+msgctxt "credits_thanks"
+msgid "Thanks"
+msgstr "感谢"
+
+# v1.1.31
+msgctxt "crossings_n_0"
+msgid "0 crossings"
+msgstr "0个铁路道囗"
+
+# v1.1.31
+msgctxt "crossings_n_1"
+msgid "1 crossing"
+msgstr "1个铁路道囗"
+
+# v1.1.31
+msgctxt "crossings_n_many"
+msgid "%d crossings"
+msgstr "%d个铁路道囗"
+
+# v1.1.31
+msgctxt "custom_admin_level_poi"
+msgid "POI"
+msgstr "兴趣点(POI)"
+
+# v1.1.31
+msgctxt "custom_admin_level_transport"
+msgid "Transportation"
+msgstr "运输"
+
+# v1.1.31
+msgctxt "default_han_font"
+msgid "Default Han font:"
+msgstr "预设汉字字型："
+
+# v1.1.31
+msgctxt "default_han_font_chi"
+msgid "Simplified Chinese"
+msgstr "中文(简化字)"
+
+# v1.1.31
+msgctxt "default_han_font_jpn"
+msgid "Japanese"
+msgstr "日文"
+
+# v1.1.31
+msgctxt "default_han_font_kor"
+msgid "Korean"
+msgstr "韩文"
+
+# v1.1.31
+msgctxt "default_han_font_zho"
+msgid "Traditional Chinese"
+msgstr "中文"
+
+# v1.1.31
+msgctxt "default_train_name"
+msgid "Train {}"
+msgstr "列车 {}"
+
+# v1.1.31
+msgctxt "delete_tracks"
+msgid "Delete tracks"
+msgstr "删除路轨"
+
+# v1.1.31
+msgctxt "demand_pax_overall"
+msgid "{:.1f} pax/s"
+msgstr "{:.1f} 乘客数/每秒"
+
+# v1.1.31
+msgctxt "depot_at"
+msgid "Depot at"
+msgstr "车厂在"
+
+# v1.1.31
+msgctxt "depots_n_0"
+msgid "0 depots"
+msgstr "0个车厂"
+
+# v1.1.31
+msgctxt "depots_n_1"
+msgid "1 depot"
+msgstr "1个车厂"
+
+# v1.1.31
+msgctxt "depots_n_many"
+msgid "%d depots"
+msgstr "%d个车厂"
+
+# v1.1.31
+msgctxt "description"
+msgid "Description:"
+msgstr "描述："
+
+# v1.1.31
+msgctxt "disabled"
+msgid "Disabled"
+msgstr "停用"
+
+# v1.1.31
+msgctxt "display_mode"
+msgid "Mode:"
+msgstr "模式："
+
+# v1.1.31
+msgctxt "display_mode_exclusive_fullscreen"
+msgid "Exclusive fullscreen"
+msgstr "全萤幕独占"
+
+# v1.1.31
+msgctxt "display_mode_windowed"
+msgid "Windowed"
+msgstr "视窗化"
+
+# v1.1.31
+msgctxt "display_mode_windowed_fullscreen"
+msgid "Windowed fullscreen"
+msgstr "视窗化全萤幕"
+
+# v1.1.31
+msgctxt "display_screen"
+msgid "Display:"
+msgstr "显示："
+
+# v1.1.31
+msgctxt "display_screen_leave_alone"
+msgid "Do not set"
+msgstr "不设定"
+
+# v1.1.31
+msgctxt "done"
+msgid "Done"
+msgstr "完成"
+
+# v1.1.31
+msgctxt "editor_select_add_platform"
+msgid "Click platform numbers in stations to add stops to the line"
+msgstr "选择车站站台编号以新增站点到路线中"
+
+# v1.1.31
+msgctxt "editor_select_add_waypoint"
+msgid "Click track segments to add waypoints to the line"
+msgstr "选择轨道段以新增路径点到路线中"
+
+# v1.1.31
+msgctxt "editor_select_pick_depot"
+msgid "Click a depot on the map to set this train slot order"
+msgstr "在地图上选择车厂以设定列车栏位次序"
+
+# v1.1.31
+msgctxt "editor_tip_add_esc"
+msgid "Esc to go to edit mode"
+msgstr "按Esc以前往编辑模式"
+
+# v1.1.31
+msgctxt "editor_tip_add_left1"
+msgid "Left click on the existing end of track control points to continue an existing track"
+msgstr "左键按键轨道控制点的现有末端以继续伸延现有轨道"
+
+# v1.1.31
+msgctxt "editor_tip_add_left2"
+msgid "Left click anywhere else to create a new track"
+msgstr "左键点击任何地方以创建新轨道"
+
+# v1.1.31
+msgctxt "editor_tip_branch_esc"
+msgid "Esc to go to edit mode"
+msgstr "按Esc以前往编辑模式"
+
+# v1.1.31
+msgctxt "editor_tip_branch_left"
+msgid "Left click to create the branch"
+msgstr "左键点击以创建轨道分岔"
+
+# v1.1.31
+msgctxt "editor_tip_branch_mouse"
+msgid "Hover the mouse cursor near an existing track to see a new track branch"
+msgstr "将滑鼠指标悬停在现有轨道附近以查看新的轨道分岔"
+
+# v1.1.31
+msgctxt "editor_tip_branch_shift"
+msgid "Press shift for opposite direction"
+msgstr "按下Shift以反转分岔增设方向"
+
+# v1.1.31
+msgctxt "editor_tip_cont_esc"
+msgid "Esc to cancel"
+msgstr "按Esc以取消"
+
+# v1.1.31
+msgctxt "editor_tip_cont_left"
+msgid "Left click to create a new track segment. Hold Shift to keep creating more segments."
+msgstr "左键点击以创建新的轨道段，按住Shift以继续创建更多路段。"
+
+# v1.1.31
+msgctxt "editor_tip_cont_mouse"
+msgid "Hover the mouse cursor over an existing end of track to see how it would look linked with your current track"
+msgstr "将滑鼠指标悬停在轨道的现有末端上，以查看与目前轨道连接的状况"
+
+# v1.1.31
+msgctxt "editor_tip_create_del"
+msgid "Del to delete selected tracks"
+msgstr "按Delete以删除所选择的轨道"
+
+# v1.1.31
+msgctxt "editor_tip_create_drag"
+msgid "Drag any selected track control point to move the selection"
+msgstr "拖动任何选定的轨道控制点以移动已选取的范围"
+
+# v1.1.31
+msgctxt "editor_tip_create_esc"
+msgid "Esc to cancel selection"
+msgstr "按Esc以取消选取范围"
+
+# v1.1.31
+msgctxt "editor_tip_create_sleft"
+msgid "Shift left click to add or remove points from selection"
+msgstr "左键点击以在选取范围中新增或删除锚点"
+
+# v1.1.31
+msgctxt "editor_tip_depot_esc"
+msgid "Esc to go to edit mode"
+msgstr "按Esc以前往编辑模式"
+
+# v1.1.31
+msgctxt "editor_tip_depot_fin_esc"
+msgid "Esc to cancel"
+msgstr "按Esc以取消"
+
+# v1.1.31
+msgctxt "editor_tip_depot_fin_left"
+msgid "Left click to finish creating a new depot"
+msgstr "左键点击以完成建造车厂"
+
+# v1.1.31
+msgctxt "editor_tip_depot_left"
+msgid "Left click to create a new depot"
+msgstr "左键点击以建造车厂"
+
+# v1.1.31
+msgctxt "editor_tip_link_esc"
+msgid "Esc to go to edit mode"
+msgstr "按Esc前往编辑模式"
+
+# v1.1.31
+msgctxt "editor_tip_link_left"
+msgid "Left click to link tracks"
+msgstr "左键点击以连接轨道"
+
+# v1.1.31
+msgctxt "editor_tip_link_move"
+msgid "Move away the mouse cursor to cancel"
+msgstr "移开滑鼠指标以取消"
+
+# v1.1.31
+msgctxt "editor_tip_move_esc"
+msgid "Esc to cancel movement"
+msgstr "按Esc以取消移动"
+
+# v1.1.31
+msgctxt "editor_tip_move_left"
+msgid "Release left button to stop moving control point"
+msgstr "松开滑鼠左键以停止移动控制点"
+
+# v1.1.31
+msgctxt "editor_tip_rect_left"
+msgid "Release the left button to end rectangle selection"
+msgstr "松开滑鼠左键以结束矩形选取范围"
+
+# v1.1.31
+msgctxt "editor_tip_station_esc"
+msgid "Esc to go to edit mode"
+msgstr "按Esc以前往编辑模式"
+
+# v1.1.31
+msgctxt "editor_tip_station_fin_esc"
+msgid "Esc to cancel"
+msgstr "按Esc以取消"
+
+# v1.1.31
+msgctxt "editor_tip_station_fin_left"
+msgid "Left click to finish creating a new station platform"
+msgstr "左键点击以完成创建新的车站站台"
+
+# v1.1.31
+msgctxt "editor_tip_station_left"
+msgid "Left click to create a new station platform"
+msgstr "左键点击以创建新的车站站台"
+
+# v1.1.31
+msgctxt "editor_tip_undo"
+msgid "Ctrl-Z to undo the last edit"
+msgstr "按Ctrl + Z以复原先前步骤"
+
+# v1.1.31
+msgctxt "editor_tip_zoom"
+msgid "Zoom in to edit"
+msgstr "放大镜头以编辑"
+
+# v1.1.31
+msgctxt "enabled"
+msgid "Enabled"
+msgstr "启用"
+
+# v1.1.31
+msgctxt "error_cannot_open_file"
+msgid "Cannot open file: "
+msgstr "不能开启文件："
+
+# v1.1.31
+msgctxt "error_corrupted_file"
+msgid "Corrupted file: "
+msgstr "损坏的文件："
+
+# v1.1.31
+msgctxt "error_reading_file"
+msgid "Error reading from file"
+msgstr "文件读取错误"
+
+# v1.1.31
+msgctxt "error_reading_file_desc"
+msgid "The system does not allow to read the selected file, or its format is not valid game data"
+msgstr "系统不允许读取所选文件，或者其格式为无效的游戏数据"
+
+# v1.1.31
+msgctxt "error_save"
+msgid "Corrupted game state"
+msgstr "损坏的游戏状态"
+
+# v1.1.31
+msgctxt "error_saving_internal"
+msgid "Internal error while saving game"
+msgstr "储存游戏时出现内部错误"
+
+# v1.1.31
+msgctxt "error_too_new_save"
+msgid "The game version that created this save file is newer than your game version. Update the game to load this file."
+msgstr "此储存档案的游戏版本比您现时的游戏版本较新。 请更新游戏以加载此文件。"
+
+# v1.1.31
+msgctxt "error_writing_file"
+msgid "Error writing to file"
+msgstr "写入文件时出错"
+
+# v1.1.31
+msgctxt "error_writing_file_desc"
+msgid "The system does not allow to write in the selected file"
+msgstr "系统不允许写入所选文件"
+
+# v1.1.31
+msgctxt "ev_refunds"
+msgid "{} refunds"
+msgstr "{} 退款"
+
+# v1.1.31
+msgctxt "file_header_date"
+msgid "Date"
+msgstr "日期"
+
+# v1.1.31
+msgctxt "file_header_name"
+msgid "Name"
+msgstr "名称"
+
+# v1.1.31
+msgctxt "friend_state_away"
+msgid "Away"
+msgstr "离开"
+
+# v1.1.31
+msgctxt "friend_state_busy"
+msgid "Busy"
+msgstr "忙碌"
+
+# v1.1.31
+msgctxt "friend_state_connected"
+msgid "Connected"
+msgstr "已连线"
+
+# v1.1.31
+msgctxt "friend_state_connected_here"
+msgid "Conn. here"
+msgstr "已连接此处"
+
+# v1.1.31
+msgctxt "friend_state_connected_other"
+msgid "Conn. elsewhere"
+msgstr "已连接别处"
+
+# v1.1.31
+msgctxt "friend_state_hosting"
+msgid "Hosting"
+msgstr "主持中"
+
+# v1.1.31
+msgctxt "friend_state_in_game"
+msgid "In-game"
+msgstr "游戏中"
+
+# v1.1.31
+msgctxt "friend_state_offline"
+msgid "Offline"
+msgstr "离线"
+
+# v1.1.31
+msgctxt "friend_state_online"
+msgid "Online"
+msgstr "上线"
+
+# v1.1.31
+msgctxt "friend_state_snooze"
+msgid "Snooze"
+msgstr "睡眠"
+
+# v1.1.31
+msgctxt "friends"
+msgid "Friends"
+msgstr "朋友"
+
+# v1.1.31
+msgctxt "global_blueprint_bill"
+msgid "Global blueprint bill"
+msgstr "全部蓝图费用"
+
+# v1.1.31
+msgctxt "host_game"
+msgid "Host game"
+msgstr "主持游戏"
+
+# v1.1.31
+msgctxt "icon_file"
+msgid "Icon file:"
+msgstr "图示文件："
+
+# v1.1.31
+msgctxt "ignore"
+msgid "Ignore"
+msgstr "无视"
+
+# v1.1.31
+msgctxt "info_table_pax_destination"
+msgid "Destination"
+msgstr "目的地"
+
+# v1.1.31
+msgctxt "info_table_pax_leg"
+msgid "Leg"
+msgstr "路程"
+
+# v1.1.31
+msgctxt "info_table_pax_origin"
+msgid "Origin"
+msgstr "起点站"
+
+# v1.1.31
+msgctxt "info_table_pax_sax"
+msgid "Sax"
+msgstr "满意度"
+
+# v1.1.31
+msgctxt "info_table_pax_total"
+msgid "Total"
+msgstr "总计"
+
+# v1.1.31
+msgctxt "info_train_pax"
+msgid "Pax: {0} / {1}"
+msgstr "乘客数：{0} / {1}"
+
+# v1.1.31
+msgctxt "info_train_speed"
+msgid "Speed: {} km/h"
+msgstr "速度： {} km/h"
+
+# v1.1.31
+msgctxt "info_train_speed_short"
+msgid "{} km/h"
+msgstr "{} km/h"
+
+# v1.1.31
+msgctxt "intervention"
+msgid "Intervention"
+msgstr "强行调动"
+
+# v1.1.31
+msgctxt "invalid_location"
+msgid "Invalid"
+msgstr "无效"
+
+# v1.1.31
+msgctxt "join"
+msgid "Join"
+msgstr "加入"
+
+# v1.1.31
+msgctxt "join_game"
+msgid "Join game"
+msgstr "加入游戏"
+
+# v1.1.31
+msgctxt "joincode_client_info"
+msgid "Paste a join code to join a player hosted server. If the player is offline or ignores your request, the connection will fail."
+msgstr "贴上加入代码以加入玩家主持的伺服器。 如果玩家离线或无现您的请求，将连线失败。"
+
+# v1.1.31
+msgctxt "joincode_server_info"
+msgid "This join code allows any player to join your hosted game, even if they are not in your friend list. Make sure your Access rules are set to Allow or to Ask, otherwise players will be ignored even if they have a correct join code."
+msgstr "此加入代码允许任何玩家加入您主持的游戏，即使他们不在您的朋友列表中也是如此。 确保将您的访问条件设置为「允许」或「询问我」，否则玩家将被无视，即使他们具有正确的加入代码。"
+
+# v1.1.31
+msgctxt "joint_multiplayer_name"
+msgid "Join multiplayer game"
+msgstr "加入多人游戏"
+
+# v1.1.31
+msgctxt "key_info"
+msgid "Key: "
+msgstr "按键："
+
+# v1.1.31
+msgctxt "language_pick"
+msgid "Language:"
+msgstr "语言："
+
+# v1.1.31
+msgctxt "line_0_stops"
+msgid "0 stops"
+msgstr "0个车站"
+
+# v1.1.31
+msgctxt "line_error_no_path_between_stops"
+msgid "Cannot find path!"
+msgstr "找不到路径！"
+
+# v1.1.31
+msgctxt "line_error_no_path_to_start"
+msgid "Cannot find path to start of line!"
+msgstr "找不到路径前往路线的起点站！"
+
+# v1.1.31
+msgctxt "line_n_stops"
+msgid "{0}, {1} stops"
+msgstr "{0}, {1}个车站"
+
+# v1.1.31
+msgctxt "line_new_stop_cell"
+msgid "New stops are inserted here"
+msgstr "新的车站将插入于此"
+
+# v1.1.31
+msgctxt "line_state"
+msgid "State"
+msgstr "状态"
+
+# v1.1.31
+msgctxt "line_stop_arrival_header"
+msgid "Arrival"
+msgstr "到达"
+
+# v1.1.31
+msgctxt "line_stop_distance_header"
+msgid "Distance"
+msgstr "距离"
+
+# v1.1.31
+msgctxt "line_stop_eta_header"
+msgid "Travel"
+msgstr "行程"
+
+# v1.1.31
+msgctxt "line_stop_interval_header"
+msgid "Interval"
+msgstr "间隔"
+
+# v1.1.31
+msgctxt "line_stop_min_header"
+msgid "Min."
+msgstr "最少"
+
+# v1.1.31
+msgctxt "line_stop_passthru_short"
+msgid "Pass"
+msgstr "经过"
+
+# v1.1.31
+msgctxt "line_stop_wait_header"
+msgid "Wait"
+msgstr "等候"
+
+# v1.1.31
+msgctxt "line_stops"
+msgid "Stops"
+msgstr "车站"
+
+# v1.1.31
+msgctxt "line_to"
+msgid "{} to"
+msgstr "{} 往"
+
+# v1.1.31
+msgctxt "lineeditor_auto_eta_speed"
+msgid "Ideal speed (km/h):"
+msgstr "理想时间 (km/h)："
+
+# v1.1.31
+msgctxt "lineeditor_auto_interval_run"
+msgid "Set min. interval times"
+msgstr "设置最短间隔时间"
+
+# v1.1.31
+msgctxt "lineeditor_bp_station"
+msgid "Build your tracks blueprint to enable this platform"
+msgstr "建造轨道蓝图以启用此站台"
+
+# v1.1.31
+msgctxt "lineeditor_code"
+msgid "Code:"
+msgstr "代码："
+
+# v1.1.31
+msgctxt "lineeditor_color"
+msgid "Color:"
+msgstr "颜色："
+
+# v1.1.31
+msgctxt "lineeditor_name"
+msgid "Name:"
+msgstr "名称："
+
+# v1.1.31
+msgctxt "lineeditor_price_base"
+msgid "Base ticket price:"
+msgstr "基础票价："
+
+# v1.1.31
+msgctxt "lineeditor_price_km"
+msgid "Price per km:"
+msgstr "每公里票价："
+
+# v1.1.31
+msgctxt "lineeditor_tooltip_add_stop_mode"
+msgid "Add stops to line"
+msgstr "为此路线新增车站"
+
+# v1.1.31
+msgctxt "lineeditor_tooltip_add_waypoint_mode"
+msgid "Add waypoints to line"
+msgstr "为此路线新增中途点"
+
+# v1.1.31
+msgctxt "lineeditor_tooltip_del"
+msgid "Delete selected line"
+msgstr "删除已选取的路线"
+
+# v1.1.31
+msgctxt "lineeditor_tooltip_del_stop"
+msgid "Delete selected stop"
+msgstr "删除已选取的车站"
+
+# v1.1.31
+msgctxt "lineeditor_tooltip_down_stop"
+msgid "Move down selected stop"
+msgstr "下移已选取的车站"
+
+# v1.1.31
+msgctxt "lineeditor_tooltip_new"
+msgid "Create a new line"
+msgstr "创建新路线"
+
+# v1.1.31
+msgctxt "lineeditor_tooltip_up_stop"
+msgid "Move up selected stop"
+msgstr "上移已选取的车站"
+
+# v1.1.31
+msgctxt "lines"
+msgid "Lines"
+msgstr "路线"
+
+# v1.1.31
+msgctxt "lines_n_0"
+msgid "0 lines"
+msgstr "0条路线"
+
+# v1.1.31
+msgctxt "lines_n_1"
+msgid "1 line"
+msgstr "1条路线"
+
+# v1.1.31
+msgctxt "lines_n_many"
+msgid "%d lines"
+msgstr "%d条路线"
+
+# v1.1.31
+msgctxt "load_game"
+msgid "Load game"
+msgstr "加载游戏"
+
+# v1.1.31
+msgctxt "loading_elip"
+msgid "Loading..."
+msgstr "加载中…"
+
+# v1.1.31
+msgctxt "loan_balance"
+msgid "Balance:"
+msgstr "余额："
+
+# v1.1.31
+msgctxt "loan_contract_accept"
+msgid "Take new loan"
+msgstr "借新贷款"
+
+# v1.1.31
+msgctxt "loan_contract_amount"
+msgid "$M Amount:"
+msgstr "金额(百万)："
+
+# v1.1.31
+msgctxt "loan_contract_ko"
+msgid "Not approved"
+msgstr "不批准"
+
+# v1.1.31
+msgctxt "loan_contract_monthly_payment"
+msgid "Monthly payment:"
+msgstr "每月支付："
+
+# v1.1.31
+msgctxt "loan_contract_rate"
+msgid "APR:"
+msgstr "年利率："
+
+# v1.1.31
+msgctxt "loan_contract_total_interest"
+msgid "{} months interest:"
+msgstr "{}个月的利息："
+
+# v1.1.31
+msgctxt "loan_contract_years"
+msgid "Years:"
+msgstr "年："
+
+# v1.1.31
+msgctxt "loan_created_on"
+msgid "Created on:"
+msgstr "创建于："
+
+# v1.1.31
+msgctxt "loan_need_admin"
+msgid "Only admins can take loans"
+msgstr "只有管理员可以贷款"
+
+# v1.1.31
+msgctxt "loan_paid_interest"
+msgid "Paid interest:"
+msgstr "已付利息："
+
+# v1.1.31
+msgctxt "loan_pay_early"
+msgid "Pay early ${}"
+msgstr "提早付款 ${}"
+
+# v1.1.31
+msgctxt "loan_payments"
+msgid "Payments:"
+msgstr "付款："
+
+# v1.1.31
+msgctxt "loan_payments_fmt"
+msgid "{0} out of {1}, next on {2}"
+msgstr "第 {0} 次，总共 {1} 次，下一次付款日期：{2} 日 "
+
+# v1.1.31
+msgctxt "loan_subtitle"
+msgid "${} per month"
+msgstr "每月 ${}"
+
+# v1.1.31
+msgctxt "loan_title"
+msgid "${0} at {1:.3}% APR in {2} years"
+msgstr "${0}，{1:.3}% 年利率，在 {2} 年内偿还"
+
+# v1.1.31
+msgctxt "local_mod"
+msgid "Local mod to upload:"
+msgstr "要上传的本地模组："
+
+# v1.1.31
+msgctxt "lonely_station"
+msgid "Lonely Station"
+msgstr "单独车站"
+
+# v1.1.31
+msgctxt "main_options"
+msgid "Options"
+msgstr "选项"
+
+# v1.1.31
+msgctxt "map_names_eng"
+msgid "English"
+msgstr "英文"
+
+# v1.1.31
+msgctxt "map_names_native"
+msgid "Native"
+msgstr "当地语言"
+
+# v1.1.31
+msgctxt "map_names_prio"
+msgid "Map names priority:"
+msgstr "地图名字显示优先度："
+
+# v1.1.31
+msgctxt "mod_author"
+msgid "Author:"
+msgstr "作者："
+
+# v1.1.31
+msgctxt "mod_desc"
+msgid "Description:"
+msgstr "描述："
+
+# v1.1.31
+msgctxt "mod_name"
+msgid "Name:"
+msgstr "名称："
+
+# v1.1.31
+msgctxt "mod_source"
+msgid "Source:"
+msgstr "来源："
+
+# v1.1.31
+msgctxt "mod_source_builtin"
+msgid "Built-in"
+msgstr "内建"
+
+# v1.1.31
+msgctxt "mod_source_local"
+msgid "Local"
+msgstr "本地"
+
+# v1.1.31
+msgctxt "mod_source_steamworks_ugc"
+msgid "Steamworks UGC"
+msgstr "Steamworks UGC"
+
+# v1.1.31
+msgctxt "mod_uploader_busy"
+msgid "Uploading mod..."
+msgstr "上传模组中…"
+
+# v1.1.31
+msgctxt "mod_uploader_info"
+msgid "The mod uploader is a tool for mod developers. If you want to use mods when playing the game, subscribe to them in the Steam Workshop and enable them when creating a new game."
+msgstr "模组上传器是针对模组开发人员的工具。 如果您想在玩游戏时使用模组，请在Steam Workshop中订阅它们，并在创建新游戏时启用它们。"
+
+# v1.1.31
+msgctxt "mod_uploader_info_guide"
+msgid "Mod development guide"
+msgstr "模组开发教学"
+
+# v1.1.31
+msgctxt "mod_uploader_info_open_browser"
+msgid "Visit Workshop"
+msgstr "造访工作坊"
+
+# v1.1.31
+msgctxt "mod_uploader_info_player_workshop"
+msgid "Manage Workshop"
+msgstr "管理工作坊"
+
+# v1.1.31
+msgctxt "mod_uploader_info_use_uploader"
+msgid "Use Mod Uploader"
+msgstr "使用模组上传器"
+
+# v1.1.31
+msgctxt "mod_uploader_new_mod"
+msgid "New mod"
+msgstr "新模组"
+
+# v1.1.31
+msgctxt "mod_uploader_not_in_game"
+msgid "The mod uploader cannot be used with a loaded game."
+msgstr "模组上传器不能用于已加载的游戏。"
+
+# v1.1.31
+msgctxt "mod_uploader_update_mod"
+msgid "Update mod"
+msgstr "更新模组"
+
+# v1.1.31
+msgctxt "mod_uploader_view_ws_mod"
+msgid "View mod in Workshop"
+msgstr "于工作坊检视模组"
+
+# v1.1.31
+msgctxt "mod_version"
+msgid "Version:"
+msgstr "版本："
+
+# v1.1.31
+msgctxt "mods"
+msgid "Mods"
+msgstr "模组"
+
+# v1.1.31
+msgctxt "month_april"
+msgid "April"
+msgstr "四月"
+
+# v1.1.31
+msgctxt "month_august"
+msgid "August"
+msgstr "八月"
+
+# v1.1.31
+msgctxt "month_december"
+msgid "December"
+msgstr "十二月"
+
+# v1.1.31
+msgctxt "month_february"
+msgid "February"
+msgstr "二月"
+
+# v1.1.31
+msgctxt "month_january"
+msgid "January"
+msgstr "一月"
+
+# v1.1.31
+msgctxt "month_july"
+msgid "July"
+msgstr "七月"
+
+# v1.1.31
+msgctxt "month_june"
+msgid "June"
+msgstr "六月"
+
+# v1.1.31
+msgctxt "month_march"
+msgid "March"
+msgstr "三月"
+
+# v1.1.31
+msgctxt "month_may"
+msgid "May"
+msgstr "五月"
+
+# v1.1.31
+msgctxt "month_november"
+msgid "November"
+msgstr "十一月"
+
+# v1.1.31
+msgctxt "month_october"
+msgid "October"
+msgstr "十月"
+
+# v1.1.31
+msgctxt "month_september"
+msgid "September"
+msgstr "9月"
+
+# v1.1.31
+msgctxt "month_short_april"
+msgid "Apr"
+msgstr "4月"
+
+# v1.1.31
+msgctxt "month_short_august"
+msgid "Aug"
+msgstr "8月"
+
+# v1.1.31
+msgctxt "month_short_december"
+msgid "Dec"
+msgstr "12月"
+
+# v1.1.31
+msgctxt "month_short_february"
+msgid "Feb"
+msgstr "2月"
+
+# v1.1.31
+msgctxt "month_short_january"
+msgid "Jan"
+msgstr "1月"
+
+# v1.1.31
+msgctxt "month_short_july"
+msgid "Jul"
+msgstr "7月"
+
+# v1.1.31
+msgctxt "month_short_june"
+msgid "Jun"
+msgstr "6月"
+
+# v1.1.31
+msgctxt "month_short_march"
+msgid "Mar"
+msgstr "3月"
+
+# v1.1.31
+msgctxt "month_short_may"
+msgid "May"
+msgstr "5月"
+
+# v1.1.31
+msgctxt "month_short_november"
+msgid "Nov"
+msgstr "11月"
+
+# v1.1.31
+msgctxt "month_short_october"
+msgid "Oct"
+msgstr "10月"
+
+# v1.1.31
+msgctxt "month_short_september"
+msgid "Sep"
+msgstr "9月"
+
+# v1.1.31
+msgctxt "mp_action_allow"
+msgid "Allow"
+msgstr "允许"
+
+# v1.1.31
+msgctxt "mp_action_block"
+msgid "Block"
+msgstr "阻止"
+
+# v1.1.31
+msgctxt "mp_action_deny"
+msgid "Deny"
+msgstr "拒绝"
+
+# v1.1.31
+msgctxt "mp_action_disconnect"
+msgid "Disconnect"
+msgstr "中断连线"
+
+# v1.1.31
+msgctxt "mp_action_forget"
+msgid "Forget"
+msgstr "忘记"
+
+# v1.1.31
+msgctxt "mp_action_host_to_invite"
+msgid "Host to invite"
+msgstr "主机邀请"
+
+# v1.1.31
+msgctxt "mp_action_invite"
+msgid "Invite"
+msgstr "邀请"
+
+# v1.1.31
+msgctxt "mp_action_req_join"
+msgid "Request join"
+msgstr "要求加入"
+
+# v1.1.31
+msgctxt "mp_client_info"
+msgid "Server information"
+msgstr "伺服器资讯"
+
+# v1.1.31
+msgctxt "mp_host_label"
+msgid "Host"
+msgstr "主机"
+
+# v1.1.31
+msgctxt "mp_info_acl"
+msgid "Access"
+msgstr "访问"
+
+# v1.1.31
+msgctxt "mp_info_connected"
+msgid "Connected"
+msgstr "已连线"
+
+# v1.1.31
+msgctxt "mp_info_invite"
+msgid "Invite"
+msgstr "邀请"
+
+# v1.1.31
+msgctxt "mp_server_info"
+msgid "Server management"
+msgstr "伺服器管理"
+
+# v1.1.31
+msgctxt "mpinfo_stats_game"
+msgid "Game stats"
+msgstr "游戏统计"
+
+# v1.1.31
+msgctxt "mpinfo_stats_net"
+msgid "Net stats"
+msgstr "净数据"
+
+# v1.1.31
+msgctxt "msaa_mode"
+msgid "MSAA:"
+msgstr "MSAA:"
+
+# v1.1.31
+msgctxt "multiplayer"
+msgid "Multiplayer"
+msgstr "多人游戏"
+
+# v1.1.31
+msgctxt "new_game"
+msgid "New game"
+msgstr "创建游戏"
+
+# v1.1.31
+msgctxt "new_game_options"
+msgid "New game options"
+msgstr "创建游戏选项"
+
+# v1.1.31
+msgctxt "new_loan"
+msgid "New loan"
+msgstr "新的贷款"
+
+# v1.1.31
+msgctxt "new_mod_id_placeholder"
+msgid "<New mod>"
+msgstr "<新的模组>"
+
+# v1.1.31
+msgctxt "new_save_file_name"
+msgid "New save file name:"
+msgstr "新的储存档案名称："
+
+# v1.1.31
+msgctxt "new_save_placeholder"
+msgid "<Create new save>"
+msgstr "<创建新的储存档案>"
+
+# v1.1.31
+msgctxt "no_cash_pop_desc"
+msgid "Not enough money to build the blueprint. Delete some blueprint tracks or make more money."
+msgstr "没有足够的资金来建造蓝图。 删除一些轨道蓝图或赚更多的钱。"
+
+# v1.1.31
+msgctxt "ok"
+msgid "OK"
+msgstr "OK"
+
+# v1.1.31
+msgctxt "option_company_name"
+msgid "Company name:"
+msgstr "公司名称："
+
+# v1.1.31
+msgctxt "option_no_cash"
+msgid "Unlimited money"
+msgstr "无限资金"
+
+# v1.1.31
+msgctxt "options"
+msgid "Options"
+msgstr "选项"
+
+# v1.1.31
+msgctxt "options_general"
+msgid "General"
+msgstr "通常"
+
+# v1.1.31
+msgctxt "options_graphics"
+msgid "Graphics"
+msgstr "图像"
+
+# v1.1.31
+msgctxt "options_mods_upload"
+msgid "Uploader"
+msgstr "上传器"
+
+# v1.1.31
+msgctxt "osm_admin_level_10"
+msgid "Quarter"
+msgstr "季度"
+
+# v1.1.31
+msgctxt "osm_admin_level_2"
+msgid "Country"
+msgstr "国家"
+
+# v1.1.31
+msgctxt "osm_admin_level_3"
+msgid "Zone"
+msgstr "区域"
+
+# v1.1.31
+msgctxt "osm_admin_level_4"
+msgid "State"
+msgstr "省/州"
+
+# v1.1.31
+msgctxt "osm_admin_level_5"
+msgid "Region"
+msgstr "地区"
+
+# v1.1.31
+msgctxt "osm_admin_level_6"
+msgid "County"
+msgstr "县"
+
+# v1.1.31
+msgctxt "osm_admin_level_7"
+msgid "Metro"
+msgstr "大都会"
+
+# v1.1.31
+msgctxt "osm_admin_level_8"
+msgid "City"
+msgstr "城市"
+
+# v1.1.31
+msgctxt "osm_admin_level_9"
+msgid "Ward"
+msgstr "区"
+
+# v1.1.31
+msgctxt "overpass_n_0"
+msgid "0 overpasses"
+msgstr "0 栋立交桥"
+
+# v1.1.31
+msgctxt "overpass_n_1"
+msgid "1 overpass"
+msgstr "1 栋立交桥"
+
+# v1.1.31
+msgctxt "overpass_n_many"
+msgid "%d overpasses"
+msgstr "%d 栋立交桥"
+
+# v1.1.31
+msgctxt "overwrite"
+msgid "Overwrite"
+msgstr "覆盖"
+
+# v1.1.31
+msgctxt "overwrite_file"
+msgid "Overwrite file"
+msgstr "覆盖文件"
+
+# v1.1.31
+msgctxt "ovewrite_name"
+msgid "Overwrite {}?"
+msgstr "覆盖 {}?"
+
+# v1.1.31
+msgctxt "paste"
+msgid "Paste"
+msgstr "贴上"
+
+# v1.1.31
+msgctxt "pax_tab"
+msgid "Passengers"
+msgstr "乘客"
+
+# v1.1.31
+msgctxt "pax_waiting"
+msgid "Pax: {0} / {1}"
+msgstr "乘客数： {0} / {1}"
+
+# v1.1.31
+msgctxt "pax_waiting_detail"
+msgid "New pax: {0} / Transfer pax: {1} "
+msgstr "新的乘客数： {0} / 转乘乘客数： {1} "
+
+# v1.1.31
+msgctxt "paxlist_groupby_dest"
+msgid "Group by destination"
+msgstr "以目的地分组"
+
+# v1.1.31
+msgctxt "paxlist_groupby_none"
+msgid "Show all"
+msgstr "显示全部"
+
+# v1.1.31
+msgctxt "paxlist_groupby_origin"
+msgid "Group by origin"
+msgstr "以起点站分组"
+
+# v1.1.31
+msgctxt "paxlist_groupby_plan"
+msgid "Show trips"
+msgstr "显示旅程"
+
+# v1.1.31
+msgctxt "paxlist_n_pax"
+msgid "{} pax"
+msgstr "{} 乘客"
+
+# v1.1.31
+msgctxt "pick_a_local_mod"
+msgid "Pick a local mod"
+msgstr "选择一个本地模组"
+
+# v1.1.31
+msgctxt "pick_placeholder"
+msgid "< Pick >"
+msgstr "< 选择 >"
+
+# v1.1.31
+msgctxt "platform_n"
+msgid "Platform "
+msgstr "站台 "
+
+# v1.1.31
+msgctxt "pop_reach"
+msgid "Reach: {}"
+msgstr "覆盖人口数量： {}"
+
+# v1.1.31
+msgctxt "private"
+msgid "Private"
+msgstr "私人"
+
+# v1.1.31
+msgctxt "profile"
+msgid "Profile"
+msgstr "个人资料"
+
+# v1.1.31
+msgctxt "public"
+msgid "Public"
+msgstr "公开"
+
+# v1.1.31
+msgctxt "purchase"
+msgid "Purchase"
+msgstr "购买"
+
+# v1.1.31
+msgctxt "quickstart_guide"
+msgid "Quickstart guide"
+msgstr "新手教学"
+
+# v1.1.31
+msgctxt "quit_desktop"
+msgid "Quit to desktop"
+msgstr "离开至桌面"
+
+# v1.1.31
+msgctxt "quit_game"
+msgid "Quit game"
+msgstr "离开游戏"
+
+# v1.1.31
+msgctxt "renderer"
+msgid "Renderer:"
+msgstr "渲染器："
+
+# v1.1.31
+msgctxt "renderer_dx11"
+msgid "DirectX 11"
+msgstr "DirectX 11"
+
+# v1.1.31
+msgctxt "renderer_opengl"
+msgid "OpenGL 3.1"
+msgstr "OpenGL 3.1"
+
+# v1.1.31
+msgctxt "reset_train"
+msgid "Reset train"
+msgstr "重设列车"
+
+# v1.1.31
+msgctxt "save"
+msgid "Save"
+msgstr "储存"
+
+# v1.1.31
+msgctxt "save_file_name"
+msgid "Save file name"
+msgstr "储存档案名称"
+
+# v1.1.31
+msgctxt "save_game"
+msgid "Save game"
+msgstr "储存游戏"
+
+# v1.1.31
+msgctxt "sax_0"
+msgid "Neutral"
+msgstr "平淡"
+
+# v1.1.31
+msgctxt "sax_m1"
+msgid "Mediocre"
+msgstr "普通"
+
+# v1.1.31
+msgctxt "sax_m2"
+msgid "Bad"
+msgstr "差"
+
+# v1.1.31
+msgctxt "sax_m3"
+msgid "Very bad"
+msgstr "非常差"
+
+# v1.1.31
+msgctxt "sax_p1"
+msgid "Good"
+msgstr "好"
+
+# v1.1.31
+msgctxt "sax_p2"
+msgid "Very good"
+msgstr "非常好"
+
+# v1.1.31
+msgctxt "sax_p3"
+msgid "Excellent"
+msgstr "绝佳"
+
+# v1.1.31
+msgctxt "sax_score"
+msgid "Satisfaction: {:.2f}"
+msgstr "满意度： {：.2f}"
+
+# v1.1.31
+msgctxt "scaling_mode"
+msgid "Scaling:"
+msgstr "缩放："
+
+# v1.1.31
+msgctxt "scaling_mode_auto"
+msgid "Auto"
+msgstr "自动"
+
+# v1.1.31
+msgctxt "search_section_lines"
+msgid "Lines"
+msgstr "路线"
+
+# v1.1.31
+msgctxt "search_section_nearby"
+msgid "Nearby"
+msgstr "邻近"
+
+# v1.1.31
+msgctxt "search_section_stations"
+msgid "Stations"
+msgstr "车站"
+
+# v1.1.31
+msgctxt "search_section_trains"
+msgid "Trains"
+msgstr "列车"
+
+# v1.1.31
+msgctxt "search_section_world"
+msgid "World"
+msgstr "世界"
+
+# v1.1.31
+msgctxt "selection_blueprint_bill"
+msgid "Selected blueprints bill"
+msgstr "选取部份的蓝图费用"
+
+# v1.1.31
+msgctxt "settings"
+msgid "Settings"
+msgstr "设定"
+
+# v1.1.31
+msgctxt "single_player"
+msgid "Single player"
+msgstr "单人游戏"
+
+# v1.1.31
+msgctxt "start_game"
+msgid "Start game"
+msgstr "开始游戏"
+
+# v1.1.31
+msgctxt "station_name_edit"
+msgid "Name:"
+msgstr "名称："
+
+# v1.1.31
+msgctxt "station_name_use_auto"
+msgid "Use automatic name"
+msgstr "使用自动生成名称"
+
+# v1.1.31
+msgctxt "station_pop_area"
+msgid "Area:"
+msgstr "覆盖区域大小："
+
+# v1.1.31
+msgctxt "stations_n_0"
+msgid "0 stations"
+msgstr "0个车站"
+
+# v1.1.31
+msgctxt "stations_n_1"
+msgid "1 station"
+msgstr "1个车站"
+
+# v1.1.31
+msgctxt "stations_n_many"
+msgid "%d stations"
+msgstr "%d个车站"
+
+# v1.1.31
+msgctxt "steam_chat"
+msgid "Steam Chat and Friends"
+msgstr "Steam好友与聊天"
+
+# v1.1.31
+msgctxt "steam_chat_client_info"
+msgid "The Join Game options in Steam Chat and Steam Friends can be used to request access to other player games."
+msgstr "Steam聊天和Steam好友中的加入游戏选项可用于请求访问其他玩家游戏。"
+
+# v1.1.31
+msgctxt "steam_chat_server_info"
+msgid "The Invite options in Steam Chat and Steam Friends can be used to invite other players to your hosted game. Your settings for the the Access rules apply to Steam invites."
+msgstr "Steam聊天和Steam好友中的邀请选项可用于邀请其他玩家加入您的主持游戏。 您对“访问”条件的设定适用于Steam邀请。"
+
+# v1.1.31
+msgctxt "steam_friends"
+msgid "Steam Friends"
+msgstr "Steam朋友"
+
+# v1.1.31
+msgctxt "steamworks_id"
+msgid "Steamworks ID:"
+msgstr "Steam工作坊 ID："
+
+# v1.1.31
+msgctxt "stop_idx"
+msgid "Stop {}"
+msgstr "车站{}"
+
+# v1.1.31
+msgctxt "stops_n_0"
+msgid "0 stops"
+msgstr "0个车站"
+
+# v1.1.31
+msgctxt "stops_n_1"
+msgid "1 stop"
+msgstr "1个车站"
+
+# v1.1.31
+msgctxt "stops_n_many"
+msgid "%d stops"
+msgstr "%d个车站"
+
+# v1.1.31
+msgctxt "strangers"
+msgid "Strangers"
+msgstr "陌生人"
+
+# v1.1.31
+msgctxt "subs_in_workshop"
+msgid "Subscribe in Workshop"
+msgstr "于工作坊订阅"
+
+# v1.1.31
+msgctxt "time_h_m"
+msgid "{0}h {1}m"
+msgstr "{0}小时 {1}分钟"
+
+# v1.1.31
+msgctxt "time_m"
+msgid "{}m"
+msgstr "{}分钟"
+
+# v1.1.31
+msgctxt "time_s"
+msgid "{}s"
+msgstr "{}秒"
+
+# v1.1.31
+msgctxt "title"
+msgid "Title:"
+msgstr "标题："
+
+# v1.1.31
+msgctxt "tooltip_demand"
+msgid "Local {0}% | Regional {1}% | Long distance {2}%"
+msgstr "当地 {0}% | 区域 {1}% | 长途 {2}%"
+
+# v1.1.31
+msgctxt "total"
+msgid "Total"
+msgstr "总计"
+
+# v1.1.31
+msgctxt "track_editor"
+msgid "Tracks"
+msgstr "轨道"
+
+# v1.1.31
+msgctxt "track_ground"
+msgid "Ground"
+msgstr "地面"
+
+# v1.1.31
+msgctxt "track_ground_crossings"
+msgid "Ground (with road crossings)"
+msgstr "地面(含铁路道囗)"
+
+# v1.1.31
+msgctxt "track_ground_underpasses"
+msgid "Ground"
+msgstr "地面"
+
+# v1.1.31
+msgctxt "track_hits"
+msgid "track hits"
+msgstr "轨道冲突"
+
+# v1.1.31
+msgctxt "track_metro1"
+msgid "Metro depth 1"
+msgstr "铁路深度1"
+
+# v1.1.31
+msgctxt "track_metro2"
+msgid "Metro depth 2"
+msgstr "铁路深度2"
+
+# v1.1.31
+msgctxt "track_tram"
+msgid "Tram"
+msgstr "电车"
+
+# v1.1.31
+msgctxt "track_trench"
+msgid "Trench"
+msgstr "渠沟"
+
+# v1.1.31
+msgctxt "track_tunnel1"
+msgid "Tunnel"
+msgstr "隧道"
+
+# v1.1.31
+msgctxt "track_tunnel2"
+msgid "Tunnel depth 4"
+msgstr "隧道深度 4"
+
+# v1.1.31
+msgctxt "track_viaduct"
+msgid "Viaduct"
+msgstr "高架桥"
+
+# v1.1.31
+msgctxt "train_base_color_edit"
+msgid "Base color:"
+msgstr "基础颜色："
+
+# v1.1.31
+msgctxt "train_bill"
+msgid "Train bill"
+msgstr "列车费用"
+
+# v1.1.31
+msgctxt "train_clone"
+msgid "Clone"
+msgstr "克隆"
+
+# v1.1.31
+msgctxt "train_code_edit"
+msgid "Serial:"
+msgstr "序列号："
+
+# v1.1.31
+msgctxt "train_decal_color_edit"
+msgid "Decal color:"
+msgstr "贴花颜色："
+
+# v1.1.31
+msgctxt "train_decal_edit"
+msgid "Decal:"
+msgstr "贴花："
+
+# v1.1.31
+msgctxt "train_decal_pick_edit"
+msgid "Pick a decal"
+msgstr "选择贴花"
+
+# v1.1.31
+msgctxt "train_decal_use_line_color"
+msgid "Use line color"
+msgstr "使用路线颜色"
+
+# v1.1.31
+msgctxt "train_info_destination"
+msgid "Destination:"
+msgstr "目的地："
+
+# v1.1.31
+msgctxt "train_info_dim"
+msgid "Dimensions:"
+msgstr "外型尺寸："
+
+# v1.1.31
+msgctxt "train_info_dim_d"
+msgid "{0} cars / {1:.2f}m / {2:.2f}m"
+msgstr "{0} 卡 / {1:.2f}米 / {2:.2f}米"
+
+# v1.1.31
+msgctxt "train_info_empty_mass"
+msgid "Empty mass:"
+msgstr "空重："
+
+# v1.1.31
+msgctxt "train_info_line"
+msgid "Line:"
+msgstr "路线："
+
+# v1.1.31
+msgctxt "train_info_location"
+msgid "Location:"
+msgstr "目前位置："
+
+# v1.1.31
+msgctxt "train_info_maintenance_cost_f"
+msgid "${} per day"
+msgstr "每天${}"
+
+# v1.1.31
+msgctxt "train_info_mass"
+msgid "Mass / empty:"
+msgstr "总重 / 空重："
+
+# v1.1.31
+msgctxt "train_info_max_pax"
+msgid "Max pax:"
+msgstr "最高乘客数："
+
+# v1.1.31
+msgctxt "train_info_max_speed"
+msgid "Max speed:"
+msgstr "最高速度："
+
+# v1.1.31
+msgctxt "train_info_pax"
+msgid "Pax / max:"
+msgstr "现时乘客数 / 最大乘客数："
+
+# v1.1.31
+msgctxt "train_info_running_cost"
+msgid "Running cost:"
+msgstr "运作成本："
+
+# v1.1.31
+msgctxt "train_info_running_cost_f"
+msgid "${:.4} per km per pax"
+msgstr "每公里${:.4}(人)"
+
+# v1.1.31
+msgctxt "train_info_speed"
+msgid "Speed / max:"
+msgstr "现时速度 / 最大速度："
+
+# v1.1.31
+msgctxt "train_info_status"
+msgid "Status:"
+msgstr "状态："
+
+# v1.1.31
+msgctxt "train_info_status_circulation"
+msgid "Running"
+msgstr "运作中"
+
+# v1.1.31
+msgctxt "train_info_status_in_storage"
+msgid "Stored"
+msgstr "待机中"
+
+# v1.1.31
+msgctxt "train_info_status_lost_or_bad_orders"
+msgid "Lost or bad orders"
+msgstr "迷路或错误次序"
+
+# v1.1.31
+msgctxt "train_info_status_no_path_to_destination"
+msgid "No path to destination"
+msgstr "没有路径前往目的地"
+
+# v1.1.31
+msgctxt "train_info_storing"
+msgid "Storing in:"
+msgstr "待机于："
+
+# v1.1.31
+msgctxt "train_intervention_dialog_desc"
+msgid "This intervention will reset the train position to its next stop or depot, pay the costs of relocation, refund its fares, and pay a compensation fine. The price is ${}."
+msgstr "这次强行调动将列车的位置复位到下一个车站或车厂，将支付搬迁费用，退还车费并支付罚款。 价格为$ {}。"
+
+# v1.1.31
+msgctxt "train_intervention_dialog_title"
+msgid "Train intervention"
+msgstr "列车强行调动"
+
+# v1.1.31
+msgctxt "train_invalid_order"
+msgid "Invalid order"
+msgstr "无效次序"
+
+# v1.1.31
+msgctxt "train_model_edit"
+msgid "Model:"
+msgstr "车型："
+
+# v1.1.31
+msgctxt "train_n_cars_edit"
+msgid "Cars:"
+msgstr "卡："
+
+# v1.1.31
+msgctxt "train_n_units"
+msgid "Units:"
+msgstr "车组："
+
+# v1.1.31
+msgctxt "train_name_edit"
+msgid "Name:"
+msgstr "名称："
+
+# v1.1.31
+msgctxt "train_purchase_no_cash"
+msgid "Not enough money for purchase"
+msgstr "不够资金购买"
+
+# v1.1.31
+msgctxt "train_purchase_no_cash_desc"
+msgid "Not enough money to purchase the train(s). Pick a cheaper train, less trains, less cars, or make more money."
+msgstr "没有足够的资金来购买列车。 建议选择更便宜的列车、更少的列车、更少的车卡、或赚取更多的资金。"
+
+# v1.1.31
+msgctxt "train_sched_add"
+msgid "Toggle new slots mode"
+msgstr "切换至增加时段模式"
+
+# v1.1.31
+msgctxt "train_sched_add_help"
+msgid "Click anywhere to add a new schedule slot"
+msgstr "左键任何地方以新增时间段"
+
+# v1.1.31
+msgctxt "train_sched_clear_all_multi"
+msgid "Delete all {} slots"
+msgstr "删除列车{}的所有时间段"
+
+# v1.1.31
+msgctxt "train_sched_clear_all_single"
+msgid "Delete all slots"
+msgstr "删除所有时间段"
+
+# v1.1.31
+msgctxt "train_sched_clear_day"
+msgid "Delete all {0} slots from train {1}"
+msgstr "删除列车{1}在{0}的所有时间段"
+
+# v1.1.31
+msgctxt "train_sched_copy_day"
+msgid "Copy all {0} slots from train {1}"
+msgstr "复制列车{1}在{0}的所有时间段"
+
+# v1.1.31
+msgctxt "train_sched_copy_slot"
+msgid "Copy selected slot"
+msgstr "复制所选的时间段"
+
+# v1.1.31
+msgctxt "train_sched_copy_week"
+msgid "Copy entire week schedule of train {}"
+msgstr "复制列车{}的整个时间段"
+
+# v1.1.31
+msgctxt "train_sched_del"
+msgid "Delete selected slot"
+msgstr "删除所选的时间段"
+
+# v1.1.31
+msgctxt "train_sched_depot_pick"
+msgid "Pick depot"
+msgstr "选择车厂"
+
+# v1.1.31
+msgctxt "train_sched_line"
+msgid "Line:"
+msgstr "路线："
+
+# v1.1.31
+msgctxt "train_sched_new_slot"
+msgid "New"
+msgstr "新增"
+
+# v1.1.31
+msgctxt "train_sched_noun_all"
+msgid "All"
+msgstr "全部"
+
+# v1.1.31
+msgctxt "train_sched_noun_day"
+msgid "Day"
+msgstr "单天"
+
+# v1.1.31
+msgctxt "train_sched_noun_slot"
+msgid "Slot"
+msgstr "时段"
+
+# v1.1.31
+msgctxt "train_sched_noun_train"
+msgid "Train"
+msgstr "列车"
+
+# v1.1.31
+msgctxt "train_sched_noun_week"
+msgid "Week"
+msgstr "星期"
+
+# v1.1.31
+msgctxt "train_sched_noun_week_all"
+msgid "Week *"
+msgstr "星期(全部)"
+
+# v1.1.31
+msgctxt "train_sched_paste_all_day"
+msgid "Paste slots in every day"
+msgstr "在每一天贴上时间段"
+
+# v1.1.31
+msgctxt "train_sched_paste_all_train"
+msgid "Paste slots in every train {} schedule"
+msgstr "在所有列车 {} 的时间表中贴上时间段"
+
+# v1.1.31
+msgctxt "train_sched_paste_day"
+msgid "Paste slots on train {0} {1} schedule"
+msgstr "为列车{0}贴上{1}的时间段"
+
+# v1.1.31
+msgctxt "train_sched_paste_week"
+msgid "Replace entire week schedule in train {}"
+msgstr "取代列车{}整个星期的时间表"
+
+# v1.1.31
+msgctxt "train_sched_paste_week_all"
+msgid "Replace entire week schedule in all trains"
+msgstr "取代所有列车整个星期时间表"
+
+# v1.1.31
+msgctxt "train_sched_slot_kind"
+msgid "Order:"
+msgstr "次序："
+
+# v1.1.31
+msgctxt "train_sched_slot_kind_depot"
+msgid "Store in depot"
+msgstr "于车厂待机"
+
+# v1.1.31
+msgctxt "train_sched_slot_kind_line"
+msgid "Run a line"
+msgstr "于路线上运行"
+
+# v1.1.31
+msgctxt "train_sched_start"
+msgid "Start time:"
+msgstr "开始时间："
+
+# v1.1.31
+msgctxt "train_sched_start_stop"
+msgid "Start from:"
+msgstr "起点站："
+
+# v1.1.31
+msgctxt "train_total_price_1"
+msgid "Total for 1 unit"
+msgstr "总共1组车组"
+
+# v1.1.31
+msgctxt "train_total_price_many"
+msgid "Total for %d units"
+msgstr "总共%d组车组"
+
+# v1.1.31
+msgctxt "traineditor_clear_selection"
+msgid "Clear selection"
+msgstr "清除选取范围"
+
+# v1.1.31
+msgctxt "traineditor_overflow_desc"
+msgid "Too many trains selected to show the slot editor, but it is still possible to use some bulk editing operations."
+msgstr "太多列车被选择到时间段编辑器，但是仍可以使用部份批量编辑操作。"
+
+# v1.1.31
+msgctxt "traineditor_select_all"
+msgid "Select all trains"
+msgstr "选择所有列车"
+
+# v1.1.31
+msgctxt "traineditor_tooltip_buy_mode"
+msgid "Purchase new trains"
+msgstr "购买新列车"
+
+# v1.1.31
+msgctxt "traineditor_tooltip_list_mode"
+msgid "List trains and edit their details and schedule"
+msgstr "列出火车并编辑其详细资讯和时间表"
+
+# v1.1.31
+msgctxt "traineditor_tooltip_sched_mode"
+msgid "Edit the schedule of multiple trains simultaneously"
+msgstr "同时编辑多列火车的时间表"
+
+# v1.1.31
+msgctxt "traineditor_tooltip_tz_selector"
+msgid "Time zone"
+msgstr "时区"
+
+# v1.1.31
+msgctxt "traineditor_tz_auto"
+msgid "Auto"
+msgstr "自动"
+
+# v1.1.31
+msgctxt "trains"
+msgid "Trains"
+msgstr "列车"
+
+# v1.1.31
+msgctxt "trains_models_n_0"
+msgid "0 models"
+msgstr "0种 车型"
+
+# v1.1.31
+msgctxt "trains_models_n_1"
+msgid "1 model"
+msgstr "1种 车型"
+
+# v1.1.31
+msgctxt "trains_models_n_many"
+msgid "%d models"
+msgstr "%d种 车型"
+
+# v1.1.31
+msgctxt "trains_n_0"
+msgid "0 trains"
+msgstr "0列 列车"
+
+# v1.1.31
+msgctxt "trains_n_1"
+msgid "1 train"
+msgstr "1列 列车"
+
+# v1.1.31
+msgctxt "trains_n_many"
+msgid "%d trains"
+msgstr "%d列 列车"
+
+# v1.1.31
+msgctxt "ugc_error_conn"
+msgid "Error while connecting with Steamworks"
+msgstr "连线Steamworks时发生错误"
+
+# v1.1.31
+msgctxt "ugc_error_logged"
+msgid "Must be logged into Steam to perform this action"
+msgstr "必须登入Steam才能执行此操作"
+
+# v1.1.31
+msgctxt "ugc_error_priv"
+msgid "Not enough privileges with the current user account in Steam"
+msgstr "目前用户中的Steam帐户权限不足"
+
+# v1.1.31
+msgctxt "ugc_error_timeout"
+msgid "Timeout while connecting with Steam"
+msgstr "与Steam连线逾时"
+
+# v1.1.31
+msgctxt "ugc_some_rule_req"
+msgid "Selected local mod is empty"
+msgstr "所选的本地模组为空白"
+
+# v1.1.31
+msgctxt "ugc_valid_desc_req"
+msgid "Description is required"
+msgstr "描述为必填项"
+
+# v1.1.31
+msgctxt "ugc_valid_desc_too_long"
+msgid "Description is too long"
+msgstr "描述内容过长"
+
+# v1.1.31
+msgctxt "ugc_valid_folder_req"
+msgid "A valid local mod is required"
+msgstr "需要有效的本地模组"
+
+# v1.1.31
+msgctxt "ugc_valid_image_req"
+msgid "An icon image file is required"
+msgstr "需要图示图片"
+
+# v1.1.31
+msgctxt "ugc_valid_title_too_long"
+msgid "Title is too long"
+msgstr "标题内容过长"
+
+# v1.1.31
+msgctxt "ugc_warn_already"
+msgid "A Mod is still being created and/or updated, please wait"
+msgstr "模组仍在建立和/或更新中，请稍候"
+
+# v1.1.31
+msgctxt "unit_price"
+msgid "Unit price"
+msgstr "单位价格"
+
+# v1.1.31
+msgctxt "unknown"
+msgid "Unknown"
+msgstr "未知"
+
+# v1.1.31
+msgctxt "update_note"
+msgid "Update note:"
+msgstr "更新日志："
+
+# v1.1.31
+msgctxt "upload_mod"
+msgid "Upload mod"
+msgstr "上传模组"
+
+# v1.1.31
+msgctxt "view_in_workshop"
+msgid "View in Workshop"
+msgstr "于工作坊查看"
+
+# v1.1.31
+msgctxt "visibility"
+msgid "Visibility:"
+msgstr "可见性："
+
+# v1.1.31
+msgctxt "vsync_mode"
+msgid "VSync:"
+msgstr "VSync:"
+
+# v1.1.31
+msgctxt "warning"
+msgid "Warning"
+msgstr "警吿"
+
+# v1.1.31
+msgctxt "waypoint"
+msgid "Waypoint"
+msgstr "路径点"
+
+# v1.1.31
+msgctxt "weekday_friday"
+msgid "Friday"
+msgstr "星期五"
+
+# v1.1.31
+msgctxt "weekday_monday"
+msgid "Monday"
+msgstr "星期一"
+
+# v1.1.31
+msgctxt "weekday_saturday"
+msgid "Saturday"
+msgstr "星期六"
+
+# v1.1.31
+msgctxt "weekday_short_friday"
+msgid "Fri"
+msgstr "五"
+
+# v1.1.31
+msgctxt "weekday_short_monday"
+msgid "Mon"
+msgstr "一"
+
+# v1.1.31
+msgctxt "weekday_short_saturday"
+msgid "Sat"
+msgstr "六"
+
+# v1.1.31
+msgctxt "weekday_short_sunday"
+msgid "Sun"
+msgstr "日"
+
+# v1.1.31
+msgctxt "weekday_short_thursday"
+msgid "Thu"
+msgstr "四"
+
+# v1.1.31
+msgctxt "weekday_short_tuesday"
+msgid "Tue"
+msgstr "二"
+
+# v1.1.31
+msgctxt "weekday_short_wednesday"
+msgid "Wed"
+msgstr "三"
+
+# v1.1.31
+msgctxt "weekday_sunday"
+msgid "Sunday"
+msgstr "星期日"
+
+# v1.1.31
+msgctxt "weekday_thursday"
+msgid "Thursday"
+msgstr "星期四"
+
+# v1.1.31
+msgctxt "weekday_tuesday"
+msgid "Tuesday"
+msgstr "星期二"
+
+# v1.1.31
+msgctxt "weekday_wednesday"
+msgid "Wednesday"
+msgstr "星期三"
+
+# v1.1.31
+msgctxt "workshop_more_langs"
+msgid "More languages"
+msgstr "更多语言"
+
+# v1.1.31
+msgctxt "wrong_length"
+msgid "wrong length"
+msgstr "错误长度"

@@ -1,0 +1,65 @@
+[ModMeta]
+schema=1
+name=DJJ1
+author=MikesonZhang
+desc=DJ1型“蓝箭”电力动车组是中国铁路的高速列车之ー,由株洲电力机车厂、长春客车厂及株洲电力机车研究所于2000年联合研制成功家计生产8组。“蓝箭”电力动车组为动力集中式的推挽式电力动车组,采用交ー直一交流电传动,最高运营速度为200公里小时。所有“蓝"列车均由广州中车公司拥有,2001年起租给广深铁路股份有限公司使用,2008年起提供予成都铁路局使用。2012年5月10日退役。
+version=1.0.0
+
+[TrainUnit]
+schema=1
+id=DJJ1_head
+name_loc=DJJ1 头车
+name_en=DJJ1 头车
+length=20.50
+width=3.10
+max_speed=200
+power=1200
+empty_mass=19500
+price=2680000
+max_pax=76
+cost_per_km_per_pax=0.03
+cost_per_day=228
+tex_base=DJJ1/loco_public0.png
+tex_top=DJJ1/head.png
+tex_decors=DJJ1/loco_public1.png
+tex_m_width=19.79
+tex_m_height=3.10
+
+[TrainUnit]
+schema=1
+id=DJJ1_car
+name_loc=DJJ1 中间车
+name_en=DJJ1 中间车
+length=25.5
+width=3.10
+max_speed=200
+power=0
+empty_mass=19500
+price=1600000
+max_pax=98
+cost_per_km_per_pax=0.03
+cost_per_day=228
+tex_base=DJJ1/car_public0.png
+tex_top=DJJ1/car.png
+tex_decors=DJJ1/car_public1.png
+tex_m_width=25.5
+tex_m_height=3.10
+
+[TrainMultipleUnit]
+schema=2
+id=DJJ1_mu
+name_loc=DJJ1_name
+name_en=DJJ1
+tags=high-speed,standard,electric
+introduced=200001
+retired=2035
+countries_built=cn
+countries_operated=cn
+description_loc=DJJ1_mu
+description_en=
+photo=photo_public_domain.png
+default_code=T
+default_name=DJJ1
+composition=DJJ1_loc,蓝箭号 7节编组,DJJ1_head,DJJ1_car 5 5 5,DJJ1_head flip
+composition=DJJ1_loc1,蓝箭号 12节编组,DJJ1_head,DJJ1_car 10 10 10,DJJ1_head flip
+

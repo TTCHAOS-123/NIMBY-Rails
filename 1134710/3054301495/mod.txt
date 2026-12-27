@@ -1,0 +1,470 @@
+[ModMeta]
+schema = 1
+name = Melbourne & PTV Transport Overlay
+author = JJRol
+desc = Shows a Metro Trains Melbourne and V/Line transport overlay, with their corresponding colours
+version = 1.0.0
+
+[StyleLine]
+and railway = rail
+and not tunnel = yes
+visual_layer_bias = 5
+pass1_color = #00000000
+pass2_color = #000000ff
+pass2_half_stroke_px_dec=5
+
+[StyleLine]
+and railway = rail
+and tunnel = yes
+visual_layer_bias = 5
+pass1_color = #00000000
+pass2_color = #444444ff
+pass2_half_stroke_px_dec=5
+
+[StyleLine]
+or railway = platform
+visual_layer_bias = 5
+pass1_color = #00000000
+pass2_color = #004d4dff
+pass2_half_stroke_px_dec=10
+
+;---------------------------------------------------------------
+
+[StyleLine]
+and railway = rail
+and electrified = contact_line
+and gauge = 1600
+visual_layer_bias = 5
+pass1_color = #00000000
+pass2_color = #008cd0ff
+pass2_half_stroke_px_dec=10
+
+[StyleLine]
+and railway = rail
+and bridge = yes
+and electrified = contact_line
+and gauge = 1600
+visual_layer_bias = 5
+pass1_color = #00000000
+pass2_color = #005580ff
+pass2_half_stroke_px_dec=10
+
+[StyleLine]
+and railway = rail
+and tunnel = yes
+and electrified = contact_line
+and gauge = 1600
+visual_layer_bias = 5
+pass1_color = #00000000
+pass2_color = #80d4ffff
+pass2_half_stroke_px_dec=10
+
+[StyleLine]
+and railway = rail
+and usage = main
+and electrified = contact_line
+and gauge = 1600
+visual_layer_bias = 5
+pass1_color = #00000000
+pass2_color = #008cd0ff
+pass2_half_stroke_px_dec=10
+
+[StyleLine]
+and railway = rail
+and usage = main
+and bridge = yes
+and electrified = contact_line
+and gauge = 1600
+visual_layer_bias = 5
+pass1_color = #00000000
+pass2_color = #005580ff
+pass2_half_stroke_px_dec=10
+
+[StyleLine]
+and railway = rail
+and usage = main
+and tunnel = yes
+and electrified = contact_line
+and gauge = 1600
+visual_layer_bias = 5
+pass1_color = #00000000
+pass2_color = #80d4ffff
+pass2_half_stroke_px_dec=10
+
+[StyleLine]
+and railway = rail
+and usage = branch
+and electrified = contact_line
+and gauge = 1600
+visual_layer_bias = 5
+pass1_color = #00000000
+pass2_color = #008cd0ff
+pass2_half_stroke_px_dec=10
+
+[StyleLine]
+and railway = rail
+and usage = branch
+and bridge = yes
+and electrified = contact_line
+and gauge = 1600
+visual_layer_bias = 5
+pass1_color = #00000000
+pass2_color = #005580ff
+pass2_half_stroke_px_dec=10
+
+[StyleLine]
+and railway = rail
+and usage = branch
+and tunnel = yes
+and electrified = contact_line
+and gauge = 1600
+visual_layer_bias = 5
+pass1_color = #00000000
+pass2_color = #80d4ffff
+pass2_half_stroke_px_dec=10
+
+;Construction
+
+[StyleLine]
+and railway = construction
+and electrified = contact_line
+and gauge = 1600
+visual_layer_bias = 5
+pass1_color = #00000000
+pass2_color = #008cd0ff
+pass2_half_stroke_px_dec=10
+
+[StyleLine]
+and railway = construction
+and bridge = yes
+and electrified = contact_line
+and gauge = 1600
+visual_layer_bias = 5
+pass1_color = #00000000
+pass2_color = #005580ff
+pass2_half_stroke_px_dec=10
+
+[StyleLine]
+and railway = construction
+and tunnel = yes
+and electrified = contact_line
+and gauge = 1600
+visual_layer_bias = 5
+pass1_color = #00000000
+pass2_color = #80d4ffff
+pass2_half_stroke_px_dec=10
+
+[StyleLine]
+and railway = construction
+and usage = main
+and electrified = contact_line
+and gauge = 1600
+visual_layer_bias = 5
+pass1_color = #00000000
+pass2_color = #008cd0ff
+pass2_half_stroke_px_dec=10
+
+[StyleLine]
+and railway = construction
+and usage = main
+and bridge = yes
+and electrified = contact_line
+and gauge = 1600
+visual_layer_bias = 5
+pass1_color = #00000000
+pass2_color = #005580ff
+pass2_half_stroke_px_dec=10
+
+[StyleLine]
+and railway = construction
+and usage = main
+and tunnel = yes
+and electrified = contact_line
+and gauge = 1600
+visual_layer_bias = 5
+pass1_color = #00000000
+pass2_color = #80d4ffff
+pass2_half_stroke_px_dec=10
+
+[StyleLine]
+and railway = construction
+and usage = branch
+and electrified = contact_line
+and gauge = 1600
+visual_layer_bias = 5
+pass1_color = #00000000
+pass2_color = #008cd0ff
+pass2_half_stroke_px_dec=10
+
+[StyleLine]
+and railway = construction
+and usage = branch
+and bridge = yes
+and electrified = contact_line
+and gauge = 1600
+visual_layer_bias = 5
+pass1_color = #00000000
+pass2_color = #005580ff
+pass2_half_stroke_px_dec=10
+
+[StyleLine]
+and railway = construction
+and usage = branch
+and tunnel = yes
+and electrified = contact_line
+and gauge = 1600
+visual_layer_bias = 5
+pass1_color = #00000000
+pass2_color = #80d4ffff
+pass2_half_stroke_px_dec=10
+
+;V/LINE
+
+[StyleLine]
+and railway = rail
+and usage = main
+and electrified = no
+and gauge = 1600
+visual_layer_bias = 5
+pass1_color = #00000000
+pass2_color = #7e3e98ff
+pass2_half_stroke_px_dec=10
+
+[StyleLine]
+and railway = rail
+and usage = main
+and bridge = yes
+and electrified = no
+and gauge = 1600
+visual_layer_bias = 5
+pass1_color = #00000000
+pass2_color = #4b255bff
+pass2_half_stroke_px_dec=10
+
+[StyleLine]
+and railway = rail
+and usage = main
+and tunnel = yes
+and electrified = no
+and gauge = 1600
+visual_layer_bias = 5
+pass1_color = #00000000
+pass2_color = #cba4daff
+pass2_half_stroke_px_dec=10
+
+[StyleLine]
+and railway = rail
+and usage = branch
+and electrified = no
+and gauge = 1600
+visual_layer_bias = 5
+pass1_color = #00000000
+pass2_color = #008cd0ff
+pass2_half_stroke_px_dec=10
+
+[StyleLine]
+and railway = rail
+and usage = branch
+and bridge = yes
+and electrified = no
+and gauge = 1600
+visual_layer_bias = 5
+pass1_color = #00000000
+pass2_color = #008cd0ff
+pass2_half_stroke_px_dec=10
+
+[StyleLine]
+and railway = rail
+and usage = branch
+and tunnel = yes
+and electrified = no
+and gauge = 1600
+visual_layer_bias = 5
+pass1_color = #00000000
+pass2_color = #66ccffff
+pass2_half_stroke_px_dec=10
+
+;------------------------------------------------------------------------------------------------
+
+[StyleLine]
+and railway = tram
+and electrified = contact_line
+visual_layer_bias = 5
+pass1_color = #00000000
+pass2_color = #72bf44ff
+pass2_half_stroke_px_dec=10
+
+[StyleLine]
+and railway = tram
+and bridge = yes
+and electrified = contact_line
+visual_layer_bias = 5
+pass1_color = #00000000
+pass2_color = #385e21ff
+pass2_half_stroke_px_dec=10
+
+[StyleLine]
+and railway = tram
+and tunnel = yes
+and electrified = contact_line
+visual_layer_bias = 5
+pass1_color = #00000000
+pass2_color = #b7dea0ff
+pass2_half_stroke_px_dec=10
+
+[StyleLine]
+and railway = tram
+and service = yard
+visual_layer_bias = 5
+pass1_color = #00000000
+pass2_color = #000000ff
+pass2_half_stroke_px_dec=5
+
+[StyleLine]
+and railway = tram
+and service = yard
+and bridge = yes
+visual_layer_bias = 5
+pass1_color = #00000000
+pass2_color = #000000ff
+pass2_half_stroke_px_dec=5
+
+[StyleLine]
+and railway = tram
+and service = yard
+and tunnel = yes
+visual_layer_bias = 5
+pass1_color = #00000000
+pass2_color = #444444ff
+pass2_half_stroke_px_dec=5
+
+[StyleLine]
+and railway = tram
+and service = siding
+and electrified = contact_line
+visual_layer_bias = 5
+pass1_color = #00000000
+pass2_color = #000000ff
+pass2_half_stroke_px_dec=5
+
+[StyleLine]
+and railway = tram
+and service = siding
+and bridge = yes
+and electrified = contact_line
+visual_layer_bias = 5
+pass1_color = #00000000
+pass2_color = #000000ff
+pass2_half_stroke_px_dec=5
+
+[StyleLine]
+and railway = tram
+and service = siding
+and tunnel = yes
+and electrified = contact_line
+visual_layer_bias = 5
+pass1_color = #00000000
+pass2_color = #444444ff
+pass2_half_stroke_px_dec=5
+
+;--------------------------------------------------------------------------------------------------
+
+
+[StyleLine]
+and railway = rail
+and service = spur
+visual_layer_bias = 5
+pass1_color = #00000000
+pass2_color = #6e3200ff
+pass2_half_stroke_px_dec=5
+
+[StyleLine]
+and railway = rail
+and usage = industrial
+and not tunnel = yes
+visual_layer_bias = 5
+pass1_color = #00000000
+pass2_color = #6e3200ff
+pass2_half_stroke_px_dec=5
+
+[StyleLine]
+and railway = rail
+and usage = industrial
+visual_layer_bias = 5
+pass1_color = #00000000
+pass2_color = #6e3200ff
+pass2_half_stroke_px_dec=5
+
+[StyleLine]
+and railway = rail
+and service = yard
+and not tunnel = yes
+visual_layer_bias = 5
+pass1_color = #00000000
+pass2_color = #000000ff
+pass2_half_stroke_px_dec=5
+
+[StyleLine]
+and railway = rail
+and service = yard
+and tunnel = yes
+visual_layer_bias = 5
+pass1_color = #00000000
+pass2_color = #444444ff
+pass2_half_stroke_px_dec=5
+
+[StyleLine]
+and railway = rail
+and service = siding
+and not tunnel = yes
+visual_layer_bias = 5
+pass1_color = #00000000
+pass2_color = #000000ff
+pass2_half_stroke_px_dec=5
+
+[StyleLine]
+and railway = rail
+and service = siding
+and tunnel = yes
+visual_layer_bias = 5
+pass1_color = #00000000
+pass2_color = #444444ff
+pass2_half_stroke_px_dec=5
+
+[StyleLine]
+and railway = disused
+visual_layer_bias = 5
+and not tunnel = yes
+pass1_color = #00000000
+pass2_color = #a56400ff
+pass2_half_stroke_px_dec=10
+
+[StyleLine]
+and railway = disused
+visual_layer_bias = 5
+and tunnel = yes
+pass1_color = #00000000
+pass2_color = #dfd3cdff
+pass2_half_stroke_px_dec=10
+
+[StyleLine]
+and railway = abandoned
+visual_layer_bias = 5
+pass1_color = #00000000
+pass2_color = #7F6A62ff
+pass2_half_stroke_px_dec=10
+
+# [StyleLine]
+# and railway = station, platform, halt
+# visual_layer_bias = 5
+# pass1_color = #00000000
+# pass2_color = #FF00FFFF
+# pass2_half_stroke_px_dec=10
+
+
+
+
+
+
+
+

@@ -1,0 +1,1084 @@
+[ModMeta]
+schema=1
+name=Show existing railways
+author=LVSKB
+desc=Shows the existing railways
+version=3.2.0
+;V3.2.0 1.19 update
+;V3.0.1 added or railway = platform_edge to the platform tags
+;V3.1.0 added previously missing monorail as seperate color in dark pink
+
+;normal railway:
+
+
+[StyleLine]
+source_layer = transportation
+and subclass = rail
+and not brunnel = bridge, tunnel
+pass1_color = #5e5e5eff
+pass1_half_stroke_px_dec=10
+pass2_half_stroke_px_dec=0
+pass2_color = #00000000
+opacity = 8, 1%, 10, 30%, 11.9, 60%, 12, 100%
+
+
+[StyleLine]
+source_layer = transportation
+and subclass = rail
+and brunnel = tunnel
+pass1_color = #7e7e7eff
+pass1_texture = line2/tunnelrailwayline_nn.png
+pass1_half_stroke_px_dec=10
+pass2_half_stroke_px_dec=0
+pass2_color = #00000000
+opacity = 8, 1%, 10, 30%, 11.9, 60%, 12, 100%
+
+[StyleLine]
+source_layer = transportation
+and subclass = rail
+and brunnel = bridge, viaduct, movable
+pass1_color = #5e5e5eff
+pass1_half_stroke_px_dec=7
+pass2_color = #363636ff
+pass2_half_stroke_px_dec=10
+pass2_texture = line2/railwayline_nn.png
+opacity = 8, 40%, 12, 100%
+
+[StyleLine]
+source_layer = transportation
+and subclass = rail
+and service = yard, siding, spur
+and not brunnel = bridge, tunnel
+pass1_color = #919191ff
+pass1_half_stroke_px_dec=10
+pass2_half_stroke_px_dec=0
+pass2_color = #00000000
+opacity = 11.9, 0%, 12, 100%
+
+[StyleLine]
+source_layer = transportation
+and subclass = rail
+and service = yard, siding, spur
+and brunnel = tunnel
+pass1_color = #919191ff
+pass1_half_stroke_px_dec=10
+pass1_texture = line2/railwayline_nn.png
+pass2_half_stroke_px_dec=0
+pass2_color = #00000000
+opacity = 11.9, 0%, 12, 100%
+
+[StyleLine]
+source_layer = transportation
+and subclass = rail
+and service = yard, siding, spur
+and brunnel = bridge, viaduct, movable
+pass1_color = #919191ff
+pass1_half_stroke_px_dec=7
+pass2_color = #808080ff
+pass2_half_stroke_px_dec=10
+pass2_texture = line2/railwayline_nn.png
+opacity = 11.9, 0%, 12, 100%
+
+;NARROW GAUGE:
+
+
+
+[StyleLine]
+source_layer = transportation
+and subclass = narrow_gauge
+and not brunnel = bridge, tunnel
+pass1_color = #a800f3ff
+pass1_half_stroke_px_dec=10
+pass2_half_stroke_px_dec=0
+pass2_color = #00000000
+opacity = 11.9, 0%, 12, 100%
+gameplay_layer = 2
+
+[StyleLine]
+source_layer = transportation
+and subclass = narrow_gauge
+and brunnel = tunnel
+pass1_color = #a800f3ff
+pass1_half_stroke_px_dec=10
+pass1_texture = line2/railwayline_nn.png
+pass2_half_stroke_px_dec=0
+pass2_color = #00000000
+opacity = 11.9, 0%, 12, 100%
+gameplay_layer = 2
+
+[StyleLine]
+source_layer = transportation
+and subclass = narrow_gauge
+and brunnel = bridge, viaduct, movable
+pass1_color = #a800f3ff
+pass1_half_stroke_px_dec=7
+pass2_color = #9f00e6ff
+pass2_half_stroke_px_dec=10
+pass2_texture = line2/tunnelrailwayline_nn.png
+opacity = 11.9, 0%, 12, 100%
+gameplay_layer = 2
+
+[StyleLine]
+source_layer = transportation
+and subclass = narrow_gauge
+and service = yard, siding, spur
+and not brunnel = bridge, tunnel
+pass1_color = #b100ff
+pass1_half_stroke_px_dec=10
+pass2_half_stroke_px_dec=0
+pass2_color = #00000000
+opacity = 11.9, 0%, 12, 100%
+gameplay_layer = 2
+
+[StyleLine]
+source_layer = transportation
+and subclass = narrow_gauge
+and service = yard, siding, spur
+and brunnel = tunnel
+pass1_color = #b100ff
+pass1_half_stroke_px_dec=10
+pass1_texture = line2/railwayline_nn.png
+pass2_half_stroke_px_dec=0
+pass2_color = #00000000
+opacity = 11.9, 0%, 12, 100%
+gameplay_layer = 2
+
+[StyleLine]
+source_layer = transportation
+and subclass = narrow_gauge
+and service = yard, siding, spur
+and brunnel = bridge, viaduct, movable
+pass1_color = #b100ff
+pass1_half_stroke_px_dec=7
+pass2_color = #a800f3ff
+pass2_half_stroke_px_dec=10
+pass2_texture = line2/tunnelrailwayline_nn.png
+opacity = 11.9, 0%, 12, 100%
+gameplay_layer = 2
+
+
+;TRAM:
+
+
+
+[StyleLine]
+source_layer = transportation
+and subclass = tram
+and not brunnel = bridge, tunnel
+pass1_color = #ff00ffff
+pass1_half_stroke_px_dec=10
+pass2_half_stroke_px_dec=0
+pass2_color = #00000000
+opacity = 11.9, 0%, 12, 100%
+gameplay_layer = 2
+
+[StyleLine]
+source_layer = transportation
+and subclass = tram
+and brunnel = tunnel
+pass1_color = #ff00ffff
+pass1_half_stroke_px_dec=10
+pass1_texture = line2/railwayline_nn.png
+pass2_half_stroke_px_dec=0
+pass2_color = #00000000
+opacity = 11.9, 0%, 12, 100%
+gameplay_layer = 2
+
+[StyleLine]
+source_layer = transportation
+and subclass = tram
+and brunnel = bridge, viaduct, movable
+pass1_color = #ff00ffff
+pass1_half_stroke_px_dec=7
+pass2_color = #f000f0ff
+pass2_half_stroke_px_dec=10
+pass2_texture = line2/tunnelrailwayline_nn.png
+opacity = 11.9, 0%, 12, 100%
+gameplay_layer = 2
+
+[StyleLine]
+source_layer = transportation
+and subclass = tram
+and service = yard, siding, spur
+and not brunnel = bridge, tunnel
+pass1_color = #ff80ffff
+pass1_half_stroke_px_dec=10
+pass2_half_stroke_px_dec=0
+pass2_color = #00000000
+opacity = 11.9, 0%, 12, 100%
+gameplay_layer = 2
+
+[StyleLine]
+source_layer = transportation
+and subclass = tram
+and service = yard, siding, spur
+and brunnel = tunnel
+pass1_color = #ff80ffff
+pass1_half_stroke_px_dec=10
+pass1_texture = line2/railwayline_nn.png
+pass2_half_stroke_px_dec=0
+pass2_color = #00000000
+opacity = 11.9, 0%, 12, 100%
+gameplay_layer = 2
+
+[StyleLine]
+source_layer = transportation
+and subclass = tram
+and service = yard, siding, spur
+and brunnel = bridge, viaduct, movable
+pass1_color = #ff80ffff
+pass1_half_stroke_px_dec=7
+pass2_color = #f078f0ff
+pass2_half_stroke_px_dec=10
+pass2_texture = line2/tunnelrailwayline_nn.png
+opacity = 11.9, 0%, 12, 100%
+gameplay_layer = 2
+
+
+;Light Rail
+
+
+
+
+[StyleLine]
+source_layer = transportation
+and subclass = light_rail
+and not brunnel = bridge, tunnel
+pass1_color = #0033ffff
+pass1_half_stroke_px_dec=10
+pass2_half_stroke_px_dec=0
+pass2_color = #00000000
+opacity = 14, 0%, 14.01, 100%
+gameplay_layer = 2
+
+[StyleLine]
+source_layer = transportation
+and subclass = light_rail
+and brunnel = tunnel
+pass1_color = #0033ffff
+pass1_half_stroke_px_dec=10
+pass1_texture = line2/railwayline_nn.png
+pass2_half_stroke_px_dec=0
+pass2_color = #00000000
+opacity = 14, 0%, 14.01, 100%
+gameplay_layer = 2
+
+[StyleLine]
+source_layer = transportation
+and subclass = light_rail
+and brunnel = bridge, viaduct, movable
+pass1_color = #0033ffff
+pass1_half_stroke_px_dec=7
+pass2_color = #0030f2ff
+pass2_half_stroke_px_dec=10
+pass2_texture = line2/tunnelrailwayline_nn.png
+opacity = 14, 0%, 14.01, 100%
+gameplay_layer = 2
+
+[StyleLine]
+source_layer = transportation
+and subclass = light_rail
+and service = yard, siding, spur
+and not brunnel = bridge, tunnel
+pass1_color = #0080ffff
+pass1_half_stroke_px_dec=10
+pass2_half_stroke_px_dec=0
+pass2_color = #00000000
+opacity = 14, 0%, 14.01, 100%
+gameplay_layer = 2
+
+[StyleLine]
+source_layer = transportation
+and subclass = light_rail
+and service = yard, siding, spur
+and brunnel = tunnel
+pass1_color = #0080ffff
+pass1_half_stroke_px_dec=10
+pass1_texture = line2/railwayline_nn.png
+pass2_half_stroke_px_dec=0
+pass2_color = #00000000
+opacity = 14, 0%, 14.01, 100%
+gameplay_layer = 2
+
+[StyleLine]
+source_layer = transportation
+and subclass = light_rail
+and service = yard, siding, spur
+and brunnel = bridge, viaduct, movable
+pass1_color = #0080ffff
+pass1_half_stroke_px_dec=7
+pass2_color = #0073e6ff
+pass2_half_stroke_px_dec=10
+pass2_texture = line2/tunnelrailwayline_nn.png
+opacity = 14, 0%, 14.01, 100%
+gameplay_layer = 2
+
+
+
+;SUBWAY:
+
+[StyleLine]
+source_layer = transportation
+and subclass = subway
+and not brunnel = bridge, tunnel
+pass1_color = #0000ccff
+pass1_half_stroke_px_dec=10
+pass2_half_stroke_px_dec=0
+pass2_color = #00000000
+opacity = 11.9, 0%, 12, 100%
+gameplay_layer = 2
+
+[StyleLine]
+source_layer = transportation
+and subclass = subway
+and brunnel = tunnel
+pass1_color = #0000ccff
+pass1_half_stroke_px_dec=10
+pass1_texture = line2/railwayline_nn.png
+pass2_half_stroke_px_dec=0
+pass2_color = #00000000
+opacity = 11.9, 0%, 12, 100%
+gameplay_layer = 2
+
+[StyleLine]
+source_layer = transportation
+and subclass = subway
+and brunnel = bridge, viaduct, movable
+pass1_color = #0000ccff
+pass1_half_stroke_px_dec=7
+pass2_color = #00009fff
+pass2_half_stroke_px_dec=10
+pass2_texture = line2/tunnelrailwayline_nn.png
+opacity = 11.9, 0%, 12, 100%
+gameplay_layer = 2
+
+[StyleLine]
+source_layer = transportation
+and subclass = subway
+and service = yard, siding, spur
+and not brunnel = bridge, tunnel
+pass1_color = #0059ffff
+pass1_half_stroke_px_dec=10
+pass2_half_stroke_px_dec=0
+pass2_color = #00000000
+opacity = 11.9, 0%, 12, 100%
+gameplay_layer = 2
+
+[StyleLine]
+source_layer = transportation
+and subclass = subway
+and service = yard, siding, spur
+and brunnel = tunnel
+pass1_color = #0059ffff
+pass1_half_stroke_px_dec=10
+pass1_texture = line2/railwayline_nn.png
+pass2_half_stroke_px_dec=0
+pass2_color = #00000000
+opacity = 11.9, 0%, 12, 100%
+gameplay_layer = 2
+
+[StyleLine]
+source_layer = transportation
+and subclass = subway
+and service = yard, siding, spur
+and brunnel = bridge, viaduct, movable
+pass1_color = #0059ffff
+pass1_half_stroke_px_dec=7
+pass2_color = #0039d6ff
+pass2_half_stroke_px_dec=10
+pass2_texture = line2/tunnelrailwayline_nn.png
+opacity = 11.9, 0%, 12, 100%
+gameplay_layer = 2
+
+; Monorail
+
+[StyleLine]
+source_layer = transportation
+and subclass = monorail
+and not brunnel = bridge, tunnel
+pass1_color = #ff00ffff
+pass1_half_stroke_px_dec=10
+pass2_half_stroke_px_dec=0
+pass2_color = #00000000
+opacity = 11.9, 0%, 12, 100%
+gameplay_layer = 2
+
+[StyleLine]
+source_layer = transportation
+and subclass = monorail
+and brunnel = tunnel
+pass1_color = #ff00ffff
+pass1_half_stroke_px_dec=10
+pass1_texture = line2/railwayline_nn.png
+pass2_half_stroke_px_dec=0
+pass2_color = #00000000
+opacity = 11.9, 0%, 12, 100%
+gameplay_layer = 2
+
+[StyleLine]
+source_layer = transportation
+and subclass = monorail
+and brunnel = bridge, viaduct, movable
+pass1_color = #ff00ffff
+pass1_half_stroke_px_dec=7
+pass2_color = #ff00ffff
+pass2_half_stroke_px_dec=10
+pass2_texture = line2/tunnelrailwayline_nn.png
+opacity = 11.9, 0%, 12, 100%
+gameplay_layer = 2
+
+[StyleLine]
+source_layer = transportation
+and subclass = monorail
+and service = yard, siding, spur
+and not brunnel = bridge, tunnel
+pass1_color = #b300b3ff
+pass1_half_stroke_px_dec=10
+pass2_half_stroke_px_dec=0
+pass2_color = #00000000
+opacity = 11.9, 0%, 12, 100%
+gameplay_layer = 2
+
+[StyleLine]
+source_layer = transportation
+and subclass = monorail
+and service = yard, siding, spur
+and brunnel = tunnel
+pass1_color = #b300b3ff
+pass1_half_stroke_px_dec=10
+pass1_texture = line2/railwayline_nn.png
+pass2_half_stroke_px_dec=0
+pass2_color = #00000000
+opacity = 11.9, 0%, 12, 100%
+gameplay_layer = 2
+
+[StyleLine]
+source_layer = transportation
+and subclass = monorail
+and service = yard, siding, spur
+and brunnel = bridge, viaduct, movable
+pass1_color = #b300b3ff
+pass1_half_stroke_px_dec=7
+pass2_color = #b300b3ff
+pass2_half_stroke_px_dec=10
+pass2_texture = line2/tunnelrailwayline_nn.png
+opacity = 11.9, 0%, 12, 100%
+gameplay_layer = 2
+
+
+;funicular
+
+[StyleLine]
+source_layer = transportation
+and subclass = funicular
+and not brunnel = bridge, tunnel
+pass1_color = #ff51ffff
+pass1_half_stroke_px_dec=10
+pass2_half_stroke_px_dec=0
+pass2_color = #00000000
+opacity = 11.9, 0%, 12, 100%
+gameplay_layer = 2
+
+[StyleLine]
+source_layer = transportation
+and subclass = funicular
+and brunnel = tunnel
+pass1_color = #ff51ffff
+pass1_half_stroke_px_dec=10
+pass1_texture = line2/railwayline_nn.png
+pass2_half_stroke_px_dec=0
+pass2_color = #00000000
+opacity = 11.9, 0%, 12, 100%
+gameplay_layer = 2
+
+[StyleLine]
+source_layer = transportation
+and subclass = funicular
+and brunnel = bridge, viaduct, movable
+pass1_color = #ff51ffff
+pass1_half_stroke_px_dec=7
+pass2_color = #ff51ffff
+pass2_half_stroke_px_dec=10
+pass2_texture = line2/tunnelrailwayline_nn.png
+opacity = 11.9, 0%, 12, 100%
+gameplay_layer = 2
+
+[StyleLine]
+source_layer = transportation
+and subclass = funicular
+and service = yard, siding, spur
+and not brunnel = bridge, tunnel
+pass1_color = #ff51ffff
+pass1_half_stroke_px_dec=10
+pass2_half_stroke_px_dec=0
+pass2_color = #00000000
+opacity = 11.9, 0%, 12, 100%
+gameplay_layer = 2
+
+[StyleLine]
+source_layer = transportation
+and subclass = funicular
+and service = yard, siding, spur
+and brunnel = tunnel
+pass1_color = #ff51ffff
+pass1_half_stroke_px_dec=10
+pass1_texture = line2/railwayline_nn.png
+pass2_half_stroke_px_dec=0
+pass2_color = #00000000
+opacity = 11.9, 0%, 12, 100%
+gameplay_layer = 2
+
+[StyleLine]
+source_layer = transportation
+and subclass = funicular
+and service = yard, siding, spur
+and brunnel = bridge, viaduct, movable
+pass1_color = #ff51ffff
+pass1_half_stroke_px_dec=7
+pass2_color = #ff51ffff
+pass2_half_stroke_px_dec=10
+pass2_texture = line2/tunnelrailwayline_nn.png
+opacity = 11.9, 0%, 12, 100%
+gameplay_layer = 2
+
+
+;platforms
+
+
+[StyleLine]
+source_layer = transportation
+or class = public_transport
+or class = railway
+or subclass = platform
+pass1_color = #0068e6b3
+pass1_half_stroke_px_dec=15
+pass2_half_stroke_px_dec=0
+pass2_color = #00000000
+opacity =16, 40%, 19, 90%
+gameplay_layer = 2
+visual_layer_bias = 4
+
+[StyleMesh]
+source_layer = transportation
+or class = public_transport
+or class = railway
+or subclass = platform
+color = #0068e6ff
+opacity = 16, 40%, 19, 70%
+gameplay_layer = 2
+visual_layer_bias = 4
+
+
+
+
+
+
+
+
+
+
+
+; 1.18 AND UNDER COMPATIBILITY: 
+
+
+
+
+[StyleLine]
+or railway = rail
+not tunnel = yes
+visual_layer_bias = 5
+pass1_color = #00000000
+pass2_color = #5e5e5eff
+pass2_half_stroke_px_dec=20
+
+[StyleLine]
+or railway = rail
+and tunnel = yes
+visual_layer_bias = 5
+pass1_color = #00000000
+pass2_color = #7e7e7eff
+pass2_half_stroke_px_dec=20
+pass2_texture = line/tunnelrailwayline_nn.png
+
+[StyleLine]
+or railway = rail
+and bridge = yes, viaduct, movable
+visual_layer_bias = 5
+pass1_color = #5e5e5eff
+pass1_texture = line/solidrailwayline_nn.png
+pass1_half_stroke_px_dec=5
+pass2_color = #2e2e2eff
+pass2_half_stroke_px_dec=20
+pass2_texture = line/railwayline_nn.png
+
+[StyleLine]
+or railway = rail
+and service = yard, siding, spur
+not tunnel = yes
+visual_layer_bias = 5
+pass1_color = #00000000
+pass2_color = #919191ff
+pass2_half_stroke_px_dec=20
+
+[StyleLine]
+or railway = rail
+and service = yard, siding, spur
+and tunnel = yes
+visual_layer_bias = 5
+pass1_color = #00000000
+pass2_color = #919191ff
+pass2_half_stroke_px_dec=20
+pass2_texture = line/tunnelrailwayline_nn.png
+
+[StyleLine]
+or railway = rail
+and service = yard, siding, spur
+and bridge = yes, viaduct, movable
+visual_layer_bias = 5
+pass1_color = #919191ff
+pass1_texture = line/solidrailwayline_nn.png
+pass1_half_stroke_px_dec=5
+pass2_color = #919191ff
+pass2_half_stroke_px_dec=20
+pass2_texture = line/railwayline_nn.png
+
+[StyleLine]
+or railway = tram
+or railway = narrow_gauge
+not tunnel = yes
+visual_layer_bias = 5
+pass1_color = #00000000
+pass2_color = #ff00ffff
+pass2_half_stroke_px_dec=20
+
+[StyleLine]
+or railway = tram
+or railway = narrow_gauge
+and tunnel = yes
+visual_layer_bias = 5
+pass1_color = #00000000
+pass2_color = #ff00ffff
+pass2_half_stroke_px_dec=20
+pass2_texture = line/tunnelrailwayline_nn.png
+
+[StyleLine]
+or railway = tram
+or railway = narrow_gauge
+and bridge = yes, viaduct, movable
+visual_layer_bias = 5
+pass1_color = #ff00ffff
+pass1_texture = line/solidrailwayline_nn.png
+pass1_half_stroke_px_dec=5
+pass2_color = #ff00ffff
+pass2_half_stroke_px_dec=20
+pass2_texture = line/railwayline_nn.png
+
+
+[StyleLine]
+or railway = tram
+or railway = narrow_gauge
+and service = yard, siding, spur
+visual_layer_bias = 5
+pass1_color = #00000000
+pass2_color = #ff80ffff
+pass2_half_stroke_px_dec=20
+
+[StyleLine]
+or railway = tram
+or railway = narrow_gauge
+and service = yard, siding, spur
+not tunnel = yes
+visual_layer_bias = 5
+pass1_color = #00000000
+pass2_color = #ff80ffff
+pass2_half_stroke_px_dec=20
+
+[StyleLine]
+or railway = tram
+or railway = narrow_gauge
+and service = yard, siding, spur
+and tunnel = yes
+visual_layer_bias = 5
+pass1_color = #00000000
+pass2_color = #ff80ffff
+pass2_half_stroke_px_dec=20
+pass2_texture = line/tunnelrailwayline_nn.png
+
+[StyleLine]
+or railway = tram
+or railway = narrow_gauge
+and service = yard, siding, spur
+and bridge = yes, viaduct, movable
+visual_layer_bias = 5
+pass1_color = #ff80ffff
+pass1_texture = line/solidrailwayline_nn.png
+pass1_half_stroke_px_dec=5
+pass2_color = #ff80ffff
+pass2_half_stroke_px_dec=20
+pass2_texture = line/railwayline_nn.png
+
+[StyleLine]
+or railway = tram
+or railway = narrow_gauge
+and service = yard, siding, spur
+visual_layer_bias = 5
+pass1_color = #00000000
+pass2_color = #ff80ffff
+pass2_half_stroke_px_dec=20
+
+
+[StyleLine]
+or railway = light_rail
+not tunnel = yes
+visual_layer_bias = 5
+pass1_color = #00000000
+pass2_color = #0033ffff
+pass2_half_stroke_px_dec=20
+
+[StyleLine]
+or railway = light_rail
+and tunnel = yes
+visual_layer_bias = 5
+pass1_color = #00000000
+pass2_color = #4a4bffff
+pass2_half_stroke_px_dec=20
+pass2_texture = line/tunnelrailwayline_nn.png
+
+[StyleLine]
+or railway = light_rail
+and bridge = yes, viaduct, movable
+visual_layer_bias = 5
+pass1_color = #0033ffff
+pass1_texture = line/solidrailwayline_nn.png
+pass1_half_stroke_px_dec=5
+pass2_color = #0011d6ff
+pass2_half_stroke_px_dec=20
+pass2_texture = line/railwayline_nn.png
+
+[StyleLine]
+or railway = light_rail
+and service = yard, siding, spur
+not tunnel = yes
+visual_layer_bias = 5
+pass1_color = #00000000
+pass2_color = #0080ffff
+pass2_half_stroke_px_dec=20
+
+[StyleLine]
+or railway = light_rail
+and service = yard, siding, spur
+and tunnel = yes
+visual_layer_bias = 5
+pass1_color = #00000000
+pass2_color = #0080ffff
+pass2_half_stroke_px_dec=20
+pass2_texture = line/tunnelrailwayline_nn.png
+
+[StyleLine]
+or railway = light_rail
+and service = yard, siding, spur
+and bridge = yes, viaduct, movable
+visual_layer_bias = 5
+pass1_color = #0080ffff
+pass1_texture = line/solidrailwayline_nn.png
+pass1_half_stroke_px_dec=3
+pass2_color = #0080ffff
+pass2_half_stroke_px_dec=20
+pass2_texture = line/railwayline_nn.png
+
+
+[StyleLine]
+or railway = subway
+not tunnel = yes
+visual_layer_bias = 5
+pass1_color = #00000000
+pass2_color = #0000ccff
+pass2_half_stroke_px_dec=20
+
+[StyleLine]
+or railway = subway
+and tunnel = yes
+visual_layer_bias = 5
+pass1_color = #00000000
+pass2_color = #4a28efff
+pass2_half_stroke_px_dec=20
+pass2_texture = line/tunnelrailwayline_nn.png
+
+[StyleLine]
+or railway = subway
+and bridge = yes, viaduct, movable
+visual_layer_bias = 5
+pass1_color = #0000ccff
+pass1_texture = line/solidrailwayline_nn.png
+pass1_half_stroke_px_dec=5
+pass2_color = #00009fff
+pass2_half_stroke_px_dec=20
+pass2_texture = line/railwayline_nn.png
+
+[StyleLine]
+or railway = subway
+and service = yard, siding, spur
+not tunnel = yes
+visual_layer_bias = 5
+pass1_color = #00000000
+pass2_color = #0059ffff
+pass2_half_stroke_px_dec=20
+
+[StyleLine]
+or railway = subway
+and service = yard, siding, spur
+and tunnel = yes
+visual_layer_bias = 5
+pass1_color = #00000000
+pass2_color = #4871ffff
+pass2_half_stroke_px_dec=20
+pass2_texture = line/tunnelrailwayline_nn.png
+
+[StyleLine]
+or railway = subway
+and service = yard, siding, spur
+and bridge = yes, viaduct, movable
+visual_layer_bias = 5
+pass1_color = #0059ffff
+pass1_texture = line/solidrailwayline_nn.png
+pass1_half_stroke_px_dec=3
+pass2_color = #0039d6ff
+pass2_half_stroke_px_dec=20
+pass2_texture = line/railwayline_nn.png
+
+
+
+
+
+[StyleLine]
+or railway = proposed
+not tunnel = yes
+visual_layer_bias = 5
+pass1_color = #00000000
+pass2_color = #ffb300ff
+pass2_half_stroke_px_dec=20
+
+[StyleLine]
+or railway = proposed
+and tunnel = yes
+visual_layer_bias = 5
+pass1_color = #00000000
+pass2_color = #ffb300ff
+pass2_half_stroke_px_dec=20
+pass2_texture = line/tunnelrailwayline_nn.png
+
+[StyleLine]
+or railway = proposed
+and bridge = yes, viaduct, movable
+visual_layer_bias = 5
+pass1_color = #ffb300ff
+pass1_texture = line/solidrailwayline_nn.png
+pass1_half_stroke_px_dec=5
+pass2_color = #ffb300ff
+pass2_half_stroke_px_dec=20
+pass2_texture = line/railwayline_nn.png
+
+
+
+[StyleLine]
+or railway = construction
+not tunnel = yes
+visual_layer_bias = 5
+pass1_color = #00000000
+pass2_color = #f20000ff
+pass2_half_stroke_px_dec=20
+
+[StyleLine]
+or railway = construction
+and tunnel = yes
+visual_layer_bias = 5
+pass1_color = #00000000
+pass2_color = #f20000ff
+pass2_half_stroke_px_dec=20
+pass2_texture = line/tunnelrailwayline_nn.png
+
+[StyleLine]
+or railway = construction
+and bridge = yes, viaduct, movable
+visual_layer_bias = 5
+pass1_color = #f20000ff
+pass1_texture = line/solidrailwayline_nn.png
+pass1_half_stroke_px_dec=5
+pass2_color = #f20000ff
+pass2_half_stroke_px_dec=20
+pass2_texture = line/railwayline_nn.png
+
+
+[StyleLine]
+or railway = platform
+or railway = platform_edge
+not tunnel = yes
+visual_layer_bias = 5
+pass1_color = #00000000
+pass2_color = #0073ffff
+pass2_half_stroke_px_dec=20
+
+[StyleLine]
+or railway = platform
+or railway = platform_edge
+and tunnel = yes
+visual_layer_bias = 5
+pass1_color = #00000000
+pass2_color = #0073ffff
+pass2_half_stroke_px_dec=20
+pass2_texture = line/tunnelrailwayline_nn.png
+
+[StyleLine]
+or railway = platform
+or railway = platform_edge
+and layer = -1, -2, -3, -4, -5, -6, -7, -8, -9, -10
+visual_layer_bias = 5
+pass1_color = #00000000
+pass2_color = #0073ffff
+pass2_half_stroke_px_dec=20
+pass2_texture = line/tunnelrailwayline_nn.png
+
+[StyleLine]
+or railway = platform
+or railway = platform_edge
+and bridge = yes, viaduct, movable
+visual_layer_bias = 5
+pass1_color = #0073ffff
+pass1_texture = line/solidrailwayline_nn.png
+pass1_half_stroke_px_dec=5
+pass2_color = #0073ffff
+pass2_half_stroke_px_dec=20
+pass2_texture = line/railwayline_nn.png
+
+
+
+[StyleLine]
+or railway = abandoned
+or railway = disused
+or railway = razed
+or railway = dismantled
+or railway = historic
+or railway = preserved	
+not tunnel = yes
+visual_layer_bias = 5
+pass1_color = #00000000
+pass2_color = #800000ff
+pass2_half_stroke_px_dec=20
+pass2_texture = line/abandonedrailwayline_nn.png
+
+[StyleLine]
+or railway = abandoned
+or railway = disused
+or railway = razed
+or railway = dismantled
+or railway = historic
+or railway = preserved	
+and tunnel = yes
+visual_layer_bias = 5
+pass1_color = #00000000
+pass2_color = #00ababff
+pass2_half_stroke_px_dec=20
+pass2_texture = line/tunnelrailwayline_nn.png
+
+[StyleLine]
+or railway = abandoned
+or railway = disused
+or railway = razed
+or railway = dismantled
+or railway = historic
+or railway = preserved	
+and bridge = yes, viaduct, movable
+visual_layer_bias = 5
+pass1_color = #00ababff
+pass1_texture = line/solidrailwayline_nn.png
+pass1_half_stroke_px_dec=5
+pass2_color = #00ababff
+pass2_half_stroke_px_dec=20
+pass2_texture = line/railwayline_nn.png
+
+
+
+[StyleLine]
+or railway = monorail
+
+not tunnel = yes
+visual_layer_bias = 5
+pass1_color = #00000000
+pass2_color = #ff00ffff
+pass2_half_stroke_px_dec=20
+
+[StyleLine]
+or railway = monorail
+
+and tunnel = yes
+visual_layer_bias = 5
+pass1_color = #00000000
+pass2_color = #ff00ffff
+pass2_half_stroke_px_dec=20
+pass2_texture = line/tunnelrailwayline_nn.png
+
+[StyleLine]
+or railway = monorail
+
+and bridge = yes, viaduct, movable
+visual_layer_bias = 5
+pass1_color = #ff00ffff
+pass1_texture = line/solidrailwayline_nn.png
+pass1_half_stroke_px_dec=5
+pass2_color = #ff00ffff
+pass2_half_stroke_px_dec=20
+pass2_texture = line/railwayline_nn.png
+
+
+[StyleLine]
+or railway = monorail
+
+and service = yard, siding, spur
+visual_layer_bias = 5
+pass1_color = #00000000
+pass2_color = #b300b3ff
+pass2_half_stroke_px_dec=20
+
+[StyleLine]
+or railway = monorail
+
+and service = yard, siding, spur
+not tunnel = yes
+visual_layer_bias = 5
+pass1_color = #00000000
+pass2_color = #b300b3ff
+pass2_half_stroke_px_dec=20
+
+[StyleLine]
+or railway = monorail
+
+and service = yard, siding, spur
+and tunnel = yes
+visual_layer_bias = 5
+pass1_color = #00000000
+pass2_color = #b300b3ff
+pass2_half_stroke_px_dec=20
+pass2_texture = line/tunnelrailwayline_nn.png
+
+[StyleLine]
+or railway = monorail
+
+and service = yard, siding, spur
+and bridge = yes, viaduct, movable
+visual_layer_bias = 5
+pass1_color = #b300b3ff
+pass1_texture = line/solidrailwayline_nn.png
+pass1_half_stroke_px_dec=5
+pass2_color = #b300b3ff
+pass2_half_stroke_px_dec=20
+pass2_texture = line/railwayline_nn.png
+
+[StyleLine]
+or railway = monorail
+
+and service = yard, siding, spur
+visual_layer_bias = 5
+pass1_color = #00000000
+pass2_color = #b300b3ff
+pass2_half_stroke_px_dec=20
+

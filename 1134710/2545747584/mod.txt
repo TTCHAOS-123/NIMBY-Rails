@@ -1,0 +1,45 @@
+[ModMeta]
+schema=1
+name=SkyShuttle
+author=MikesonZhang
+desc=Yunba is a three-dimensional intelligent transportation system with independent right of way built by BYD with an investment of 10 billion yuan over seven years. As a new species of green travel, it fills the gap of small traffic volume in China. A number of the world's top smart urban rail black technologies are gathered to create future urban model rooms with the beauty of technology and fashion. At present, BYD rail transit is popular all over the world, and many projects in the world are under active negotiation and construction.
+On April 16, 2021, the world's first driverless "yunba" will be put into operation in Bishan.
+version=1.0.0
+
+[TrainUnit]
+schema=1
+id=ChongqingSkyShuttle
+name_loc=ChongqingSkyShuttle
+name_en=ChongqingSkyShuttle
+length=17.6
+width=2.4
+max_speed=80
+power=1100
+empty_mass=7890
+price=1080000
+max_pax=70
+cost_per_km_per_pax=0.03
+cost_per_day=153
+tex_base=SkyShuttle/loco_public0.png
+tex_top=SkyShuttle/SkyShuttle.png
+tex_decors=SkyShuttle/loco_public1.png
+tex_m_width=19.79
+tex_m_height=3.10
+
+[TrainMultipleUnit]
+schema=2
+id=SkyShuttle_mu
+name_loc=SkyShuttle_name
+name_en=SkyShuttle
+tags=tram,standard,electric
+introduced=2021
+retired=2035
+countries_built=cn
+countries_operated=cn
+description_loc=SkyShuttle_mu
+description_en=
+photo=photo_public_domain.png
+default_code=S
+default_name=SkyShuttle
+composition=SkyShuttle_loc1,重庆璧山编组,ChongqingSkyShuttle 1 1 1
+

@@ -1,0 +1,66 @@
+[ModMeta]
+schema=2
+name=Hong Kong 6th Generation Tram
+author=Agohonoh
+desc=Hong Kong Tramways 6th Generation (Rebuilt Post-War) Tram rendered in 2.5D
+version=1.0.0
+
+[TrainUnit]
+schema=2
+id=Ago_HK_6G_SimAds
+name_loc=HK_6G_SimAds
+name_en=Hong Kong 6th Gen Generic
+length=9.23
+width=2.93
+max_speed=50
+power=100
+empty_mass=12500
+price=750000
+max_pax=115
+cost_per_km_per_pax=0.05
+cost_per_day=30
+tex_base=HK_6G/HK_G6_Base_Grn.png
+tex_top=HK_6G/HK_G6_Detail.png
+tex_decors=HK_6G/Gen_Blank.png,HK_6G/HK_G6_Decal_SimpleAd.png
+tex_m_width=30
+tex_m_height=3.75
+recolor_base=false
+recolor_decor=true
+
+[TrainUnit]
+schema=2
+id=Ago_HK_6G_Wrap
+name_loc=HK_6G_Wrap
+name_en=Hong Kong 6th Gen Wrapped
+length=9.23
+width=2.93
+max_speed=50
+power=100
+empty_mass=12500
+price=750000
+max_pax=115
+cost_per_km_per_pax=0.05
+cost_per_day=30
+tex_base=HK_6G/HK_G6_Base_Blk.png
+tex_top=HK_6G/HK_G6_Detail.png
+tex_decors=HK_6G/Gen_Blank.png,HK_6G/HK_G6_Decal_SimpleAd.png,HK_6G/HK_G6_Decal_Circles.png,HK_6G/HK_G6_Decal_Flowers.png,HK_6G/HK_G6_Decal_Gradient.png,HK_6G/HK_G6_Decal_Spirals.png,HK_6G/HK_G6_Decal_WATCHTHEFOOTBALL.png,HK_6G/HK_G6_Decal_XLines.png
+tex_m_width=30
+tex_m_height=3.75
+recolor_base=true
+recolor_decor=true
+
+[TrainMultipleUnit]
+schema=2
+id=Ago_HK_6G_MU
+name_loc=HK_6G_MU
+name_en=Hong Kong 6th Generation
+introduced=1989
+retired=2030
+tags=tram,narrow,electric
+countries_built=hk
+countries_operated=hk
+photo=HK_6GIcon_Small
+default_code=HK ###
+default_name=HK ###
+composition=Ago_HK_6G_SimAds_Comp,HK 6G Tram Generic,Ago_HK_6G_SimAds
+composition=Ago_HK_6G_Wrap_Comp,HK 6G Tram Wrapped,Ago_HK_6G_Wrap

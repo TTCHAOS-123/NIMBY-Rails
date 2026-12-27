@@ -1,0 +1,546 @@
+[ModMeta]
+schema=1
+name=Mapstyle landscape
+author=Bruine_Beer
+desc=Landscape map with soft colors
+version=1.0.0
+signature=3baed6d64db5bfe4
+
+[StyleLandPalette]
+; Water bodies
+index 0 = #4c6c79
+; Cropland, rainfed
+index 1 = #d2f2c5
+; Herbaceous cover
+index 2 = #d2f2c5
+; Tree or shrub cover
+index 3 = #45553f
+; Cropland, irrigated or post-flooding
+index 4 = #e5e0d6
+; Mosaic cropland (>50%) / natural vegetation (tree, shrub, herbaceous cover) (<50%)
+index 5 = #45553f
+; Mosaic natural vegetation (tree, shrub, herbaceous cover) (>50%) / cropland (<50%) 
+index 6 = #45553f
+; Tree cover, broadleaved, evergreen, closed to open (>15%)
+index 7 = #45553f
+; Tree cover, broadleaved, deciduous, closed to open (>15%)
+index 8 = #45553f
+; Tree cover, broadleaved, deciduous, closed (>40%)
+index 9 = #45553f
+; Tree cover, broadleaved, deciduous, open (15-40%)
+index 10 = #45553f
+; Tree cover, needleleaved, evergreen, closed to open (>15%)
+index 11 = #45553f
+; Tree cover, needleleaved, evergreen, closed (>40%)
+index 12 = #45553f
+; Tree cover, needleleaved, evergreen, open (15-40%)
+index 13 = #45553f
+; Tree cover, needleleaved, deciduous, closed to open (>15%)
+index 14 = #45553f
+; Tree cover, needleleaved, deciduous, closed (>40%)
+index 15 = #45553f
+; Tree cover, needleleaved, deciduous, open (15-40%)
+index 16 = #45553f
+; Tree cover, mixed leaf type (broadleaved and needleleaved)
+index 17 = #45553f
+; Mosaic tree and shrub (>50%) / herbaceous cover (<50%)
+index 18 = #45553f
+; Mosaic herbaceous cover (>50%) / tree and shrub (<50%)
+index 19 = #45553f
+; Shrubland
+index 20 = #d2f2c5
+; Shrubland evergreen
+index 21 = #d2f2c5
+; Shrubland deciduous
+index 22 = #d2f2c5
+; Grassland
+index 23 = #d2f2c5
+; Lichens and mosses
+index 24 = #bee5ae
+; Sparse vegetation (tree, shrub, herbaceous cover) (<15%)
+index 25 = #202b1c
+; Sparse tree (<15%)
+index 26 = #202b1c
+; Sparse shrub (<15%)
+index 27 = #202b1c
+; Sparse herbaceous cover (<15%)
+index 28 = #202b1c
+; Tree cover, flooded, fresh or brakish water
+index 29 = #45553f
+; Tree cover, flooded, saline water
+index 30 = #45553f
+; Shrub or herbaceous cover, flooded, fresh/saline/brakish water
+index 31 = #45553f
+; Urban areas
+index 32 = #b7beb4
+; Bare areas
+index 33 = #cacbbd
+; Consolidated bare areas
+index 34 = #dcdcdc
+; Unconsolidated bare areas
+index 35 = #fff5d7
+; Permanent snow and ice
+index 36 = #ffffff
+; Game internal color: default background
+index 255 = #d2f2c5
+
+
+[StyleLabelDefaults]
+region_color_fg = #aa33aaff
+region_color_bg = #ddddddff
+main_color_fg = #222222ff
+main_color_bg = #ddddddff
+poi_color_fg = #444444ff
+poi_color_bg = #ddddddff
+
+
+[StyleSpeedPalette]
+texture = default/speed_gradient.png
+
+[StylePopulationPalette]
+texture = default/pop_gradient.png
+
+
+[StyleMesh]
+or amenity = college, school, university
+color = #a3a9a0
+
+[StyleMesh]
+or aeroway = aerodrome, heliport
+color = #ffffff
+
+[StyleMesh]
+or aeroway = runway, taxilane, taxiway
+color = #ffffff
+
+[StyleMesh]
+or natural = water
+or waterway = riverbank
+or landuse = basin
+color = #4c6c79
+
+[StyleMesh]
+or natural = wetland
+texture = mesh/crp11.png
+color = #abd39b
+
+[StyleMesh]
+or natural = wetland
+and wetland = swamp
+texture = mesh/crp11.png
+color = #abd39b
+
+[StyleMesh]
+or natural = wetland
+and wetland = mangrove
+texture = mesh/crp11.png
+color = #abd39b
+
+[StyleMesh]
+or natural = wetland
+and wetland = wet_meadow
+texture = mesh/crp11.png
+color = #abd39b
+
+[StyleMesh]
+or natural = wetland
+and wetland = bog
+texture = mesh/crp11.png
+color = #abd39b
+
+[StyleMesh]
+or landuse = brownfield, greenfield
+texture = mesh/crp12.png
+color = #d2f2c5
+
+[StyleMesh]
+or natural = scrub
+texture = mesh/crp3.png
+color = #d2f2c5
+
+[StyleMesh]
+or landuse = cemetery, grave_yard
+texture = mesh/crp10.png
+color = #add19eff
+
+[StyleMesh]
+or landuse = commercial
+or leisure = stadium
+or tourism = theme_park
+color = #a3a9a0
+
+[StyleMesh]
+or landuse = residential
+color = #b7beb4
+
+[StyleMesh]
+or landuse = retail
+color = #a3a9a0
+
+[StyleMesh]
+or amenity = parking
+color = #7c817a
+
+[StyleMesh]
+or leisure = sports_centre
+color = #c4f4b0
+
+[StyleMesh]
+and landuse = farmland, plant_nursery
+texture = mesh/crp9.png
+color = #e4f2c5
+
+[StyleMesh]
+and landuse = orchard
+texture = mesh/crp15.png
+color = #a7c39b
+
+[StyleMesh]
+or landuse = farmyard
+texture = mesh/crp1.png
+color = #e4f2c5
+
+[StyleMesh]
+or landuse = vineyard
+texture = mesh/crp8.png
+color = #a7c39b
+
+[StyleMesh]
+or landuse = forest
+or natural = wood
+texture = mesh/crp15.png
+color = #45553f
+
+[StyleMesh]
+or landuse = grass, village_green
+texture = mesh/crp14.png
+color = #d2f2c5
+
+[StyleMesh]
+or landuse = recreation_ground
+or leisure = garden, golf, golf_course, miniature_golf
+texture = mesh/crp6.png
+color = #d2f2c5
+
+[StyleMesh]
+or natural = fell
+texture = mesh/crp12.png
+color = #c9d6c3
+
+[StyleMesh]
+or natural = grassland
+texture = mesh/crp14.png
+color = #d2f2c5
+
+[StyleMesh]
+or tourism = camp_site, caravan_site, picnic_site
+texture = mesh/crp10.png
+color = #d2f2c5
+
+[StyleMesh]
+or leisure = park, dog_park
+; this is just to fix one park in tokyo...
+and not boundary = administrative
+texture = mesh/crp4.png
+color = #d2f2c5
+
+[StyleMesh]
+or tourism = zoo
+texture = mesh/crp10.png
+color = #d2f2c5
+
+[StyleMesh]
+or leisure = pitch
+texture = mesh/crp13.png
+color = #bcd8b0
+
+[StyleMesh]
+or leisure = playground
+texture = mesh/crp11.png
+color = #bcd8b0
+
+[StyleMesh]
+or landuse = greenhouse_horticulture
+texture = mesh/crp10.png
+color = #d2f2c5
+
+[StyleMesh]
+or landuse = meadow
+texture = mesh/crp1.png
+color = #d2f2c5
+
+[StyleMesh]
+or highway = pedestrian, rest_area
+and area = yes
+texture = mesh/crp16.png
+color = #ffffff
+
+[StyleMesh]
+and landuse = allotments
+texture = mesh/crp8.png
+color = #a7c39b
+
+[StyleMesh]
+and leisure = swimming_pool
+color = #78a0b0
+
+[StyleMesh]
+or natural = bare_rock, scree, shingle
+or landuse = quarry
+texture = mesh/crp12.png
+color = #c1caa9
+
+[StyleMesh]
+and natural = beach, sand
+texture = mesh/crp11.png
+color = #eceed4
+
+[StyleLine]
+and highway = motorway
+pass1_half_stroke_phys_mm = 4500
+pass1_half_stroke_px_dec = 0
+pass1_color = #c09090
+pass2_half_stroke_phys_mm = 3500
+pass2_color = #c09090
+
+[StyleLine]
+and highway = motorway_link
+pass1_half_stroke_phys_mm = 4000
+pass1_half_stroke_px_dec = 0
+pass1_color = #c09090
+pass2_half_stroke_phys_mm = 3000
+pass2_color = #c09090
+
+[StyleLine]
+and highway = trunk
+pass1_half_stroke_phys_mm = 4500
+pass1_half_stroke_px_dec = 0
+pass1_color = #e2b5b5
+pass2_half_stroke_phys_mm = 3500
+pass2_color = #e2b5b5
+
+[StyleLine]
+and highway = trunk_link
+pass1_half_stroke_phys_mm = 4000
+pass1_half_stroke_px_dec = 0
+pass1_color = #e2b5b5
+pass2_half_stroke_phys_mm = 3000
+pass2_color = #e2b5b5
+
+[StyleLine]
+and highway = primary
+pass1_half_stroke_phys_mm = 4500
+pass1_half_stroke_px_dec = 0
+pass1_color = #f4d3d3
+pass2_half_stroke_phys_mm = 3500
+pass2_color = #f4d3d3
+
+[StyleLine]
+and highway = primary_link
+pass1_half_stroke_phys_mm = 4000
+pass1_half_stroke_px_dec = 0
+pass1_color = #f4d3d3
+pass2_half_stroke_phys_mm = 3000
+pass2_color = #f4d3d3
+
+[StyleLine]
+and highway = secondary
+pass1_half_stroke_phys_mm = 3500
+pass1_half_stroke_px_dec = 0
+pass1_color = #ffffff
+pass2_half_stroke_phys_mm = 2500
+pass2_color = #ffffff
+
+[StyleLine]
+and highway = secondary_link
+pass1_half_stroke_phys_mm = 3000
+pass1_half_stroke_px_dec = 0
+pass1_color = #ffffff
+pass2_half_stroke_phys_mm = 2000
+pass2_color = #ffffff
+
+[StyleLine]
+and highway = tertiary
+pass1_half_stroke_phys_mm = 3000
+pass1_half_stroke_px_dec = 0
+pass1_color = #ffffff
+pass2_half_stroke_phys_mm = 2000
+pass2_color = #ffffff
+
+[StyleLine]
+and highway = tertiary_link
+pass1_half_stroke_phys_mm = 3000
+pass1_half_stroke_px_dec = 0
+pass1_color = #ffffff
+pass2_half_stroke_phys_mm = 2000
+pass2_color = #ffffff
+
+[StyleLine]
+and highway = road
+pass1_half_stroke_phys_mm = 3500
+pass1_half_stroke_px_dec = 0
+pass1_color = #ffffff
+pass2_half_stroke_phys_mm = 2500
+pass2_color = #ffffff
+
+[StyleLine]
+and highway = service
+pass1_half_stroke_phys_mm = 3000
+pass1_half_stroke_px_dec = 0
+pass1_color = #ffffff
+pass2_half_stroke_phys_mm = 2000
+pass2_color = #ffffff
+
+[StyleLine]
+and highway = unclassified
+pass1_half_stroke_phys_mm = 3000
+pass1_half_stroke_px_dec = 0
+pass1_color = #ffffff
+pass2_half_stroke_phys_mm = 2000
+pass2_color = #ffffff
+
+[StyleLine]
+and highway = residential
+pass1_half_stroke_phys_mm = 3000
+pass1_half_stroke_px_dec = 0
+pass1_color = #ffffff
+pass2_half_stroke_phys_mm = 2000
+pass2_color = #ffffff
+
+[StyleLine]
+and highway = living_street
+pass2_half_stroke_phys_mm = 1000
+pass2_color = #ffffff
+
+[StyleLine]
+and highway = pedestrian
+pass2_texture = line/zebra_nn.png
+pass2_half_stroke_phys_mm = 500
+pass2_color = #ffffff
+
+[StyleLine]
+and highway = track
+pass2_texture = line/dash_nn.png
+pass2_half_stroke_phys_mm = 1000
+pass2_color = #ffffff
+
+[StyleLine]
+and highway = path
+pass2_texture = line/dash_nn.png
+pass2_half_stroke_phys_mm = 1000
+pass2_color = #ffffff
+
+[StyleLine]
+and highway = steps
+pass2_texture = line/zebra_nn.png
+pass2_half_stroke_phys_mm = 500
+pass2_color = #ffffff
+
+[StyleLine]
+and highway = footway
+pass2_texture = line/zebra_nn.png
+pass2_half_stroke_phys_mm = 500
+pass2_color = #ffffff
+
+[StyleLine]
+and highway = raceway
+pass2_half_stroke_phys_mm = 2000
+pass2_color = #aaa4ac
+
+[StyleLine]
+and waterway = river
+pass1_half_stroke_phys_mm = 2500
+pass1_half_stroke_px_dec = 0
+pass1_color = #4c6c79
+pass2_half_stroke_px_dec = 0
+pass2_color = #00000000
+
+[StyleLine]
+and waterway = stream
+pass1_half_stroke_phys_mm = 1500
+pass1_half_stroke_px_dec = 0
+pass1_color = #4c6c79
+pass2_half_stroke_px_dec = 0
+pass2_color = #00000000
+
+[StyleLine]
+and waterway = canal
+pass1_half_stroke_phys_mm = 2000
+pass1_half_stroke_px_dec = 0
+pass1_color = #4c6c79
+pass2_half_stroke_px_dec = 0
+pass2_color = #00000000
+
+[StyleLine]
+and waterway = drain
+pass1_texture = line/dash_nn.png
+pass1_half_stroke_phys_mm = 500
+pass1_half_stroke_px_dec = 0
+pass1_color = #4c6c79
+pass2_half_stroke_px_dec = 0
+pass2_color = #00000000
+
+[StyleLine]
+and waterway = ditch
+pass1_texture = line/dash_nn.png
+pass1_half_stroke_phys_mm = 500
+pass1_half_stroke_px_dec = 0
+pass1_color = #4c6c79
+pass2_half_stroke_px_dec = 0
+pass2_color = #00000000
+
+[StyleLine]
+and admin_level = 2
+and boundary = administrative
+and type = boundary
+pass2_half_stroke_px_dec = 15
+pass2_color = #aa33aaff
+
+[StyleLine]
+and admin_level = 4
+and boundary = administrative
+and type = boundary
+pass2_half_stroke_px_dec = 10
+pass2_color = #ac4aacff
+
+[StyleLine]
+and admin_level = 5
+and boundary = administrative
+and type = boundary
+pass2_half_stroke_px_dec = 7
+pass2_color = #ac4aacff
+
+[StyleLine]
+and admin_level = 6
+and boundary = administrative
+and type = boundary
+pass2_half_stroke_px_dec = 7
+pass2_color = #ac4aacff
+
+[StyleLine]
+and admin_level = 7
+and boundary = administrative
+and type = boundary
+pass2_half_stroke_px_dec = 7
+pass2_color = #ac4aacff
+
+[StyleLine]
+and admin_level = 8
+and boundary = administrative
+and type = boundary
+pass2_half_stroke_px_dec = 7
+pass2_color = #ac4aacff
+
+[StyleLine]
+and admin_level = 9
+and boundary = administrative
+and type = boundary
+pass2_half_stroke_px_dec = 5
+pass2_color = #ac4aacff
+
+[StyleLine]
+and admin_level = 10
+and boundary = administrative
+and type = boundary
+pass2_half_stroke_px_dec = 5
+pass2_color = #ac4aacff

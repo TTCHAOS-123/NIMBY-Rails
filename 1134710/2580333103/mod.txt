@@ -1,0 +1,680 @@
+[ModMeta]
+schema=1
+name=Metro Railways Add on
+author=MoYuan_MBS
+desc=Old Metro Railways with 3rd
+version=1.0.0
+===================================
+
+;750V 3L
+
+[TrackKind]
+schema=1
+id=750V third rail Ballastless track old
+name_loc=750V_3L_Ballastless_old_name
+name_en=750V 3L Ballastless old
+
+;ground 
+[TrackLayer]
+schema=1
+track_kind_id=750V third rail Ballastless track old
+layer=ground
+max_speed=75
+price=120000
+angle_speed_factor=3.8
+station_price_mul=150
+depot_price_mul=150
+crossing_price=120000
+collides_ways=false
+conflicts_tracks=false
+
+[TrackMode]
+schema=1
+track_kind_id=750V third rail Ballastless track old
+layer=ground
+mode=blueprint
+sleepers=BL/Sleeper.png
+rails=@stock/common/rails.png
+
+[TrackMode]
+schema=1
+track_kind_id=750V third rail Ballastless track old
+layer=ground
+mode=built
+base=base/cement_base.png
+sleepers=old/SleeperL.png       
+rails=base/Rails.png
+border=base/cement_base_G.png
+
+[TrackMode]
+schema=1
+track_kind_id=750V third rail Ballastless track old
+layer=ground
+mode=built_branch
+base=base/cement_base.png
+sleepers=old/SleeperB.png
+rails=base/Rails.png
+border=base/cement_base_G.png
+
+;viaduct  
+[TrackLayer]
+schema=1
+track_kind_id=750V third rail Ballastless track old
+layer=viaduct 
+max_speed=75
+price=450000
+angle_speed_factor=3.8
+station_price_mul=250
+depot_price_mul=250
+crossing_price=450000
+collides_ways=false
+conflicts_tracks=false
+
+[TrackMode]
+schema=1
+track_kind_id=750V third rail Ballastless track old
+layer=viaduct 
+mode=blueprint
+sleepers=BL/Sleeper.png
+rails=@stock/common/rails.png
+
+[TrackMode]
+schema=1
+track_kind_id=750V third rail Ballastless track old
+layer=viaduct 
+mode=built
+base=base/cement_base.png
+sleepers=old/SleeperL.png
+rails=base/Rails.png
+border=base/Bridge.png
+
+[TrackMode]
+schema=1
+track_kind_id=750V third rail Ballastless track old
+layer=viaduct 
+mode=built_branch
+base=base/cement_base.png
+sleepers=old/SleeperB.png
+rails=base/Rails.png
+border=base/Bridge.png
+
+;tunnel  
+[TrackLayer]
+schema=1
+track_kind_id=750V third rail Ballastless track old
+layer=tunnel 
+max_speed=75
+price=650000
+angle_speed_factor=3.8
+station_price_mul=450
+depot_price_mul=450
+crossing_price=650000
+collides_ways=false
+conflicts_tracks=false
+
+[TrackMode]
+schema=1
+track_kind_id=750V third rail Ballastless track old
+layer=tunnel 
+mode=blueprint
+sleepers=BL/Sleeper.png
+rails=@stock/common/rails.png
+
+[TrackMode]
+schema=1
+track_kind_id=750V third rail Ballastless track old
+layer=tunnel 
+mode=built
+base=base/cement_base_T.png
+sleepers=old/SleeperLT.png
+rails=base/Rails.png
+border=base/tunnel.png
+
+[TrackMode]
+schema=1
+track_kind_id=750V third rail Ballastless track old
+layer=tunnel 
+mode=built_branch
+base=base/cement_base_T.png
+sleepers=old/SleeperBT.png
+rails=base/Rails.png
+border=base/tunnel.png
+====================================================
+;750V 3R
+
+[TrackKind]
+schema=1
+id=750V third rail Ballastless trackR old
+name_loc=750V_3R_Ballastless_old_name
+name_en=750V 3R Ballastless old
+
+;ground 
+[TrackLayer]
+schema=1
+track_kind_id=750V third rail Ballastless trackR old
+layer=ground
+max_speed=75
+price=120000
+angle_speed_factor=3.8
+station_price_mul=150
+depot_price_mul=150
+crossing_price=120000
+collides_ways=false
+conflicts_tracks=false
+
+[TrackMode]
+schema=1
+track_kind_id=750V third rail Ballastless trackR old
+layer=ground
+mode=blueprint
+sleepers=BL/Sleeper.png
+rails=@stock/common/rails.png
+
+[TrackMode]
+schema=1
+track_kind_id=750V third rail Ballastless trackR old
+layer=ground
+mode=built
+base=base/cement_base.png
+sleepers=old/SleeperR.png
+rails=base/Rails.png
+border=base/cement_base_G.png
+
+[TrackMode]
+schema=1
+track_kind_id=750V third rail Ballastless trackR old
+layer=ground
+mode=built_branch
+base=base/cement_base.png
+sleepers=old/SleeperB.png
+rails=base/Rails.png
+border=base/cement_base_G.png
+
+;viaduct  
+[TrackLayer]
+schema=1
+track_kind_id=750V third rail Ballastless trackR old
+layer=viaduct 
+max_speed=75
+price=450000
+angle_speed_factor=3.8
+station_price_mul=250
+depot_price_mul=250
+crossing_price=450000
+collides_ways=false
+conflicts_tracks=false
+
+[TrackMode]
+schema=1
+track_kind_id=750V third rail Ballastless trackR old
+layer=viaduct 
+mode=blueprint
+sleepers=BL/Sleeper.png
+rails=@stock/common/rails.png
+
+[TrackMode]
+schema=1
+track_kind_id=750V third rail Ballastless trackR old
+layer=viaduct 
+mode=built
+base=base/cement_base.png
+sleepers=old/SleeperR.png
+rails=base/Rails.png
+border=base/Bridge.png
+
+[TrackMode]
+schema=1
+track_kind_id=750V third rail Ballastless trackR old
+layer=viaduct 
+mode=built_branch
+base=base/cement_base.png
+sleepers=old/SleeperB.png
+rails=base/Rails.png
+border=base/Bridge.png
+
+;tunnel  
+[TrackLayer]
+schema=1
+track_kind_id=750V third rail Ballastless trackR old
+layer=tunnel 
+max_speed=75
+price=650000
+angle_speed_factor=3.8
+station_price_mul=450
+depot_price_mul=450
+crossing_price=650000
+collides_ways=false
+conflicts_tracks=false
+
+[TrackMode]
+schema=1
+track_kind_id=750V third rail Ballastless trackR old
+layer=tunnel 
+mode=blueprint
+sleepers=BL/Sleeper.png
+rails=@stock/common/rails.png
+
+[TrackMode]
+schema=1
+track_kind_id=750V third rail Ballastless trackR old
+layer=tunnel 
+mode=built
+base=base/cement_base_T.png
+sleepers=old/SleeperRT.png
+rails=base/Rails.png
+border=base/tunnel.png
+
+[TrackMode]
+schema=1
+track_kind_id=750V third rail Ballastless trackR old
+layer=tunnel 
+mode=built_branch
+base=base/cement_base_T.png
+sleepers=old/SleeperBT.png
+rails=base/Rails.png
+border=base/tunnel.png
+
+====================================================
+
+;750V 3L ballast
+
+[TrackKind]
+schema=1
+id=750V third rail Ballasted track old
+name_loc=750V_3L_Ballasted_old_name
+name_en=750V 3L Ballasted old
+
+;ground 
+[TrackLayer]
+schema=1
+track_kind_id=750V third rail Ballasted track old
+layer=ground
+max_speed=65
+price=120000
+angle_speed_factor=3.8
+station_price_mul=150
+depot_price_mul=150
+crossing_price=120000
+collides_ways=false
+conflicts_tracks=false
+
+[TrackMode]
+schema=1
+track_kind_id=750V third rail Ballasted track old
+layer=ground
+mode=blueprint
+sleepers=BL/Sleeper1.png
+rails=@stock/common/rails.png
+
+[TrackMode]
+schema=1
+track_kind_id=750V third rail Ballasted track old
+layer=ground
+mode=built
+base=base/ballast_base.png
+sleepers=ballast/SleeperL.png       
+rails=base/Rails.png
+border=base/ballast_base_G.png
+
+[TrackMode]
+schema=1
+track_kind_id=750V third rail Ballasted track old
+layer=ground
+mode=built_branch
+base=base/ballast_base.png
+sleepers=ballast/SleeperB.png
+rails=base/Rails.png
+border=base/ballast_base_G.png
+
+;viaduct  
+[TrackLayer]
+schema=1
+track_kind_id=750V third rail Ballasted track old
+layer=viaduct 
+max_speed=65
+price=450000
+angle_speed_factor=3.8
+station_price_mul=250
+depot_price_mul=250
+crossing_price=450000
+collides_ways=false
+conflicts_tracks=false
+
+[TrackMode]
+schema=1
+track_kind_id=750V third rail Ballasted track old
+layer=viaduct 
+mode=blueprint
+sleepers=BL/Sleeper1.png
+rails=@stock/common/rails.png
+
+[TrackMode]
+schema=1
+track_kind_id=750V third rail Ballasted track old
+layer=viaduct 
+mode=built
+base=base/ballast_base.png
+sleepers=ballast/SleeperL.png
+rails=base/Rails.png
+border=base/Bridge.png
+
+[TrackMode]
+schema=1
+track_kind_id=750V third rail Ballasted track old
+layer=viaduct 
+mode=built_branch
+base=base/ballast_base.png
+sleepers=ballast/SleeperB.png
+rails=base/Rails.png
+border=base/Bridge.png
+
+;tunnel  
+[TrackLayer]
+schema=1
+track_kind_id=750V third rail Ballasted track old
+layer=tunnel 
+max_speed=65
+price=650000
+angle_speed_factor=3.8
+station_price_mul=450
+depot_price_mul=450
+crossing_price=650000
+collides_ways=false
+conflicts_tracks=false
+
+[TrackMode]
+schema=1
+track_kind_id=750V third rail Ballasted track old
+layer=tunnel 
+mode=blueprint
+sleepers=BL/Sleeper1.png
+rails=@stock/common/rails.png
+
+[TrackMode]
+schema=1
+track_kind_id=750V third rail Ballasted track old
+layer=tunnel 
+mode=built
+base=base/ballast_base_T.png
+sleepers=ballast/SleeperLT.png
+rails=base/Rails.png
+border=base/tunnel.png
+
+[TrackMode]
+schema=1
+track_kind_id=750V third rail Ballasted track old
+layer=tunnel 
+mode=built_branch
+base=base/ballast_base_T.png
+sleepers=ballast/SleeperBT.png
+rails=base/Rails.png
+border=base/tunnel.png
+====================================================
+;750V 3R
+
+[TrackKind]
+schema=1
+id=750V third rail Ballasted trackR old
+name_loc=750V_3R_Ballasted_old_name
+name_en=750V 3R Ballasted old
+
+;ground 
+[TrackLayer]
+schema=1
+track_kind_id=750V third rail Ballasted trackR old
+layer=ground
+max_speed=65
+price=120000
+angle_speed_factor=3.8
+station_price_mul=150
+depot_price_mul=150
+crossing_price=120000
+collides_ways=false
+conflicts_tracks=false
+
+[TrackMode]
+schema=1
+track_kind_id=750V third rail Ballasted trackR old
+layer=ground
+mode=blueprint
+sleepers=BL/Sleeper1.png
+rails=@stock/common/rails.png
+
+[TrackMode]
+schema=1
+track_kind_id=750V third rail Ballasted trackR old
+layer=ground
+mode=built
+base=base/ballast_base.png
+sleepers=ballast/SleeperR.png
+rails=base/Rails.png
+border=base/ballast_base_G.png
+
+[TrackMode]
+schema=1
+track_kind_id=750V third rail Ballasted trackR old
+layer=ground
+mode=built_branch
+base=base/ballast_base.png
+sleepers=ballast/SleeperB.png
+rails=base/Rails.png
+border=base/ballast_base_G.png
+
+;viaduct  
+[TrackLayer]
+schema=1
+track_kind_id=750V third rail Ballasted trackR old
+layer=viaduct 
+max_speed=65
+price=450000
+angle_speed_factor=3.8
+station_price_mul=250
+depot_price_mul=250
+crossing_price=450000
+collides_ways=false
+conflicts_tracks=false
+
+[TrackMode]
+schema=1
+track_kind_id=750V third rail Ballasted trackR old
+layer=viaduct 
+mode=blueprint
+sleepers=BL/Sleeper1.png
+rails=@stock/common/rails.png
+
+[TrackMode]
+schema=1
+track_kind_id=750V third rail Ballasted trackR old
+layer=viaduct 
+mode=built
+base=base/ballast_base.png
+sleepers=ballast/SleeperR.png
+rails=base/Rails.png
+border=base/Bridge.png
+
+[TrackMode]
+schema=1
+track_kind_id=750V third rail Ballasted trackR old
+layer=viaduct 
+mode=built_branch
+base=base/ballast_base.png
+sleepers=ballast/SleeperB.png
+rails=base/Rails.png
+border=base/Bridge.png
+
+;tunnel  
+[TrackLayer]
+schema=1
+track_kind_id=750V third rail Ballasted trackR old
+layer=tunnel 
+max_speed=65
+price=650000
+angle_speed_factor=3.8
+station_price_mul=450
+depot_price_mul=450
+crossing_price=650000
+collides_ways=false
+conflicts_tracks=false
+
+[TrackMode]
+schema=1
+track_kind_id=750V third rail Ballasted trackR old
+layer=tunnel 
+mode=blueprint
+sleepers=BL/Sleeper1.png
+rails=@stock/common/rails.png
+
+[TrackMode]
+schema=1
+track_kind_id=750V third rail Ballasted trackR old
+layer=tunnel 
+mode=built
+base=base/ballast_base_T.png
+sleepers=ballast/SleeperRT.png
+rails=base/Rails.png
+border=base/tunnel.png
+
+[TrackMode]
+schema=1
+track_kind_id=750V third rail Ballasted trackR old
+layer=tunnel 
+mode=built_branch
+base=base/ballast_base_T.png
+sleepers=ballast/SleeperBT.png
+rails=base/Rails.png
+border=base/tunnel.png
+
+=================================================================
+;Ballastled
+
+[TrackKind]
+schema=1
+id=Merto Ballasted
+name_loc=Merto_Ballasted_name
+name_en=Merto Ballasted
+
+;ground 
+[TrackLayer]
+schema=1
+track_kind_id=Merto Ballasted
+layer=ground
+max_speed=65
+price=120000
+angle_speed_factor=3.8
+station_price_mul=150
+depot_price_mul=150
+crossing_price=120000
+collides_ways=false
+conflicts_tracks=false
+
+[TrackMode]
+schema=1
+track_kind_id=Merto Ballasted
+layer=ground
+mode=blueprint
+sleepers=BL/Sleeper1.png
+rails=@stock/common/rails.png
+
+[TrackMode]
+schema=1
+track_kind_id=Merto Ballasted
+layer=ground
+mode=built
+base=base/ballast_base.png
+sleepers=ballast/SleeperB.png
+rails=base/Rails.png
+border=base/ballast_base_G.png
+
+[TrackMode]
+schema=1
+track_kind_id=Merto Ballasted
+layer=ground
+mode=built_branch
+base=base/ballast_base.png
+sleepers=ballast/SleeperB.png
+rails=base/Rails.png
+border=base/ballast_base_G.png
+
+;viaduct  
+[TrackLayer]
+schema=1
+track_kind_id=Merto Ballasted
+layer=viaduct 
+max_speed=65
+price=450000
+angle_speed_factor=3.8
+station_price_mul=250
+depot_price_mul=250
+crossing_price=450000
+collides_ways=false
+conflicts_tracks=false
+
+[TrackMode]
+schema=1
+track_kind_id=Merto Ballasted
+layer=viaduct 
+mode=blueprint
+sleepers=BL/Sleeper1.png
+rails=@stock/common/rails.png
+
+[TrackMode]
+schema=1
+track_kind_id=7Merto Ballasted
+layer=viaduct 
+mode=built
+base=base/ballast_base.png
+sleepers=ballast/SleeperB.png
+rails=base/Rails.png
+border=base/Bridge.png
+
+[TrackMode]
+schema=1
+track_kind_id=Merto Ballasted
+layer=viaduct 
+mode=built_branch
+base=base/ballast_base.png
+sleepers=ballast/SleeperB.png
+rails=base/Rails.png
+border=base/Bridge.png
+
+;tunnel  
+[TrackLayer]
+schema=1
+track_kind_id=Merto Ballasted
+layer=tunnel 
+max_speed=65
+price=650000
+angle_speed_factor=3.8
+station_price_mul=450
+depot_price_mul=450
+crossing_price=650000
+collides_ways=false
+conflicts_tracks=false
+
+[TrackMode]
+schema=1
+track_kind_id=Merto Ballasted
+layer=tunnel 
+mode=blueprint
+sleepers=BL/Sleeper1.png
+rails=@stock/common/rails.png
+
+[TrackMode]
+schema=1
+track_kind_id=Merto Ballasted
+layer=tunnel 
+mode=built
+base=base/ballast_base_T.png
+sleepers=ballast/SleeperBT.png
+rails=base/Rails.png
+border=base/tunnel.png
+
+[TrackMode]
+schema=1
+track_kind_id=Merto Ballasted
+layer=tunnel 
+mode=built_branch
+base=base/ballast_base_T.png
+sleepers=ballast/SleeperBT.png
+rails=base/Rails.png
+border=base/tunnel.png

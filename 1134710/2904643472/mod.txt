@@ -1,0 +1,78 @@
+[ModMeta]
+schema=1
+name=Tianjin Rail Transit Line 1 Train（天津轨道交通1号线列车）
+author=————  [   :-)   ]
+desc=线路简介：天津轨道交通1号线线路长42千米，从东南至西北方向斜穿天津市区，途经北辰区、红桥区、南开区、和平区、河西区、津南区6个区，是天津最为重要且客流量最大的地铁线路之一。天津轨道交通1号线共设32站，其中，地下车站24座，高架车站8座。其标志色为红色。
+车辆简介：天津轨道交通1号线列车为非标准B型车，3动3拖6节编组，最高时速为80千米。
+Line Introduction: Tianjin Rail Transit Line 1 is 42 kilometers long. From southeast to northwest, passing through six districts including Beichen District, Hongqiao District, Nankai District, Heping District, Hexi District and Jinnan District. It is one of the most important lines in Tianjin. Tianjin Rail Transit Line 1 has 32 stations, including 24 underground stations and 8 elevated stations. Its logo color is red.
+Train Introduction: China B-type metro train (non-standard) , 3M3T. Maximum speed : 80 km/h(KPH). 
+version=1.0
+
+
+[TrainUnit]
+schema=2
+id=Tianjin_Rail_Transit_Line_1_Train_Tc
+name_loc=Tianjin_Rail_Transit_Line_1_Train_Tc
+name_en=Tianjin Rail Transit Line 1 Train Tc head
+length=20.120
+width=2.750
+max_speed=100
+power=0
+empty_mass=32000
+price=350000
+max_pax=274
+cost_per_km_per_pax=0.05
+cost_per_day=150
+tex_base=Tianjin Rail Transit Line 1 Train/car_0.png
+tex_top=Tianjin Rail Transit Line 1 Train/Tc_1.png
+tex_decors=Tianjin Rail Transit Line 1 Train/car_0.png
+tex_m_width=30
+tex_m_height=3.75
+
+[TrainUnit]
+schema=2
+id=Tianjin_Rail_Transit_Line_1_Train_M
+name_loc=Tianjin_Rail_Transit_Line_1_Train_M
+name_en=Tianjin Rail Transit Line 1 Train Mcar
+length=19.520
+width=2.750
+max_speed=100
+power=1000
+empty_mass=35000
+price=400000
+max_pax=304
+cost_per_km_per_pax=0.05
+cost_per_day=200
+tex_base=Tianjin Rail Transit Line 1 Train/car_0.png
+tex_top=Tianjin Rail Transit Line 1 Train/M_2.png
+tex_decors=Tianjin Rail Transit Line 1 Train/car_0.png
+tex_m_width=30
+tex_m_height=3.75
+
+[TrainUnit]
+schema=2
+id=Tianjin_Rail_Transit_Line_1_Train_T
+name_loc=Tianjin_Rail_Transit_Line_1_Train_T
+name_en=Tianjin Rail Transit Line 1 Train Tcar
+length=19.520
+width=2.750
+max_speed=100
+power=0
+empty_mass=32000
+price=300000
+max_pax=304
+cost_per_km_per_pax=0.05
+cost_per_day=100
+tex_base=Tianjin Rail Transit Line 1 Train/car_0.png
+tex_top=Tianjin Rail Transit Line 1 Train/T_2.png
+tex_decors=Tianjin Rail Transit Line 1 Train/car_0.png
+tex_m_width=30
+tex_m_height=3.75
+
+
+[TrainMultipleUnit]
+schema=2
+id=Tianjin_Rail_Transit_Line_1_Train_mu
+name_loc=Tianjin_Rail_Transit_Line_1_Train_name
+name_en=Tianjin Rail Transit Line 1 Train
+composition=Tianjin_Rail_Transit_Line_1_Train_1,Tianjin Rail Transit Line 1 Train,Tianjin_Rail_Transit_Line_1_Train_Tc,Tianjin_Rail_Transit_Line_1_Train_M,Tianjin_Rail_Transit_Line_1_Train_T,Tianjin_Rail_Transit_Line_1_Train_M,Tianjin_Rail_Transit_Line_1_Train_M,Tianjin_Rail_Transit_Line_1_Train_Tc flip

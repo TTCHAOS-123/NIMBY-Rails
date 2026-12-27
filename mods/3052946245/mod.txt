@@ -1,0 +1,9 @@
+[ModMeta]
+schema=1
+name= qhfreddy's Speed Gradient - for mainline rail
+author=qhfreddy
+desc=A speed gradient designed around main line railways up to 360km/h, and above 60km/h. Its main objective was to provide very high contrast in the speed range between 80km/h and 200km/h. I made this years ago when the idea was first floated of being able to mod the speed gradient file. It's been sitting in my resource folder since then and now finally it has been implemented in the workshop.
+version=1.0.0
+
+[StyleSpeedPalette]
+texture = qhf_speed_gradient_MLv1.png

@@ -1,0 +1,84 @@
+[ModMeta]
+schema=1
+name=CRH1B
+author=MikesonZhang
+desc=Harmony CRH1 EMU is a CRH ordered from Bombardier transportation and Qingdao Sifang Bombardier railway transportation equipment Co., Ltd (BST) (formerly known as "Qingdao Sifang Bombardier Bauer railway transportation equipment Co., Ltd") in 2004 by the Ministry of Railways of China for the purpose of building a high-speed railway (high-speed passenger dedicated line) for the sixth speed increase of China Railway One of the series of high-speed EMUs.
+Crh1b is a large marshalling (Grade B) with 16 sections. The marshalling mode is 10 motors and 6 tractors with distributed power. The maximum operation speed is 250km / h.
+version=1.1.0
+
+[TrainUnit]
+schema=1
+id=CRH1B_116
+name_loc=CRH1B ZE-Mc
+name_en=CRH1B ZE-Mc
+length=26.18
+width=3.32
+max_speed=250
+power=1325
+empty_mass=17000
+price=2950000
+max_pax=68
+cost_per_km_per_pax=0.03
+cost_per_day=251
+tex_base=CRH1B/loco_public0.png
+tex_top=CRH1B/116.png
+tex_decors=CRH1B/loco_public1.png
+tex_m_width=30
+tex_m_height=3.75
+
+[TrainUnit]
+schema=1
+id=CRH1B_carmid
+name_loc=CRH1B ZE-Tp
+name_en=CRH1B ZE-Tp
+length=26.18
+width=3.32
+max_speed=250
+power=0
+empty_mass=17000
+price=2200000
+max_pax=93
+cost_per_km_per_pax=0.03
+cost_per_day=251
+tex_base=CRH1B/car_public0.png
+tex_top=CRH1B/mid.png
+tex_decors=CRH1B/car_public1.png
+tex_m_width=30
+tex_m_height=3.75
+
+[TrainUnit]
+schema=1
+id=CRH1B_car215
+name_loc=CRH1B ZY-M
+name_en=CRH1B ZY-M
+length=26.18
+width=3.32
+max_speed=250
+power=0
+empty_mass=17000
+price=2300000
+max_pax=93
+cost_per_km_per_pax=0.03
+cost_per_day=251
+tex_base=CRH1B/car_public0.png
+tex_top=CRH1B/215.png
+tex_decors=CRH1B/car_public1.png
+tex_m_width=30
+tex_m_height=3.75
+
+[TrainMultipleUnit]
+schema=2
+id=CRH1B_mu
+name_loc=CRH1B_name
+name_en=CRH1B
+tags=high-speed,standard,electric
+introduced=200903
+retired=2035
+countries_built=cn
+countries_operated=cn
+description_loc=CRH1B_mu
+description_en=
+photo=photo_public_domain.png
+default_code=C
+default_name=CRH1B-1041
+composition=CRH1B_loc,CRH1B 十六节长编组,CRH1B_116,CRH1B_car215,CRH1B_carmid 2 2 2,CRH1B_car215,CRH1B_carmid,CRH1B_car215,CRH1B_carmid 2 2 2 flip,CRH1B_car215 flip,CRH1B_carmid flip,CRH1B_car215 flip,CRH1B_carmid 2 2 2 flip,CRH1B_car215 flip,CRH1B_116 flip

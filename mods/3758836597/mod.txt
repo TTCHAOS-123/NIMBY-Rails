@@ -1,0 +1,606 @@
+[ModMeta]
+schema=1
+name=Roads, buildings and airports 1.19
+author=adlet
+desc=Roads, buildings and airports 1.19
+version=1.2.3
+signature=jjekjrkewjkewjrkjrke
+
+; 1.19: OpenTileMap schema styles inspired by "Basic GL" styles and original nimby styles
+
+[StyleMesh]
+source_layer = building
+color = rgb(148, 148, 163)
+opacity = 11, 80%, 16, 100%
+texture = default/bdg_1.png
+gameplay_layer = 1
+
+[StyleMesh]
+source_layer = landuse
+and class = pitch
+texture = default/crp13.png
+color = #9DCC72ff
+opacity = 9, 10%, 14, 100%
+
+[StyleMesh]
+source_layer = waterway
+and layer = -1, -2, -3, -4, -5
+texture = default/bdg_pass.png
+color = #3D749Bff
+opacity = 9, 10%, 14, 100%
+
+[StyleLine]
+source_layer = waterway
+and brunnel = tunnel
+pass1_texture = default/white_border.png
+pass2_texture = default/bdg_pass.png
+pass1_color = #555555ff
+pass2_color = #5BAEE8ff
+pass1_half_stroke_phys_mm = 3800
+pass2_half_stroke_phys_mm = 3000
+opacity = 9, 10%, 14, 100%
+
+;==============================================================
+;footways
+
+[StyleLine]
+source_layer = transportation
+and class = path
+pass1_texture = default/white_border.png
+pass2_texture = default/white_ptt.png
+pass1_half_stroke_phys_mm = 1100
+pass2_half_stroke_phys_mm = 1000
+pass1_color = #b8b8b8ff
+pass2_color = #d8d8d8ff
+gameplay_layer = -1
+opacity = 10, 10%, 13, 100%
+
+
+[StyleLine]
+source_layer = transportation
+and subclass = steps
+pass2_texture = default/steps_alt.png
+pass2_half_stroke_phys_mm = 1200
+pass1_color = #afafafff
+pass2_color = #f4f4f4ff
+;gameplay_layer = 0
+opacity = 10, 10%, 13, 100%
+
+[StyleLine]
+source_layer = transportation
+and class = path
+and brunnel = bridge
+pass1_texture = default/white_fw_bridge_ptt.png
+pass2_texture = default/white_ptt.png
+pass1_color = #ddddddff
+pass2_color = #c8c8c8ff
+pass1_half_stroke_phys_mm = 3200
+pass1_half_stroke_px_dec=0
+pass2_half_stroke_phys_mm = 2200
+gameplay_layer = 1
+opacity = 10, 10%, 13, 100%
+
+[StyleLine]
+source_layer = transportation
+and class = path
+and layer = 1, 2, 3, 4, 5
+pass1_texture = default/white_fw_bridge_ptt.png
+pass2_texture = default/white_ptt.png
+pass1_color = #ddddddff
+pass2_color = #c8c8c8ff
+pass1_half_stroke_phys_mm = 3200
+pass1_half_stroke_px_dec=0
+pass2_half_stroke_phys_mm = 2200
+gameplay_layer = 1
+opacity = 10, 10%, 13, 100%
+
+[StyleLine]
+source_layer = transportation
+and class = path
+and brunnel = tunnel
+pass1_texture = default/white_border.png
+pass2_texture = default/bdg_pass.png
+pass1_color = #d0d0d0ff
+pass2_color = #8c8c8fff
+pass1_half_stroke_phys_mm = 3200
+pass2_half_stroke_phys_mm = 2200
+opacity = 10, 10%, 13, 100%
+
+[StyleLine]
+source_layer = transportation
+and class = path
+and layer = -1, -2, -3, -4, -5
+pass1_texture = default/white_border.png
+pass2_texture = default/bdg_pass.png
+pass1_color = #d0d0d0ff
+pass2_color = #8c8c8fff
+pass1_half_stroke_phys_mm = 3200
+pass2_half_stroke_phys_mm = 2200
+opacity = 10, 10%, 13, 100%
+
+;=============================================
+;pedestrian - 1 lane
+
+[StyleMesh]
+source_layer = transportation
+or subclass = pedestrian
+and not brunnel = tunnel
+texture = default/crp16.png
+color = #D9CBC8ff
+opacity = 9, 10%, 14, 100%
+
+[StyleLine]
+source_layer = transportation
+and subclass = pedestrian 
+pass1_texture = default/white_border.png
+pass2_texture = default/white_ptt.png
+pass1_color = #b8b8b8ff
+pass2_color = #b8b8b8ff
+pass1_half_stroke_phys_mm = 2350
+pass2_half_stroke_phys_mm = 2200
+gameplay_layer = -1
+opacity = 10, 10%, 13, 100%
+
+[StyleLine]
+source_layer = transportation
+and subclass = pedestrian 
+and brunnel = bridge
+pass1_texture = default/white_fw_bridge_ptt.png
+pass2_texture = default/white_ptt.png
+pass1_color = #ffffffff
+pass2_color = #b8b8b8ff
+pass1_half_stroke_phys_mm = 4060
+pass2_half_stroke_phys_mm = 2900
+gameplay_layer = 0
+opacity = 10, 10%, 13, 100%
+
+[StyleLine]
+source_layer = transportation
+and subclass = pedestrian 
+and layer = 1, 2, 3, 4, 5
+pass1_texture = default/white_fw_bridge_ptt.png
+pass2_texture = default/white_ptt.png
+pass1_color = #ffffffff
+pass2_color = #b8b8b8ff
+pass1_half_stroke_phys_mm = 4060
+pass2_half_stroke_phys_mm = 2900
+gameplay_layer = 0
+opacity = 10, 10%, 13, 100%
+
+[StyleLine]
+source_layer = transportation
+and subclass = pedestrian 
+and brunnel = tunnel
+pass1_texture = default/white_border.png
+pass2_texture = default/bdg_pass.png
+pass1_color = #d0d0d0ff
+pass2_color = #8c8c8fff
+pass1_half_stroke_phys_mm = 3100
+pass2_half_stroke_phys_mm = 2200
+opacity = 10, 10%, 13, 100%
+
+[StyleLine]
+source_layer = transportation
+and subclass = pedestrian 
+and layer = -1, -2, -3, -4, -5
+pass1_texture = default/white_border.png
+pass2_texture = default/bdg_pass.png
+pass1_color = #d0d0d0ff
+pass2_color = #8c8c8fff
+pass1_half_stroke_phys_mm = 3100
+pass2_half_stroke_phys_mm = 2200
+opacity = 10, 10%, 13, 100%
+
+;=============================================
+;track
+
+[StyleLine]
+source_layer = transportation
+and class = track
+pass1_texture = default/white_border.png
+pass2_texture = default/white_tr_ptt.png
+pass1_half_stroke_phys_mm = 3100
+pass2_half_stroke_phys_mm = 2300
+pass1_color = #d0d0d0ff
+pass2_color = #c2bbadff
+gameplay_layer = 0
+opacity = 10, 10%, 13, 100%
+
+[StyleLine]
+source_layer = transportation
+and class = track
+and brunnel = bridge
+pass1_texture = default/white_bridge_ptt.png
+pass2_texture = default/white_tr_ptt.png
+pass1_half_stroke_phys_mm = 3500
+pass2_half_stroke_phys_mm = 2600
+pass1_color = #d0d0d0ff
+pass2_color = #c2bbadff
+gameplay_layer = 0
+opacity = 10, 10%, 13, 100%
+
+[StyleLine]
+source_layer = transportation
+and class = track
+and layer = 1, 2, 3, 4, 5
+pass1_texture = default/white_bridge_ptt.png
+pass2_texture = default/white_tr_ptt.png
+pass1_half_stroke_phys_mm = 3500
+pass2_half_stroke_phys_mm = 2600
+pass1_color = #d0d0d0ff
+pass2_color = #c2bbadff
+opacity = 10, 10%, 13, 100%
+
+[StyleLine]
+source_layer = transportation
+and class = track
+and brunnel = tunnel
+pass1_texture = default/white_border.png
+pass2_texture = default/white_tr_ptt.png
+pass1_half_stroke_phys_mm = 3100
+pass2_half_stroke_phys_mm = 2300
+pass1_color = #666666ff
+pass2_color = #8f8a7fff
+opacity = 10, 10%, 13, 100%
+
+[StyleLine]
+source_layer = transportation
+and class = track
+and layer = -1, -2, -3, -4, -5
+pass1_texture = default/white_border.png
+pass2_texture = default/white_tr_ptt.png
+pass1_half_stroke_phys_mm = 3100
+pass2_half_stroke_phys_mm = 2300
+pass1_color = #666666ff
+pass2_color = #8f8a7fff
+opacity = 10, 10%, 13, 100%
+
+;=============================================
+;tertiary_link, living_street - narrow lane
+
+[StyleLine]
+source_layer = transportation
+or class = tertiary_link, living_street
+pass2_texture = default/white_ptt.png
+pass1_color = #d0d0d0ff
+pass2_color = #aaaaaaff
+pass1_half_stroke_phys_mm = 2300
+pass2_half_stroke_phys_mm = 1500
+pass1_half_stroke_px_dec = 0
+opacity = 10, 10%, 13, 100%
+
+[StyleLine]
+source_layer = transportation
+or class = tertiary_link, living_street
+and brunnel = bridge
+pass1_texture = default/white_bridge_ptt.png
+pass2_texture = default/white_ptt.png
+pass2_color = #aaaaaaff
+pass1_half_stroke_phys_mm = 2100
+pass2_half_stroke_phys_mm = 1500
+pass1_half_stroke_px_dec = 0
+opacity = 10, 10%, 13, 100%
+
+[StyleLine]
+source_layer = transportation
+or class = tertiary_link, living_street
+and layer = 1, 2, 3, 4, 5
+pass1_texture = default/white_bridge_ptt.png
+pass2_texture = default/white_ptt.png
+pass2_color = #aaaaaaff
+pass1_half_stroke_phys_mm = 2100
+pass2_half_stroke_phys_mm = 1500
+pass1_half_stroke_px_dec = 0
+opacity = 10, 10%, 13, 100%
+
+[StyleLine]
+source_layer = transportation
+or class = tertiary_link, living_street
+and brunnel = tunnel
+pass1_texture = default/white_border.png
+pass2_texture = default/white_ptt.png
+pass1_color = #555555ff
+pass2_color = #777777ff
+pass1_half_stroke_phys_mm = 2300
+pass2_half_stroke_phys_mm = 1500
+pass1_half_stroke_px_dec = 0
+opacity = 10, 10%, 13, 100%
+
+[StyleLine]
+source_layer = transportation
+or class = tertiary_link, living_street
+and layer = -1, -2, -3, -4, -5
+pass1_texture = default/white_border.png
+pass2_texture = default/white_ptt.png
+pass1_color = #555555ff
+pass2_color = #777777ff
+pass1_half_stroke_phys_mm = 2300
+pass2_half_stroke_phys_mm = 1500
+pass1_half_stroke_px_dec = 0
+opacity = 10, 10%, 13, 100%
+
+;=============================================
+;secondary_link, service, residential, minor
+
+[StyleLine]
+source_layer = transportation
+or class = secondary_link, service, residential, minor
+and not brunnel = bridge, tunnel
+pass2_texture = default/white_ptt.png
+pass1_color = #d0d0d0ff
+pass2_color = #aaaaaaff
+pass1_half_stroke_phys_mm = 2600
+pass2_half_stroke_phys_mm = 2000
+opacity = 10, 10%, 13, 100%
+
+[StyleLine]
+source_layer = transportation
+or class = secondary_link, service, residential, minor
+and brunnel = bridge
+pass1_texture = default/white_bridge_ptt.png
+pass2_texture = default/white_ptt.png
+pass2_color = #aaaaaaff
+pass1_half_stroke_phys_mm = 3100
+pass2_half_stroke_phys_mm = 2500
+opacity = 10, 10%, 13, 100%
+
+[StyleLine]
+source_layer = transportation
+or class = secondary_link, service, residential, minor
+and layer = 1, 2, 3, 4, 5
+pass1_texture = default/white_bridge_ptt.png
+pass2_texture = default/white_ptt.png
+pass2_color = #aaaaaaff
+pass1_half_stroke_phys_mm = 3100
+pass2_half_stroke_phys_mm = 2500
+opacity = 10, 10%, 13, 100%
+
+[StyleLine]
+source_layer = transportation
+or class = secondary_link, service, residential, minor
+and brunnel = tunnel
+pass1_texture = default/white_border.png
+pass2_texture = default/white_ptt.png
+pass1_color = #555555ff
+pass2_color = #777777ff
+pass1_half_stroke_phys_mm = 2900
+pass2_half_stroke_phys_mm = 2000
+opacity = 10, 10%, 13, 100%
+
+[StyleLine]
+source_layer = transportation
+or class = secondary_link, service, residential, minor
+and layer = -1, -2, -3, -4, -5
+pass1_texture = default/white_border.png
+pass2_texture = default/white_ptt.png
+pass1_color = #555555ff
+pass2_color = #777777ff
+pass1_half_stroke_phys_mm = 2900
+pass2_half_stroke_phys_mm = 2000
+opacity = 10, 10%, 13, 100%
+
+;=============================================
+;secondary, tertiary, unclassified
+
+[StyleLine]
+source_layer = transportation
+or class = secondary, tertiary, road, unclassified
+and not brunnel = bridge, tunnel
+pass2_texture = default/white_ptt.png
+pass1_color = #d0d0d0ff
+pass2_color = #aaaaaaff
+pass1_half_stroke_phys_mm = 5000
+pass2_half_stroke_phys_mm = 4000
+opacity = 10, 10%, 13, 100%
+
+[StyleLine]
+source_layer = transportation
+or class = secondary, tertiary, road, unclassified
+and brunnel = bridge
+pass1_texture = default/white_bridge_ptt.png
+pass2_texture = default/white_ptt.png
+pass2_color = #aaaaaaff
+pass1_half_stroke_phys_mm = 5600
+pass2_half_stroke_phys_mm = 4000
+opacity = 10, 10%, 13, 100%
+
+[StyleLine]
+source_layer = transportation
+or class = secondary, tertiary, road, unclassified
+and layer = 1, 2, 3, 4, 5
+pass1_texture = default/white_bridge_ptt.png
+pass2_texture = default/white_ptt.png
+pass2_color = #aaaaaaff
+pass1_half_stroke_phys_mm = 5600
+pass2_half_stroke_phys_mm = 4000
+opacity = 10, 10%, 13, 100%
+
+[StyleLine]
+source_layer = transportation
+or class = secondary, tertiary, road, unclassified
+and brunnel = tunnel
+pass1_texture = default/white_border.png
+pass2_texture = default/white_ptt.png
+pass1_color = #555555ff
+pass2_color = #777777ff
+pass1_half_stroke_phys_mm = 5000
+pass2_half_stroke_phys_mm = 4000
+opacity = 10, 10%, 13, 100%
+
+[StyleLine]
+source_layer = transportation
+or class = secondary, tertiary, road, unclassified
+and layer = -1, -2, -3, -4, -5
+pass1_texture = default/white_border.png
+pass2_texture = default/white_ptt.png
+pass1_color = #555555ff
+pass2_color = #777777ff
+pass1_half_stroke_phys_mm = 5000
+pass2_half_stroke_phys_mm = 4000
+opacity = 10, 10%, 13, 100%
+
+;=============================================
+;primary_link, trunk_link, motorway_link
+
+[StyleLine]
+source_layer = transportation
+or class = primary_link, trunk_link, motorway_link
+and not brunnel = bridge, tunnel
+gameplay_collider = road
+pass2_texture = default/white_ptt.png
+pass1_color = #d0d0d0ff
+pass2_color = #aaaaaaff
+pass1_half_stroke_phys_mm = 3600
+pass2_half_stroke_phys_mm = 3000
+opacity = 10, 10%, 13, 100%
+
+[StyleLine]
+source_layer = transportation
+or class = primary_link, trunk_link, motorway_link
+and brunnel = bridge
+pass1_texture = default/white_bridge_ptt.png
+pass2_texture = default/white_ptt.png
+pass2_color = #aaaaaaff
+pass1_half_stroke_phys_mm = 4860
+pass2_half_stroke_phys_mm = 3700
+opacity = 10, 10%, 13, 100%
+
+[StyleLine]
+source_layer = transportation
+or class = primary_link, trunk_link, motorway_link
+and layer = 1, 2, 3, 4, 5
+pass1_texture = default/white_bridge_ptt.png
+pass2_texture = default/white_ptt.png
+pass2_color = #aaaaaaff
+pass1_half_stroke_phys_mm = 4860
+pass2_half_stroke_phys_mm = 3700
+opacity = 10, 10%, 13, 100%
+
+[StyleLine]
+source_layer = transportation
+or class = primary_link, trunk_link, motorway_link
+and brunnel = tunnel
+pass1_texture = default/white_border.png
+pass2_texture = default/white_ptt.png
+pass1_color = #555555ff
+pass2_color = #777777ff
+pass1_half_stroke_phys_mm = 3900
+pass2_half_stroke_phys_mm = 3000
+opacity = 10, 10%, 13, 100%
+
+[StyleLine]
+source_layer = transportation
+or class = primary_link, trunk_link, motorway_link
+and layer = -1, -2, -3, -4, -5
+pass1_texture = default/white_border.png
+pass2_texture = default/white_ptt.png
+pass1_color = #555555ff
+pass2_color = #777777ff
+pass1_half_stroke_phys_mm = 3900
+pass2_half_stroke_phys_mm = 3000
+opacity = 10, 10%, 13, 100%
+
+;===========================================================================================================
+;----Roads------------------------
+
+;primary, trunk, motorway
+
+[StyleLine]
+source_layer = transportation
+or class = primary, trunk, motorway
+and not brunnel = bridge, tunnel
+gameplay_collider = road
+pass2_texture = default/white_ptt.png
+pass1_color = #d0d0d0ff
+pass2_color = #aaaaaaff
+pass1_half_stroke_phys_mm = 6000
+pass2_half_stroke_phys_mm = 5000
+opacity = 10, 10%, 13, 100%
+
+[StyleLine]
+source_layer = transportation
+or class = primary, trunk, motorway
+and brunnel = bridge
+pass1_texture = default/white_bridge_ptt.png
+pass2_texture = default/white_ptt.png
+pass2_color = #aaaaaaff
+pass1_half_stroke_phys_mm = 7100
+pass2_half_stroke_phys_mm = 5000
+opacity = 10, 10%, 13, 100%
+
+[StyleLine]
+source_layer = transportation
+or class = primary, trunk, motorway
+and layer = 1, 2, 3, 4, 5
+pass1_texture = default/white_bridge_ptt.png
+pass2_texture = default/white_ptt.png
+pass2_color = #aaaaaaff
+pass1_half_stroke_phys_mm = 7100
+pass2_half_stroke_phys_mm = 5000
+opacity = 10, 10%, 13, 100%
+
+[StyleLine]
+source_layer = transportation
+or class = primary, trunk, motorway
+and brunnel = tunnel
+pass1_texture = default/white_border.png
+pass2_texture = default/white_ptt.png
+pass1_color = #555555ff
+pass2_color = #777777ff
+pass1_half_stroke_phys_mm = 6000
+pass2_half_stroke_phys_mm = 5000
+opacity = 10, 10%, 13, 100%
+
+[StyleLine]
+source_layer = transportation
+or class = primary, trunk, motorway
+and layer = -1, -2, -3, -4, -5
+pass1_texture = default/white_border.png
+pass2_texture = default/white_ptt.png
+pass1_color = #555555ff
+pass2_color = #777777ff
+pass1_half_stroke_phys_mm = 6000
+pass2_half_stroke_phys_mm = 5000
+opacity = 10, 10%, 13, 100%
+
+;==============================================================
+;airports
+
+[StyleMesh]
+source_layer = aeroway
+or class = aerodrome, heliport, taxilane, taxiway, runway
+color = #d9dbe600
+
+[StyleLine]
+source_layer = aeroway
+or class = taxilane
+pass2_texture = default/white_ptt.png
+pass1_color = #F5E713ff
+pass2_color = #aeaeb2ff
+pass1_half_stroke_phys_mm = 8000
+pass2_half_stroke_phys_mm = 7000
+opacity = 10, 10%, 13, 100%
+gameplay_layer = 1
+
+[StyleLine]
+source_layer = aeroway
+or class = taxiway
+pass2_texture = default/white_ptt.png
+pass1_color = #F5E713ff
+pass2_color = #aeaeb2ff
+pass1_half_stroke_phys_mm = 10000
+pass2_half_stroke_phys_mm = 9000
+opacity = 10, 10%, 13, 100%
+gameplay_layer = 1
+
+[StyleLine]
+source_layer = aeroway
+or class = runway
+pass2_texture = default/white_ptt.png
+pass1_color = #bbbbbfff
+pass2_color = #919196ff
+pass1_half_stroke_phys_mm = 16000
+pass2_half_stroke_phys_mm = 15000
+opacity = 10, 10%, 13, 100%
+gameplay_layer = 2
+

@@ -1,0 +1,37 @@
+[ModMeta]
+schema=2
+name=Alexander Dennis Enviro500 MMC
+author=NemolaLau
+desc=Alexander Dennis Enviro500 MMC is one of the most used double-decker bus in Hong Kong. It is widely used in Hong Kong because of its high capacity.
+version=1.0.0
+
+[TrainUnit]
+schema=2
+id=AD_E500_MMC_12800mm
+name_loc=AD_E500_MMC_12800mm_name
+name_en=Alexander Dennis Enviro500 MMC (12.8m)
+tags=coach,control,standard,sitting,standing
+length=12.8
+width=2.55
+max_speed=85
+power=250
+empty_mass=26500
+price=500000
+max_pax=150
+standing_pax=52
+pax_doors_per_side=3
+cost_per_km_per_pax=0.03
+cost_per_day=40
+tex_base=AD_E500_MMC_12800mm/bus_0.png
+tex_top=AD_E500_MMC_12800mm/bus_2.png
+tex_decors=AD_E500_MMC_12800mm/bus_1_0.png
+tex_m_width=30
+tex_m_height=3.75
+
+[TrainMultipleUnit]
+schema=2
+id=AD_E500_MMC_mu
+name_loc=AD_E500_MMC_name
+name_en=Enviro500 MMC (Alexander Dennis)
+tags=standard,diesel,mu
+composition=AD_E500_MMC_12800mm,Alexander Dennis Enviro500 MMC (12.8m),AD_E500_MMC_12800mm

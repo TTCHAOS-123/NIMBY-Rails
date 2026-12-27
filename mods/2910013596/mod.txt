@@ -1,0 +1,99 @@
+[ModMeta]
+schema=1
+name=Tianjin Rail Transit Line 5 Train（天津轨道交通5号线列车）
+author=————  [   :-)   ]
+desc=线路简介：天津轨道交通5号线呈南北走向，北起北辰区北辰科技园北站，途经河北区、河东区、河西区、南开区，南至西青区李七庄南站。共设28座车站。标志色为橙色.
+车辆简介：天津轨道交通5号线列车为B型车，4动2拖6节编组（1组列车为4动3拖7节编组），最高时速为80千米。
+Line Introduction: Tianjin Rail Transit Line 5 starts from Beichenkejiyuan North Station in Beichen District in the north, passes Hebei District, Hedong District, Hexi District and Nankai District, and ends at Liqizhuang South Station in Xiqing District in the south. There are 28 stations. The logo color is orange.
+Train Introduction: China B-type metro train, 4M2T (or 4M3T). Capacity: 2026 people (6 cars). Maximum speed : 80 km/h(KPH). 
+version=1.0
+
+
+[TrainUnit]
+schema=2
+id=Tianjin_Rail_Transit_Line_5_Train_Tc
+name_loc=Tianjin_Rail_Transit_Line_5_Train_Tc
+name_en=Tianjin Rail Transit Line 5 Train head
+length=20.320
+width=2.800
+max_speed=100
+power=0
+empty_mass=44000
+price=350000
+max_pax=331
+cost_per_km_per_pax=0.05
+cost_per_day=150
+tex_base=Tianjin Rail Transit Line 5 Train/car_0.png
+tex_top=Tianjin Rail Transit Line 5 Train/Tc_2.png
+tex_decors=Tianjin Rail Transit Line 5 Train/car_1.png
+tex_m_width=30
+tex_m_height=3.75
+
+[TrainUnit]
+schema=2
+id=Tianjin_Rail_Transit_Line_5_Train_Mp
+name_loc=Tianjin_Rail_Transit_Line_5_Train_Mp
+name_en=Tianjin Rail Transit Line 5 Train car
+length=19.520
+width=2.800
+max_speed=100
+power=800
+empty_mass=52000
+price=400000
+max_pax=341
+cost_per_km_per_pax=0.05
+cost_per_day=200
+tex_base=Tianjin Rail Transit Line 5 Train/car_0.png
+tex_top=Tianjin Rail Transit Line 5 Train/Mp_2.png
+tex_decors=Tianjin Rail Transit Line 5 Train/car_1.png
+tex_m_width=30
+tex_m_height=3.75
+
+[TrainUnit]
+schema=2
+id=Tianjin_Rail_Transit_Line_5_Train_M
+name_loc=Tianjin_Rail_Transit_Line_5_Train_M
+name_en=Tianjin Rail Transit Line 5 Train car
+length=19.520
+width=2.800
+max_speed=100
+power=800
+empty_mass=48000
+price=380000
+max_pax=341
+cost_per_km_per_pax=0.05
+cost_per_day=180
+tex_base=Tianjin Rail Transit Line 5 Train/car_0.png
+tex_top=Tianjin Rail Transit Line 5 Train/M_2.png
+tex_decors=Tianjin Rail Transit Line 5 Train/car_1.png
+tex_m_width=30
+tex_m_height=3.75
+
+[TrainUnit]
+schema=2
+id=Tianjin_Rail_Transit_Line_5_Train_T
+name_loc=Tianjin_Rail_Transit_Line_5_Train_T
+name_en=Tianjin Rail Transit Line 5 Train car
+length=19.520
+width=2.800
+max_speed=100
+power=0
+empty_mass=40000
+price=300000
+max_pax=341
+cost_per_km_per_pax=0.05
+cost_per_day=100
+tex_base=Tianjin Rail Transit Line 5 Train/car_0.png
+tex_top=Tianjin Rail Transit Line 5 Train/T_2.png
+tex_decors=Tianjin Rail Transit Line 5 Train/car_1.png
+tex_m_width=30
+tex_m_height=3.75
+
+
+[TrainMultipleUnit]
+schema=2
+id=Tianjin_Rail_Transit_Line_5_Train
+name_loc=Tianjin_Rail_Transit_Line_5_Train
+name_en=Tianjin Rail Transit Line 5 Train
+composition=Tianjin_Rail_Transit_Line_5_Train_1,Tianjin Rail Transit Line 5 Train,Tianjin_Rail_Transit_Line_5_Train_Tc,Tianjin_Rail_Transit_Line_5_Train_Mp,Tianjin_Rail_Transit_Line_5_Train_M,Tianjin_Rail_Transit_Line_5_Train_M flip,Tianjin_Rail_Transit_Line_5_Train_Mp flip,Tianjin_Rail_Transit_Line_5_Train_Tc flip
+composition=Tianjin_Rail_Transit_Line_5_Train_2,Tianjin Rail Transit Line 5 Train 7 cars,Tianjin_Rail_Transit_Line_5_Train_Tc,Tianjin_Rail_Transit_Line_5_Train_Mp,Tianjin_Rail_Transit_Line_5_Train_M,Tianjin_Rail_Transit_Line_5_Train_T,Tianjin_Rail_Transit_Line_5_Train_M flip,Tianjin_Rail_Transit_Line_5_Train_Mp flip,Tianjin_Rail_Transit_Line_5_Train_Tc flip

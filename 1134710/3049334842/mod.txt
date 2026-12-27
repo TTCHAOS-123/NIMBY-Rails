@@ -1,0 +1,23 @@
+[ModMeta]
+schema=1
+name=Show electrification
+author=LVSKB
+desc=Shows if a track is electrified or not
+version=1.0.0
+
+
+[StyleLine]
+or electrified = contact_line
+or electrified = rail
+visual_layer_bias = 5
+pass1_color = #00000000
+pass2_color = #ffed00ff
+pass2_half_stroke_px_dec=5
+
+
+[StyleLine]
+or electrified = no
+visual_layer_bias = 5
+pass1_color = #00000000
+pass2_color = #000000ff
+pass2_half_stroke_px_dec=5

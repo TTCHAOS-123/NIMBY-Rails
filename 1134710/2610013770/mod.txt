@@ -1,0 +1,171 @@
+[ModMeta]
+schema=1
+name=CRH6A
+author=MikesonZhang
+desc=CRH6A型动车组主要用于中短途城市之间、区域城郊之间的通勤和商旅客运，以公交化的运营模式为主，故也被称为城际动车组，其最高运营速度为每小时200公里。
+version=1.0.0
+
+[TrainUnit]
+schema=1
+id=CRH6A-A-HEAD
+name_loc=CRH6A TianFu HEAD
+name_en=CRH6A TianFu HEAD
+length=25.9
+width=3.3
+max_speed=200
+power=1345
+empty_mass=19300
+price=1710000
+max_pax=245
+cost_per_km_per_pax=0.02
+cost_per_day=167
+tex_base=CRH6A/loco_public0.png
+tex_top=CRH6A/CRH6A-A-TF.png
+tex_decors=CRH6A/loco_public1.png
+tex_m_width=30
+tex_m_height=3.75
+
+[TrainUnit]
+schema=1
+id=CRH6A-HEAD
+name_loc=CRH6A BiHai HEAD
+name_en=CRH6A BiHai HEAD
+length=25.9
+width=3.3
+max_speed=200
+power=1345
+empty_mass=19300
+price=1710000
+max_pax=245
+cost_per_km_per_pax=0.02
+cost_per_day=167
+tex_base=CRH6A/loco_public0.png
+tex_top=CRH6A/CRH6AHead.png
+tex_decors=CRH6A/loco_public1.png
+tex_m_width=30
+tex_m_height=3.75
+
+[TrainUnit]
+schema=1
+id=CRH6A-ZE
+name_loc=CRH6A BiHai ZE
+name_en=CRH6A BiHai ZE
+length=25.2
+width=3.3
+max_speed=200
+power=0
+empty_mass=19300
+price=1310000
+max_pax=264
+cost_per_km_per_pax=0.02
+cost_per_day=167
+tex_base=CRH6A/loco_public0.png
+tex_top=CRH6A/CRH6AZE.png
+tex_decors=CRH6A/loco_public1.png
+tex_m_width=30
+tex_m_height=3.75
+
+[TrainUnit]
+schema=1
+id=CRH6A-ZET
+name_loc=CRH6A BiHai ZET
+name_en=CRH6A BiHai ZET
+length=25.2
+width=3.3
+max_speed=200
+power=0
+empty_mass=19300
+price=1510000
+max_pax=262
+cost_per_km_per_pax=0.02
+cost_per_day=167
+tex_base=CRH6A/loco_public0.png
+tex_top=CRH6A/CRH6AZET.png
+tex_decors=CRH6A/loco_public1.png
+tex_m_width=30
+tex_m_height=3.75
+
+
+
+
+
+[TrainUnit]
+schema=1
+id=CRH6ALS-HEAD
+name_loc=CRH6A LanSha HEAD
+name_en=CRH6A LanSha HEAD
+length=25.9
+width=3.3
+max_speed=250
+power=1345
+empty_mass=19300
+price=2510000
+max_pax=245
+cost_per_km_per_pax=0.02
+cost_per_day=167
+tex_base=CRH6A/loco_public0.png
+tex_top=CRH6A/CRH6ALSHead.png
+tex_decors=CRH6A/loco_public1.png
+tex_m_width=30
+tex_m_height=3.75
+
+[TrainUnit]
+schema=1
+id=CRH6ALS-ZE
+name_loc=CRH6A LanSha ZE
+name_en=CRH6A LanSha ZE
+length=25.2
+width=3.3
+max_speed=250
+power=0
+empty_mass=19300
+price=1910000
+max_pax=260
+cost_per_km_per_pax=0.02
+cost_per_day=167
+tex_base=CRH6A/loco_public0.png
+tex_top=CRH6A/CRH6AZE.png
+tex_decors=CRH6A/loco_public1.png
+tex_m_width=30
+tex_m_height=3.75
+
+[TrainUnit]
+schema=1
+id=CRH6ALS-ZET
+name_loc=CRH6A LanSha ZET
+name_en=CRH6A LanSha ZET
+length=25.2
+width=3.3
+max_speed=250
+power=0
+empty_mass=19300
+price=1910000
+max_pax=262
+cost_per_km_per_pax=0.02
+cost_per_day=167
+tex_base=CRH6A/loco_public0.png
+tex_top=CRH6A/CRH6AZET.png
+tex_decors=CRH6A/loco_public1.png
+tex_m_width=30
+tex_m_height=3.75
+
+
+
+[TrainMultipleUnit]
+schema=2
+id=CRH6A_mu
+name_loc=CRH6A_name
+name_en=CRH6A
+tags=high-speed,standard,electric
+introduced=201512
+retired=2035
+countries_built=cn
+countries_operated=cn
+description_loc=CRH6A_mu
+description_en=
+photo=photo_public_domain.png
+default_code=S
+default_name=CRH6A-1001
+composition=CRH6A_loc,天府号,CRH6A-A-HEAD,CRH6A-ZE,CRH6A-ZET,CRH6A-A-HEAD flip
+composition=CRH6A_loc1,碧海号,CRH6A-HEAD,CRH6A-ZE,CRH6A-ZE,CRH6A-ZET,CRH6A-ZE,CRH6A-ZET,CRH6A-ZE,CRH6A-HEAD flip
+composition=CRH6A_loc2,蓝鲨号,CRH6ALS-HEAD,CRH6ALS-ZE,CRH6ALS-ZET,CRH6ALS-HEAD flip,CRH6ALS-HEAD,CRH6ALS-ZET,CRH6ALS-ZE,CRH6ALS-HEAD flip

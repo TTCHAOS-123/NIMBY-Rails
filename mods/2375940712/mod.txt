@@ -1,0 +1,58 @@
+[ModMeta]
+schema=1
+name=MTR C-Train
+author=MattDesigns
+desc=MTR C-Train
+version=2.1.0
+
+[TrainUnit]
+schema=1
+id=CTrain_head
+name_loc=CTrain_name
+name_en=MTR C-Train
+length=24
+width=2.95
+max_speed=80
+power=450
+empty_mass=41000
+price=90000
+max_pax=310
+cost_per_km_per_pax=0.05
+cost_per_day=308
+tex_base=CTrain/loco_0.png
+tex_top=CTrain/loco_2.png
+tex_decors=CTrain/loco_1_0.png
+tex_m_width=30
+tex_m_height=3.75
+
+[TrainUnit]
+schema=1
+id=CTrain_car
+name_loc=CTrain_name
+name_en=MTR C-Train
+length=24
+width=2.95
+max_speed=80
+power=450
+empty_mass=41000
+price=90000
+max_pax=320
+cost_per_km_per_pax=0.05
+cost_per_day=308
+tex_base=CTrain/car_0.png
+tex_top=CTrain/car_2.png
+tex_decors=CTrain/car_1_0.png
+tex_m_width=30
+tex_m_height=3.75
+
+[TrainMultipleUnit]
+schema=1
+id=CTrain_mu
+name_loc=CTrain_name
+name_en=MTR C-Train
+head_id=CTrain_head
+car_id=CTrain_car
+tail_id=CTrain_car
+tail_flip=false
+min_cars=1
+max_cars=20
