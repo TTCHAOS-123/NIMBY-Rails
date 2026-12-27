@@ -1,0 +1,58 @@
+[ModMeta]
+schema=1
+name=MTR-Airport train
+author=CTX
+desc=MTR-Airport train
+version=1.0.1
+
+[TrainUnit]
+schema=1
+id=MTR-Airport train-car
+name_loc=MTR-Airport train
+name_en=MTR-Airport train
+length=20.2
+width=3.1
+max_speed=140
+power=190
+empty_mass=8000
+price=900000
+max_pax=120
+cost_per_km_per_pax=0.05
+cost_per_day=90
+tex_base=MTR-Airport train/car_1.png
+tex_top=MTR-Airport train/car_1.png
+tex_decors=MTR-Airport train/car_1.png
+tex_m_width=30
+tex_m_height=3.75
+
+[TrainUnit]
+schema=1
+id=MTR-Airport train_head
+name_loc=MTR-Airport train
+name_en=MTR-Airport train
+length=21.5
+width=3.1
+max_speed=140
+power=144
+empty_mass=8000
+price=1000000
+max_pax=120
+cost_per_km_per_pax=0.05
+cost_per_day=90
+tex_base=MTR-Airport train/loco_1.png
+tex_top=MTR-Airport train/loco_1.png
+tex_decors=MTR-Airport train/loco_1.png
+tex_m_width=30
+tex_m_height=3.75
+
+[TrainMultipleUnit]
+schema=1
+id=MTR-Airport train
+name_loc=MTR-Airport train
+name_en=MTR-Airport train
+head_id=MTR-Airport train_head
+car_id=MTR-Airport train-car
+tail_id=MTR-Airport train_head
+tail_flip=true
+min_cars=4
+max_cars=10
